@@ -1,0 +1,5 @@
+[env]
+# PTY fixtures share wall-clock deadlines; keep concurrent suites from oversubscribing them.
+RUST_TEST_THREADS = { value = "4", force = false }
+# Each fixture may also start a Tokio daemon.
+TOKIO_WORKER_THREADS = { value = "2", force = false }

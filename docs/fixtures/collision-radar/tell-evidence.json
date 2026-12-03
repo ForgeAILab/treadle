@@ -1,0 +1,121 @@
+{
+  "paste_count": 2,
+  "messages": [
+    "Live overlap with t247: Live status\nRisk in this snapshot: Will conflict: Git reports a conflict.\nPeer diff text:\nlive_status_at (src/app/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\n\nPeer snapshot: treadle/fixture-t247 at c3a0b77, committed.\n\nRead the peer change and build on it rather than reverting it. Keep your overlapping edit small.\nTo wait when your workspace is idle: treadle workspace wait workspace --after t247\nMore: treadle show workspace",
+    "Live overlap with t248: Report context\nRisk in this snapshot: Same file; merges cleanly.\nPeer diff text:\nreport_context (src/app/views.rs): +1/-1; removed: let second = 1;; added: let second = 2;\nreport_context (src/daemon/views.rs): +1/-1; removed: let second = 1;; added: let second = 2;\n\nPeer snapshot: treadle/fixture-t248 at d74469c, includes uncommitted edits.\n\nRead the peer change and build on it rather than reverting it. Keep your overlapping edit small.\nTo wait when your workspace is idle: treadle workspace wait workspace --after t248\nMore: treadle show workspace"
+  ],
+  "receipts": {
+    "messages": {
+      "[\"t247\",\"t248\",\"src/app/views.rs\",null]": {
+        "at": 1793524173803,
+        "attempts": 0,
+        "host": "t248",
+        "peer": "t247",
+        "reason": null,
+        "recipient": null,
+        "regions": [
+          {
+            "function": null,
+            "path": "src/app/views.rs"
+          },
+          {
+            "function": null,
+            "path": "src/daemon/views.rs"
+          }
+        ],
+        "retry_at": 0,
+        "state": "cancelled",
+        "text": "Live overlap with t247: Live status\nRisk in this snapshot: Same file; merges cleanly.\nPeer diff text:\nlive_status_at (src/app/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\n\nPeer snapshot: treadle/fixture-t247 at c3a0b77, committed.\n\nRead the peer change and build on it rather than reverting it. Keep your overlapping edit small.\nTo wait when your workspace is idle: treadle workspace wait t248 --after t247\nMore: treadle show t248"
+      },
+      "[\"t247\",\"workspace\",\"src/app/views.rs\",\"live_status_at\"]": {
+        "at": 1793524173803,
+        "attempts": 1,
+        "host": "workspace",
+        "peer": "t247",
+        "reason": null,
+        "recipient": "workspace",
+        "regions": [
+          {
+            "function": "live_status_at",
+            "path": "src/app/views.rs"
+          },
+          {
+            "function": "live_status_at",
+            "path": "src/daemon/views.rs"
+          }
+        ],
+        "retry_at": 0,
+        "state": "steered",
+        "text": "Live overlap with t247: Live status\nRisk in this snapshot: Will conflict: Git reports a conflict.\nPeer diff text:\nlive_status_at (src/app/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): +1/-1; removed: let value = 1;; added: let value = 3;\n\nPeer snapshot: treadle/fixture-t247 at c3a0b77, committed.\n\nRead the peer change and build on it rather than reverting it. Keep your overlapping edit small.\nTo wait when your workspace is idle: treadle workspace wait workspace --after t247\nMore: treadle show workspace"
+      },
+      "[\"t248\",\"workspace\",\"src/app/views.rs\",null]": {
+        "at": 1793524173803,
+        "attempts": 1,
+        "host": "workspace",
+        "peer": "t248",
+        "reason": null,
+        "recipient": "workspace",
+        "regions": [
+          {
+            "function": null,
+            "path": "src/app/views.rs"
+          },
+          {
+            "function": null,
+            "path": "src/daemon/views.rs"
+          }
+        ],
+        "retry_at": 0,
+        "state": "steered",
+        "text": "Live overlap with t248: Report context\nRisk in this snapshot: Same file; merges cleanly.\nPeer diff text:\nreport_context (src/app/views.rs): +1/-1; removed: let second = 1;; added: let second = 2;\nreport_context (src/daemon/views.rs): +1/-1; removed: let second = 1;; added: let second = 2;\n\nPeer snapshot: treadle/fixture-t248 at d74469c, includes uncommitted edits.\n\nRead the peer change and build on it rather than reverting it. Keep your overlapping edit small.\nTo wait when your workspace is idle: treadle workspace wait workspace --after t248\nMore: treadle show workspace"
+      }
+    },
+    "seen": {
+      "[\"t247\",\"t248\",\"src/app/views.rs\",null]": [
+        "t247",
+        "t248"
+      ],
+      "[\"t247\",\"t248\",\"src/daemon/views.rs\",null]": [
+        "t247",
+        "t248"
+      ],
+      "[\"t247\",\"workspace\",\"src/app/views.rs\",\"live_status_at\"]": [
+        "t247",
+        "workspace"
+      ],
+      "[\"t247\",\"workspace\",\"src/daemon/views.rs\",\"live_status_at\"]": [
+        "t247",
+        "workspace"
+      ],
+      "[\"t248\",\"workspace\",\"src/app/views.rs\",null]": [
+        "t248",
+        "workspace"
+      ],
+      "[\"t248\",\"workspace\",\"src/daemon/views.rs\",null]": [
+        "t248",
+        "workspace"
+      ]
+    },
+    "touches": {
+      "t247": {
+        "[\"src/app/views.rs\",\"live_status_at\"]": 1793524022811,
+        "[\"src/app/views.rs\",null]": 1793524022811,
+        "[\"src/daemon/views.rs\",\"live_status_at\"]": 1793524022811,
+        "[\"src/daemon/views.rs\",null]": 1793524022811
+      },
+      "t248": {
+        "[\"src/app/views.rs\",\"report_context\"]": 1793524022811,
+        "[\"src/app/views.rs\",null]": 1793524022811,
+        "[\"src/daemon/views.rs\",\"report_context\"]": 1793524022811,
+        "[\"src/daemon/views.rs\",null]": 1793524022811
+      },
+      "workspace": {
+        "[\"src/app/views.rs\",\"live_status_at\"]": 1793524022811,
+        "[\"src/app/views.rs\",null]": 1793524022811,
+        "[\"src/daemon/views.rs\",\"live_status_at\"]": 1793524022811,
+        "[\"src/daemon/views.rs\",null]": 1793524022811
+      }
+    },
+    "version": 1
+  }
+}

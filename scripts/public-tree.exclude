@@ -1,0 +1,132 @@
+# Repository-rooted globs; * also matches / (Python fnmatch semantics).
+# Applied to the requested revision, never to the checkout. No negation.
+# Keep all app/iOS assets, vendored test images, and ios/Tests resources.
+# Xcode synchronizes ios/Tests into its test target, including its PNGs.
+# Keep both app/docs/fixtures/review-status/report-review{ing,-off}.png:
+# app fixtures, image-viewer tests, CLI tests, and merge.check use them.
+# Keep docs/design/out/components.png: a kept source comment names it.
+# Conservatively retain these unqualified names found in source/tests:
+# app/docs/fixtures/id-in-tooltip/workspace.png
+# app/docs/fixtures/image-viewer/report.png
+# app/docs/remote-access/verified.png
+# docs/fixtures/cua-background/background-cursor.png
+# docs/fixtures/cua-background/cursor-expired.png
+
+# Team review captures and their evidence-only notes.
+ios/notes/*-evidence/*
+
+# Internal research notes, exploratory spikes, one-off rename script, and mockup HTML/CSS
+# (keep docs/design/tokens.css, DESIGN.md, components.css, components.html and out/components.png
+# which are referenced by app/src/theme.rs and app/src/ui/ comments).
+docs/research/*
+docs/design/NOTES-*.md
+docs/design/chrome-*.js
+docs/design/icons.js
+docs/design/index.html
+docs/design/main-*.html
+docs/design/main.css
+docs/design/render.sh
+docs/design/settings-*.html
+docs/design/settings.css
+spikes/*
+scripts/rename-to-treadle.sh
+
+# Review screenshots; other fixture inputs, scripts and notes stay tracked.
+app/docs/fixtures/diff-refresh/*.png
+app/docs/fixtures/file-viewer/*.png
+app/docs/fixtures/id-in-tooltip/hover.png
+app/docs/fixtures/image-viewer/header-collapsed.png
+app/docs/fixtures/image-viewer/image-fit.png
+app/docs/fixtures/image-viewer/image-menu.png
+app/docs/fixtures/image-viewer/image-paged.png
+app/docs/fixtures/image-viewer/image-zoomed.png
+app/docs/fixtures/image-viewer/main-file.png
+app/docs/fixtures/image-viewer/report-overview.png
+app/docs/fixtures/image-viewer/settled-file.png
+app/docs/fixtures/image-viewer/settled-files-tree.png
+app/docs/fixtures/image-viewer/settled-image.png
+app/docs/fixtures/inline-errors/*.png
+app/docs/fixtures/machine-server/*.png
+app/docs/fixtures/merged-last/*.png
+app/docs/fixtures/profiles-compact/*.png
+app/docs/fixtures/resolving-status/*.png
+app/docs/fixtures/review-status/review-phases.png
+app/docs/fixtures/server-busy-mark/*.png
+app/docs/fixtures/server-stopped-popup/*.png
+app/docs/fixtures/sessions-usage/*.png
+app/docs/fixtures/settings-forgiving/*.png
+app/docs/fixtures/settings-scopes/*.png
+app/docs/fixtures/shells-and-run/*.png
+app/docs/fixtures/spec-graph/*.png
+app/docs/fixtures/tab-reorder/*.png
+app/docs/fixtures/tabs-and-splits/*.png
+app/docs/fixtures/terminal-mouse-modes/*.png
+app/docs/fixtures/terminal-settings/*.png
+app/docs/fixtures/workspace-switcher/*.png
+app/docs/fixtures/worktree-size/*.png
+app/docs/remote-access/confirm.png
+app/docs/remote-access/devices.png
+app/docs/remote-access/off.png
+app/docs/remote-access/pairing.png
+app/src/agent_cursor/fixtures/*.png
+app/src/notifications/fixtures/*.png
+app/src/remote/evidence/t314/*.png
+app/src/ui/home/evidence/*.png
+app/src/ui/home/evidence/home-default/*.png
+app/src/workspace_report/fixtures/*.png
+app/src/workspace_report/fixtures/diff-view/*.png
+app/src/workspace_report/fixtures/names-not-ids/*.png
+app/src/workspace_report/fixtures/overlap-tab/*.png
+app/src/workspace_report/fixtures/report-pages/*.png
+app/src/workspace_report/fixtures/status-icons/*.png
+docs/design/out/index.png
+docs/design/out/main-overview-stopped.png
+docs/design/out/main-overview.png
+docs/design/out/main-report.png
+docs/design/out/main-terminal.png
+docs/design/out/main-workspace.png
+docs/design/out/settings-computer-use.png
+docs/design/out/settings-memory.png
+docs/design/out/settings-merge.png
+docs/design/out/settings-monitor.png
+docs/design/out/settings-notifications.png
+docs/design/out/settings-profile-edit.png
+docs/design/out/settings-profiles.png
+docs/design/out/settings-projects.png
+docs/design/out/settings-remote.png
+docs/design/out/settings-review-override.png
+docs/design/out/settings-review.png
+docs/design/out/settings-search.png
+docs/design/out/settings-settled.png
+docs/design/out/settings-skills.png
+docs/design/out/settings-terminal.png
+docs/design/out/settings-workspaces.png
+docs/fixtures/agent-catalog/*.png
+docs/fixtures/agent-glance/*.png
+docs/fixtures/agent-labels/*.png
+docs/fixtures/attention-marks/*.png
+docs/fixtures/bugs-1030/*.png
+docs/fixtures/check-wait-mark/*.png
+docs/fixtures/codex-question/*.png
+docs/fixtures/collision-radar/*.png
+docs/fixtures/conflict-mark-plain/*.png
+docs/fixtures/context-menu-once/*.png
+docs/fixtures/human-review/*.png
+docs/fixtures/kitty-images/*.png
+docs/fixtures/merge-list/*.png
+docs/fixtures/merge-queue-health/*.png
+docs/fixtures/merge-tab/*.png
+docs/fixtures/merge-ui/*.png
+docs/fixtures/overlap-conflicts-only/*.png
+docs/fixtures/plan-review/*.png
+docs/fixtures/plan-runner-deadlock/*.png
+docs/fixtures/request-workspaces/*.png
+docs/fixtures/review-fixes/*.png
+docs/fixtures/review-status/*.png
+docs/fixtures/settings-tidy/after/*.png
+docs/fixtures/settings-tidy/before/*.png
+docs/fixtures/specs-activity/*.png
+docs/fixtures/specs-breathing/*.png
+docs/fixtures/state-model/*.png
+docs/fixtures/workspace-stages/*.png
+docs/research/agent-adapters/*.png

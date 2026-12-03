@@ -1,0 +1,158 @@
+{
+  "method": "Native window captures, nearest-neighbor 4x crops. Glyph bounding boxes use mean RGB > 120 in fixed text-only regions; half-open y bounds. Crop origin y=72. Native coordinates = crop coordinates / 4 + origin. Chevron excluded.",
+  "captures": [
+    {
+      "capture": "all-selected-project-hover-scope-4x.png",
+      "labels": {
+        "All projects": {
+          "glyph_bounds_y_4x": [
+            68,
+            116
+          ],
+          "center_y_4x": 92.0,
+          "center_y_native": 95.0
+        },
+        "treadle": {
+          "glyph_bounds_y_4x": [
+            68,
+            108
+          ],
+          "center_y_4x": 88.0,
+          "center_y_native": 94.0
+        }
+      },
+      "center_difference_native_px": 1.0,
+      "left_fill_rgb": [
+        51,
+        58,
+        88
+      ],
+      "right_fill_rgb": [
+        39,
+        42,
+        50
+      ]
+    },
+    {
+      "capture": "project-selected-all-hover-scope-4x.png",
+      "labels": {
+        "All projects": {
+          "glyph_bounds_y_4x": [
+            68,
+            116
+          ],
+          "center_y_4x": 92.0,
+          "center_y_native": 95.0
+        },
+        "treadle": {
+          "glyph_bounds_y_4x": [
+            68,
+            108
+          ],
+          "center_y_4x": 88.0,
+          "center_y_native": 94.0
+        }
+      },
+      "center_difference_native_px": 1.0,
+      "left_fill_rgb": [
+        39,
+        42,
+        50
+      ],
+      "right_fill_rgb": [
+        51,
+        58,
+        88
+      ]
+    },
+    {
+      "capture": "project-keyboard-focus-scope-4x.png",
+      "labels": {
+        "All projects": {
+          "glyph_bounds_y_4x": [
+            68,
+            116
+          ],
+          "center_y_4x": 92.0,
+          "center_y_native": 95.0
+        },
+        "treadle": {
+          "glyph_bounds_y_4x": [
+            68,
+            108
+          ],
+          "center_y_4x": 88.0,
+          "center_y_native": 94.0
+        }
+      },
+      "center_difference_native_px": 1.0,
+      "left_fill_rgb": [
+        51,
+        58,
+        88
+      ],
+      "right_fill_rgb": [
+        14,
+        15,
+        17
+      ]
+    },
+    {
+      "capture": "project-menu-open-scope-4x.png",
+      "labels": {
+        "All projects": {
+          "glyph_bounds_y_4x": [
+            68,
+            116
+          ],
+          "center_y_4x": 92.0,
+          "center_y_native": 95.0
+        },
+        "treadle": {
+          "glyph_bounds_y_4x": [
+            68,
+            108
+          ],
+          "center_y_4x": 88.0,
+          "center_y_native": 94.0
+        }
+      },
+      "center_difference_native_px": 1.0,
+      "left_fill_rgb": [
+        14,
+        15,
+        17
+      ],
+      "right_fill_rgb": [
+        51,
+        58,
+        88
+      ]
+    }
+  ],
+  "selected_project_solid_fill_and_glyph_pixels_identical_closed_and_open": true,
+  "selected_face_pixels_compared": 2392,
+  "glyph_regions_native": {
+    "All projects": [
+      25,
+      85,
+      100,
+      104
+    ],
+    "treadle": [
+      131,
+      85,
+      177,
+      104
+    ]
+  },
+  "solid_face_comparison": {
+    "bounds_native": [
+      112,
+      82,
+      213,
+      106
+    ],
+    "mask": "Reference blue channel >= 88, including solid selected fill and glyphs; excludes antialiased outer corners."
+  }
+}

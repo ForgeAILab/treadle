@@ -1,0 +1,27 @@
+{
+  "native_appearance": "dark",
+  "graph_nodes": 6,
+  "isolated_task_excluded": true,
+  "keyboard_reveal": "Keyboard polish fully inside viewport",
+  "return": "opened the pinned draft Spec tab",
+  "approval": "Approve kept the Spec tab and offered Dispatch",
+  "manual_dispatch": {
+    "dispatched_at": true,
+    "approved": true,
+    "tabs": [
+      "Spec",
+      "codex \u00b7 codex \u00b7 Starting",
+      "Specs",
+      "Files",
+      "Merge"
+    ]
+  },
+  "scrolling": "Both horizontal positions inspected using keyboard reveal; native wheel postconditions inconclusive",
+  "aqua": {
+    "graph_nodes": 6,
+    "keyboard_reveal": true,
+    "pan_left_root_x": 813.0,
+    "pan_right_root_x": 813.0,
+    "wheel_moved_both_directions": false
+  }
+}

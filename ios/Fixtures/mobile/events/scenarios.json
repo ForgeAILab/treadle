@@ -1,0 +1,64 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "resume_replace_remove_duplicate",
+      "baseline_file": "snapshots/all-open.json",
+      "message_files": [
+        "events/ready.json",
+        "events/replacements.json",
+        "events/replacements.json",
+        "events/removals.json",
+        "events/heartbeat.json"
+      ],
+      "expected": {
+        "cursor": {
+          "epoch": "30000000-0000-4000-8000-000000000001",
+          "seq": 12
+        },
+        "project_ids": [
+          "1111222233334444"
+        ],
+        "need_count": 5,
+        "guest_t43_present": false,
+        "host_source_task": null,
+        "duplicate_applied": false
+      }
+    },
+    {
+      "name": "selected_scope_empty_change",
+      "baseline_file": "snapshots/selected-project.json",
+      "precondition": "apply replacements and removals restricted to P first (seq 12)",
+      "message_files": [
+        "events/filtered-empty.json"
+      ],
+      "expected": {
+        "cursor": {
+          "epoch": "30000000-0000-4000-8000-000000000001",
+          "seq": 13
+        },
+        "foreign_records_exposed": false
+      }
+    },
+    {
+      "name": "client_detected_gap",
+      "baseline_file": "snapshots/all-open.json",
+      "message_files": [
+        "events/removals.json"
+      ],
+      "expected": {
+        "apply_changes": false,
+        "next_step": "fresh_snapshot"
+      }
+    },
+    {
+      "name": "first_snapshot_no_historical_alerts",
+      "message_files": [
+        "events/snapshot.json"
+      ],
+      "expected": {
+        "local_alerts": 0
+      }
+    }
+  ]
+}

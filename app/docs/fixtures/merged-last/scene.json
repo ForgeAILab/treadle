@@ -1,0 +1,48 @@
+{
+  "ids": {
+    "Format names": "t2",
+    "Retry docs": "t3",
+    "Tooltips": "t4",
+    "Lease expiry": "t5"
+  },
+  "late_live_workspace": "t7",
+  "daemon_order": [
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t7",
+    "workspace",
+    "request",
+    "reviewing",
+    "changes",
+    "done",
+    "blocked",
+    "held"
+  ],
+  "working_agent": "t6",
+  "workspaces": {
+    "Format names": {
+      "gate": "merged",
+      "merge": "merged",
+      "settled": false
+    },
+    "Retry docs": {
+      "gate": "merged",
+      "merge": "merged",
+      "settled": false
+    },
+    "Tooltips": {
+      "gate": "merged",
+      "merge": "merged",
+      "settled": false
+    },
+    "Lease expiry": {
+      "gate": "merged",
+      "merge": "merged",
+      "settled": false
+    }
+  },
+  "agent_status": "working",
+  "config_settle_cleanup": "worktree"
+}

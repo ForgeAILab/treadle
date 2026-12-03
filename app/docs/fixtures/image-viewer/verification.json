@@ -1,0 +1,56 @@
+{
+  "code_commit": "3942d95faa53f322289b51bfe6a8e3480f8b3333",
+  "fixture_tip": "982168e8e0078e7c762280fde8ed8c5023dd583a",
+  "fixture_main": "5f08ec27ad0afc36e02c1ee715ea95cb6b76a0f1",
+  "worktree_removed": true,
+  "branch_removed": true,
+  "snapshot_path": "app/src/ui/workspace_panels/history.txt",
+  "snapshot_text": "Task final version.\nSaved before the worktree was removed.\n",
+  "main_text": "Main has advanced.\nThis copy is different from the task final commit.\n",
+  "captures": {
+    "header-collapsed.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "image-fit.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "image-menu.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "image-paged.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "image-zoomed.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "main-file.png": {
+      "width": 1855,
+      "height": 1050
+    },
+    "report-overview.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "report.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "settled-file.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "settled-files-tree.png": {
+      "width": 1441,
+      "height": 920
+    },
+    "settled-image.png": {
+      "width": 1855,
+      "height": 1050
+    }
+  }
+}

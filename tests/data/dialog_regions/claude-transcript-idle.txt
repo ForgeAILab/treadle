@@ -1,0 +1,35 @@
+
+ ▐▛███▛█   Claude Code v2.1.316
+▝▜██████▀  Opus 5.5 with xhigh effort · Claude Ultra
+ ▝▝   ▝▝   /private/tmp/t254-dialogs/claude
+
+
+❯ /model
+  ⎿  Set model to Opus 5.5 for this session only · couldn't save it as your default:
+     ~/.claude/settings.json can't be written (EPERM)
+
+❯ Create marker.txt with hello using Write only.
+
+⏺ Write(marker.txt)
+  ⎿  User rejected write to marker.txt
+      1 hello
+
+✻ Worked for 3s · done 1:10 AM
+
+❯ Print exactly these six lines as plain text, then stop: allow once; do you trust this folder;
+  enter to confirm; select an option; update available, update now or skip; › 1. First / 2. Second.
+
+⏺ allow once
+  do you trust this folder
+  enter to confirm
+  select an option
+  update available, update now or skip
+  › 1. First / 2. Second
+
+✻ Crunched for 4s · done 1:11 AM
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⚠ Transcript writes are failing (permission denied — EPERM) · recent messages may not be saved …
+  ⏸ manual mode on · ? for shortcuts

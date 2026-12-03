@@ -1,0 +1,1156 @@
+[
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "7d4ce461-f542-4d0f-86b4-1ad81aaa644f",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": []
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "83989fbe-42d4-4bb3-8d4a-3214d0102100",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": []
+    }
+  },
+  {
+    "command": [
+      "click",
+      "904.0",
+      "626.0",
+      "--mode",
+      "foreground"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "index": 198,
+              "label": "Treadle memory: 67 MB RSS",
+              "role": "AXButton"
+            },
+            {
+              "index": 199,
+              "label": "All",
+              "role": "AXButton"
+            },
+            {
+              "index": 200,
+              "label": "Needs you",
+              "role": "AXButton"
+            },
+            {
+              "index": 201,
+              "label": "Stuck",
+              "role": "AXButton"
+            },
+            {
+              "index": 202,
+              "label": "Finished",
+              "role": "AXButton"
+            },
+            {
+              "index": 203,
+              "label": "Hibernated",
+              "role": "AXButton"
+            },
+            {
+              "index": 204,
+              "label": "Merged",
+              "role": "AXButton"
+            },
+            {
+              "index": 205,
+              "label": "Hibernate finished (0)",
+              "role": "AXButton"
+            },
+            {
+              "index": 206,
+              "label": "Review blocked",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 207,
+              "label": "Waiting 0 min",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 208,
+              "label": "Open",
+              "role": "AXButton"
+            },
+            {
+              "index": 209,
+              "label": "Session actions",
+              "role": "AXButton"
+            },
+            {
+              "index": 210,
+              "label": "Review blocked",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 211,
+              "label": "Waiting 0 min",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 212,
+              "label": "Open",
+              "role": "AXButton"
+            },
+            {
+              "index": 213,
+              "label": "Session actions",
+              "role": "AXButton"
+            },
+            {
+              "index": 214,
+              "label": "Open",
+              "role": "AXButton"
+            },
+            {
+              "index": 215,
+              "label": "Session actions",
+              "role": "AXButton"
+            },
+            {
+              "index": 216,
+              "label": "Open",
+              "role": "AXButton"
+            },
+            {
+              "index": 217,
+              "label": "Session actions",
+              "role": "AXButton"
+            }
+          ],
+          "available": true,
+          "changed": [],
+          "removed": [],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "4ba91703-c77d-419b-aa28-c36cad1f88b0",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "adf626e6-759c-4162-8fe2-a457a8796ac0",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "screenshot"
+    ],
+    "result": {
+      "path": "/Volumes/Data/codes/ai/treadle/.treadle/worktrees/sessions-hosts/.treadle/cua/118773-e09b0000-ddbb-4ff5-9145-2a0496ca3545.png"
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "0ef379aa-7887-4b5b-80a4-27ab93978df4",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "click",
+      "--element",
+      "0ef379aa-7887-4b5b-80a4-27ab93978df4:198",
+      "--mode",
+      "background"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "ax",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "focused": true,
+              "index": 218,
+              "role": "AXWindow"
+            },
+            {
+              "index": 219,
+              "label": "Treadle memory breakdown",
+              "role": "AXGroup"
+            },
+            {
+              "index": 220,
+              "label": "Server: 60 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 221,
+              "label": "PTY hosts \u00b7 0: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 222,
+              "label": "Agents: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 223,
+              "label": "Shells and Run: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 224,
+              "label": "Checks: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 225,
+              "label": "Leftover hosts \u00b7 1: 7 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 226,
+              "label": "Left behind by tests or another Treadle home",
+              "role": "AXImage"
+            }
+          ],
+          "available": true,
+          "changed": [],
+          "removed": [],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "ax",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "d6f6323c-34ab-4940-b99b-c91dc5898716",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        },
+        {
+          "frame": {
+            "height": 180.0,
+            "width": 280.0,
+            "x": 262.0,
+            "y": 95.0
+          },
+          "index": 219,
+          "label": "Treadle memory breakdown",
+          "role": "AXGroup"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 108.0
+          },
+          "index": 220,
+          "label": "Server: 60 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 135.0
+          },
+          "index": 221,
+          "label": "PTY hosts \u00b7 0: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 162.0
+          },
+          "index": 222,
+          "label": "Agents: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 189.0
+          },
+          "index": 223,
+          "label": "Shells and Run: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 216.0
+          },
+          "index": 224,
+          "label": "Checks: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 243.0
+          },
+          "index": 225,
+          "label": "Leftover hosts \u00b7 1: 7 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 12.0,
+            "x": 517.0,
+            "y": 243.0
+          },
+          "index": 226,
+          "label": "Left behind by tests or another Treadle home",
+          "role": "AXImage"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "screenshot"
+    ],
+    "result": {
+      "path": "/Volumes/Data/codes/ai/treadle/.treadle/worktrees/sessions-hosts/.treadle/cua/118773-ae8b6582-b095-445d-9ab4-a735c9801141.png"
+    }
+  },
+  {
+    "command": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "focused": true,
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              },
+              "before": {
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              }
+            }
+          ],
+          "removed": [
+            {
+              "focused": true,
+              "index": 218,
+              "role": "AXWindow"
+            },
+            {
+              "index": 219,
+              "label": "Treadle memory breakdown",
+              "role": "AXGroup"
+            },
+            {
+              "index": 220,
+              "label": "Server: 60 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 221,
+              "label": "PTY hosts \u00b7 0: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 222,
+              "label": "Agents: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 223,
+              "label": "Shells and Run: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 224,
+              "label": "Checks: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 225,
+              "label": "Leftover hosts \u00b7 1: 7 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 226,
+              "label": "Left behind by tests or another Treadle home",
+              "role": "AXImage"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "10102246-ac69-4020-9a6f-e8a27674b0bb",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "focused": true,
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "screenshot"
+    ],
+    "result": {
+      "path": "/Volumes/Data/codes/ai/treadle/.treadle/worktrees/sessions-hosts/.treadle/cua/118773-bc74a70e-5bc8-4160-bea4-e5fc9d95d179.png"
+    }
+  },
+  {
+    "command": [
+      "key",
+      "enter",
+      "--mode",
+      "foreground"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "focused": true,
+              "index": 218,
+              "role": "AXWindow"
+            },
+            {
+              "index": 219,
+              "label": "Treadle memory breakdown",
+              "role": "AXGroup"
+            },
+            {
+              "index": 220,
+              "label": "Server: 60 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 221,
+              "label": "PTY hosts \u00b7 0: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 222,
+              "label": "Agents: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 223,
+              "label": "Shells and Run: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 224,
+              "label": "Checks: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 225,
+              "label": "Leftover hosts \u00b7 1: 7 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 226,
+              "label": "Left behind by tests or another Treadle home",
+              "role": "AXImage"
+            }
+          ],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              },
+              "before": {
+                "focused": true,
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              }
+            }
+          ],
+          "removed": [],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "8a2e8ef5-5d18-4d9a-84df-9b47b42105c4",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        },
+        {
+          "frame": {
+            "height": 180.0,
+            "width": 280.0,
+            "x": 262.0,
+            "y": 95.0
+          },
+          "index": 219,
+          "label": "Treadle memory breakdown",
+          "role": "AXGroup"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 108.0
+          },
+          "index": 220,
+          "label": "Server: 60 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 135.0
+          },
+          "index": 221,
+          "label": "PTY hosts \u00b7 0: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 162.0
+          },
+          "index": 222,
+          "label": "Agents: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 189.0
+          },
+          "index": 223,
+          "label": "Shells and Run: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 216.0
+          },
+          "index": 224,
+          "label": "Checks: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 243.0
+          },
+          "index": 225,
+          "label": "Leftover hosts \u00b7 1: 7 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 12.0,
+            "x": 517.0,
+            "y": 243.0
+          },
+          "index": 226,
+          "label": "Left behind by tests or another Treadle home",
+          "role": "AXImage"
+        }
+      ]
+    }
+  },
+  {
+    "command": [
+      "screenshot"
+    ],
+    "result": {
+      "path": "/Volumes/Data/codes/ai/treadle/.treadle/worktrees/sessions-hosts/.treadle/cua/118773-9fa8471b-5d2f-4ae3-a39e-e08c7ff67897.png"
+    }
+  },
+  {
+    "command": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "focused": true,
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              },
+              "before": {
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              }
+            }
+          ],
+          "removed": [
+            {
+              "focused": true,
+              "index": 218,
+              "role": "AXWindow"
+            },
+            {
+              "index": 219,
+              "label": "Treadle memory breakdown",
+              "role": "AXGroup"
+            },
+            {
+              "index": 220,
+              "label": "Server: 60 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 221,
+              "label": "PTY hosts \u00b7 0: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 222,
+              "label": "Agents: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 223,
+              "label": "Shells and Run: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 224,
+              "label": "Checks: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 225,
+              "label": "Leftover hosts \u00b7 1: 7 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 226,
+              "label": "Left behind by tests or another Treadle home",
+              "role": "AXImage"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "key",
+      "space",
+      "--mode",
+      "foreground"
+    ],
+    "result": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "focused": true,
+              "index": 218,
+              "role": "AXWindow"
+            },
+            {
+              "index": 219,
+              "label": "Treadle memory breakdown",
+              "role": "AXGroup"
+            },
+            {
+              "index": 220,
+              "label": "Server: 60 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 221,
+              "label": "PTY hosts \u00b7 0: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 222,
+              "label": "Agents: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 223,
+              "label": "Shells and Run: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 224,
+              "label": "Checks: 0 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 225,
+              "label": "Leftover hosts \u00b7 1: 7 MB",
+              "role": "AXStaticText"
+            },
+            {
+              "index": 226,
+              "label": "Left behind by tests or another Treadle home",
+              "role": "AXImage"
+            }
+          ],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              },
+              "before": {
+                "focused": true,
+                "index": 198,
+                "label": "Treadle memory: 67 MB RSS",
+                "role": "AXButton"
+              }
+            }
+          ],
+          "removed": [],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 118773
+    }
+  },
+  {
+    "command": [
+      "ax",
+      "--frames"
+    ],
+    "result": {
+      "snapshot": "ea730e83-9bab-4976-b69a-20cc1bcbf3a4",
+      "frame": {
+        "height": 640.0,
+        "width": 960.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      "memory": [
+        {
+          "frame": {
+            "height": 24.0,
+            "width": 73.0,
+            "x": 262.0,
+            "y": 67.0
+          },
+          "index": 198,
+          "label": "Treadle memory: 67 MB RSS",
+          "role": "AXButton"
+        },
+        {
+          "frame": {
+            "height": 180.0,
+            "width": 280.0,
+            "x": 262.0,
+            "y": 95.0
+          },
+          "index": 219,
+          "label": "Treadle memory breakdown",
+          "role": "AXGroup"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 108.0
+          },
+          "index": 220,
+          "label": "Server: 60 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 135.0
+          },
+          "index": 221,
+          "label": "PTY hosts \u00b7 0: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 162.0
+          },
+          "index": 222,
+          "label": "Agents: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 189.0
+          },
+          "index": 223,
+          "label": "Shells and Run: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 216.0
+          },
+          "index": 224,
+          "label": "Checks: 0 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 254.0,
+            "x": 275.0,
+            "y": 243.0
+          },
+          "index": 225,
+          "label": "Leftover hosts \u00b7 1: 7 MB",
+          "role": "AXStaticText"
+        },
+        {
+          "frame": {
+            "height": 19.0,
+            "width": 12.0,
+            "x": 517.0,
+            "y": 243.0
+          },
+          "index": 226,
+          "label": "Left behind by tests or another Treadle home",
+          "role": "AXImage"
+        }
+      ]
+    }
+  }
+]

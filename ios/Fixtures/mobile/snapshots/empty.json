@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "machine_id": "10000000-0000-4000-8000-000000000001",
+  "captured_at": 1793520000000,
+  "scope": {
+    "projects": "all_open"
+  },
+  "cursor": {
+    "epoch": "30000000-0000-4000-8000-000000000001",
+    "seq": 0
+  },
+  "projects": [],
+  "tasks": [],
+  "needs": [],
+  "terminals": []
+}

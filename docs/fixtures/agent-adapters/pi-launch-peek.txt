@@ -1,0 +1,36 @@
+
+ Read .treadle/ROOT.md: you are the orchestrator for this repo. Run the status command it gives you, summarize the
+ board in a few lines, then ask me what we are building next.
+
+
+
+ read .treadle/ROOT.md
+
+
+
+ $ '/Volumes/Data/codes/ai/treadle/.treadle/worktrees/agent-adapters-research/target/debug/treadle' status
+
+ ◆ orchestrator  pi working
+ t104-pi  ░░░░░░░░░░ 0/0
+
+ Took 0.1s
+
+
+ Empty board, no tasks. Summarize briefly.
+
+ PI_BRIEF_OK
+
+ Board summary:
+ - Orchestrator: me (pi), currently working
+ - Project t104-pi: no tasks, no steps — 0/0, a clean slate
+ - No specs, modules, or workers have been set up yet
+
+ What are we building next?
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+/Volumes/Data/codes/ai/treadle/.treadle/worktrees/agent-adapters-research/.treadle/fixtures/t104-pi (main)
+↑5.5k ↓135 R9.5k CH98.9% $0.011 0.7%/1.0M (auto)                                                           glm-5.3 • low

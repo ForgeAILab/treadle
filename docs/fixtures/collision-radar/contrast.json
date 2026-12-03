@@ -1,0 +1,49 @@
+{
+  "colours": {
+    "Panel": "0e0f11",
+    "Hover": "242a33",
+    "Selected": "293b5b",
+    "Amber": "dec184",
+    "Muted": "a0a4ab",
+    "Text": "dce0e5"
+  },
+  "pairs": [
+    {
+      "ink": "Amber",
+      "background": "Panel",
+      "contrast": 11.02,
+      "aa_normal_text": true
+    },
+    {
+      "ink": "Amber",
+      "background": "Hover",
+      "contrast": 8.3,
+      "aa_normal_text": true
+    },
+    {
+      "ink": "Amber",
+      "background": "Selected",
+      "contrast": 6.45,
+      "aa_normal_text": true
+    },
+    {
+      "ink": "Muted",
+      "background": "Panel",
+      "contrast": 7.66,
+      "aa_normal_text": true
+    },
+    {
+      "ink": "Muted",
+      "background": "Hover",
+      "contrast": 5.77,
+      "aa_normal_text": true
+    },
+    {
+      "ink": "Text",
+      "background": "Selected",
+      "contrast": 8.46,
+      "aa_normal_text": true
+    }
+  ],
+  "note": "Selected uses the full token colour as a conservative check; actual tree selection is translucent."
+}

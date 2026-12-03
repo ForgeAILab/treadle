@@ -1,0 +1,9 @@
+{"type":"event_msg","payload":{"type":"task_started","turn_id":"end-turn"}}
+{"type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"cargo test\"}","call_id":"tests"}}
+{"type":"response_item","payload":{"type":"function_call_output","call_id":"tests","output":"Tests passed"}}
+{"type":"response_item","payload":{"type":"function_call","name":"request_user_input_async","arguments":"{\"questions\":[{\"title\":\"Which verification should I run?\",\"options\":[\"Run focused tests\",\"Run full checks\"]}]}","call_id":"end-question"}}
+{"type":"event_msg","payload":{"type":"item_completed","turn_id":"end-turn","item":{"type":"AgentMessage","id":"end-question","delivery":"async","questions":[{"title":"Which verification should I run?","options":["Run focused tests","Run full checks"]}]}}}
+{"type":"response_item","payload":{"type":"function_call_output","call_id":"end-question","output":"Question delivered"}}
+{"type":"response_item","payload":{"type":"reasoning","summary":[{"type":"summary_text","text":"Waiting for the user's preference."}]}}
+{"type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"The current checks passed. Please choose the next verification."}]}}
+{"type":"event_msg","payload":{"type":"task_complete","turn_id":"end-turn"}}

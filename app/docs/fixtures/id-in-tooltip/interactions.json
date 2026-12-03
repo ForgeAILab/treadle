@@ -1,0 +1,541 @@
+{
+  "source_commit": "3d2b99534aebd10af8d65bb3f4ab576c35a2e2f6",
+  "builds": {
+    "app": "cargo build --release --offline --manifest-path app/Cargo.toml",
+    "cli": "cargo build --offline",
+    "result": "passed",
+    "app_sha256": "fe53b482f18bc7aea08233659e5da8aa287d5ebc8fe39432dee6dc7730cd479e"
+  },
+  "fixture": {
+    "pid": 48143,
+    "window_id": 73381,
+    "window_size": [
+      1441,
+      920
+    ],
+    "closed": true
+  },
+  "cover_fixture": {
+    "source": "src/cua/fixtures/native.swift",
+    "argument": "--cover",
+    "pid": 58668,
+    "window_id": 73440,
+    "closed": true
+  },
+  "launch": {
+    "check_slot_positions_seen": [
+      3,
+      2,
+      1
+    ],
+    "note": "The shared host kept the launch queued before it returned a pid. No fixture launch failure or missing-permission error was reported."
+  },
+  "checks": {
+    "name_only_row": true,
+    "tooltip_exact_text": "fixture-changes (changes)",
+    "tooltip_ax_node": {
+      "frame": {
+        "height": 37.0,
+        "width": 176.0,
+        "x": 37.0,
+        "y": 618.0
+      },
+      "index": 202,
+      "label": "fixture-changes (changes)",
+      "role": "AXGroup"
+    },
+    "default_and_workspace_selection": true,
+    "escape_dismissed_tooltip": true,
+    "focus_restored": true
+  },
+  "focus_before": [
+    {
+      "app": "cmux",
+      "pid": 37117
+    }
+  ],
+  "focus_after": {
+    "focus-after-default-click": [
+      {
+        "app": "cmux",
+        "pid": 37117
+      }
+    ],
+    "focus-after-workspace-click": [
+      {
+        "app": "cmux",
+        "pid": 37117
+      }
+    ],
+    "focus-after-escape": [
+      {
+        "app": "cmux",
+        "pid": 37117
+      }
+    ]
+  },
+  "images": [
+    {
+      "file": "hover.png",
+      "sha256": "6c519008665daf7108eafdb355277d16d18efcabd13d4ed500d39f4dc19f93d3",
+      "inspected": true
+    },
+    {
+      "file": "workspace.png",
+      "sha256": "00ed6ec9ce8efa28b5323c119a787f296c4bb99ec781bc04f484ad4e754edf70",
+      "inspected": true
+    }
+  ],
+  "capture_ids": {
+    "hover": "da41f3af-be9b-4d5c-ab87-c4b7a377ba10",
+    "workspace": "f878731a-cdc7-458e-a954-1c932b4a855b"
+  },
+  "receipts": {
+    "focus-default-click": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "index": 13,
+              "label": "New workspace for treadle",
+              "role": "AXButton"
+            },
+            {
+              "index": 14,
+              "label": "Work in the project folder",
+              "role": "AXGroup"
+            },
+            {
+              "index": 15,
+              "label": "Choose an agent to work in the project folder on main, without isolation",
+              "role": "AXButton"
+            },
+            {
+              "index": 16,
+              "label": "Start Claude in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 17,
+              "label": "Start Codex in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 18,
+              "label": "Start Smith in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 19,
+              "label": "Start Grok in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 20,
+              "label": "Start pi in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 21,
+              "label": "Start Shell in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 207,
+              "role": "AXGroup"
+            }
+          ],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "index": 2,
+                "label": "Default",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 2,
+                "label": "Fixture workspace",
+                "role": "AXStaticText"
+              }
+            },
+            {
+              "after": {
+                "index": 3,
+                "label": "Message not delivered",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 3,
+                "label": "Draft: This work has not started.",
+                "role": "AXStaticText"
+              }
+            },
+            {
+              "after": {
+                "index": 7,
+                "label": "Pane 1, Default",
+                "role": "AXGroup"
+              },
+              "before": {
+                "index": 7,
+                "label": "Pane 1, fixture-workspace",
+                "role": "AXGroup"
+              }
+            },
+            {
+              "after": {
+                "index": 11,
+                "label": "Empty workspace: treadle \u00b7 main",
+                "role": "AXGroup"
+              },
+              "before": {
+                "index": 11,
+                "label": "Empty workspace: Fixture workspace \u00b7 treadle/fixture-workspace",
+                "role": "AXGroup"
+              }
+            },
+            {
+              "after": {
+                "index": 12,
+                "label": "treadle \u00b7 main",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 12,
+                "label": "Fixture workspace \u00b7 treadle/fixture-workspace",
+                "role": "AXStaticText"
+              }
+            }
+          ],
+          "removed": [
+            {
+              "index": 13,
+              "label": "Start Claude in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 14,
+              "label": "Start Codex in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 15,
+              "label": "Start Smith in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 16,
+              "label": "Start Grok in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 17,
+              "label": "Start pi in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 18,
+              "label": "Start Shell in fixture-workspace",
+              "role": "AXButton"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 73381
+    },
+    "focus-workspace-click": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "index": 13,
+              "label": "Start Claude in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 14,
+              "label": "Start Codex in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 15,
+              "label": "Start Smith in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 16,
+              "label": "Start Grok in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 17,
+              "label": "Start pi in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 18,
+              "label": "Start Shell in fixture-workspace",
+              "role": "AXButton"
+            },
+            {
+              "index": 204,
+              "role": "AXGroup"
+            }
+          ],
+          "available": true,
+          "changed": [
+            {
+              "after": {
+                "index": 2,
+                "label": "Fixture workspace",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 2,
+                "label": "Default",
+                "role": "AXStaticText"
+              }
+            },
+            {
+              "after": {
+                "index": 3,
+                "label": "Draft: This work has not started.",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 3,
+                "label": "Message not delivered",
+                "role": "AXStaticText"
+              }
+            },
+            {
+              "after": {
+                "index": 7,
+                "label": "Pane 1, fixture-workspace",
+                "role": "AXGroup"
+              },
+              "before": {
+                "index": 7,
+                "label": "Pane 1, Default",
+                "role": "AXGroup"
+              }
+            },
+            {
+              "after": {
+                "index": 11,
+                "label": "Empty workspace: Fixture workspace \u00b7 treadle/fixture-workspace",
+                "role": "AXGroup"
+              },
+              "before": {
+                "index": 11,
+                "label": "Empty workspace: treadle \u00b7 main",
+                "role": "AXGroup"
+              }
+            },
+            {
+              "after": {
+                "index": 12,
+                "label": "Fixture workspace \u00b7 treadle/fixture-workspace",
+                "role": "AXStaticText"
+              },
+              "before": {
+                "index": 12,
+                "label": "treadle \u00b7 main",
+                "role": "AXStaticText"
+              }
+            }
+          ],
+          "removed": [
+            {
+              "index": 13,
+              "label": "New workspace for treadle",
+              "role": "AXButton"
+            },
+            {
+              "index": 14,
+              "label": "Work in the project folder",
+              "role": "AXGroup"
+            },
+            {
+              "index": 15,
+              "label": "Choose an agent to work in the project folder on main, without isolation",
+              "role": "AXButton"
+            },
+            {
+              "index": 16,
+              "label": "Start Claude in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 17,
+              "label": "Start Codex in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 18,
+              "label": "Start Smith in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 19,
+              "label": "Start Grok in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 20,
+              "label": "Start pi in Default",
+              "role": "AXButton"
+            },
+            {
+              "index": 21,
+              "label": "Start Shell in Default",
+              "role": "AXButton"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 73381
+    },
+    "scroll-hover": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "index": 202,
+              "label": "fixture-workspace (workspace)",
+              "role": "AXGroup"
+            }
+          ],
+          "available": true,
+          "changed": [],
+          "removed": [
+            {
+              "index": 202,
+              "label": "fixture-changes (changes)",
+              "role": "AXGroup"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 73381
+    },
+    "escape": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "changes": {
+        "ax": {
+          "added": [
+            {
+              "index": 202,
+              "label": "fixture-changes (changes)",
+              "role": "AXGroup"
+            },
+            {
+              "index": 206,
+              "role": "AXGroup"
+            }
+          ],
+          "available": true,
+          "changed": [],
+          "removed": [
+            {
+              "index": 202,
+              "label": "fixture-changes (changes)",
+              "role": "AXGroup"
+            }
+          ],
+          "truncated": false
+        },
+        "windows": {
+          "available": true,
+          "closed": [],
+          "opened": [],
+          "truncated": false
+        }
+      },
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 73381
+    }
+  },
+  "visual_rulings": [
+    "Only the fixture window is captured.",
+    "Sidebar names align within rows; long names ellipsize without inline task ids.",
+    "The short hovered name and id are readable inside the sidebar, without title, branch, progress or status text.",
+    "Escape removes the tooltip without changing workspace selection."
+  ]
+}

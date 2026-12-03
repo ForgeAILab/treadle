@@ -1,0 +1,4 @@
+[future-incompat-report]
+# GPUI's macOS dependency block 0.1.6 has an existing advisory. It remains
+# available through `cargo report future-incompatibilities`.
+frequency = "never"

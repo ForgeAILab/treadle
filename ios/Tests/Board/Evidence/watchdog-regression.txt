@@ -1,0 +1,10 @@
+iPhone 16 Simulator, iOS 18.6
+BoardLargeTextTests, final confirmed run
+
+Changes metadata with 5 MB patch: initial layout 0.20135316671803594s; patch is not a view input to any Text
+5 MB patch: initial layout 0.19801533326972276s; 6 rows realized; 409598/5242971 bytes loaded; off-main preparation true
+20,000-line file: initial layout 0.18271191674284637s; 32 rows realized; first batch 2,000 rows; second batch 4,000 total
+
+First page: at most 2,000 rows or 200 KiB. Each rendered Text: at most 1,024 UTF-8 bytes.
+Preparation and per-file extraction run off the main actor. Show more adds one bounded batch.
+The 5 MiB stress fixture exercises the renderer directly; the existing 1 MiB remote diff-response cap is unchanged.

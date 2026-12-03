@@ -1,0 +1,38 @@
+The following are quoted examples from the screen detector:
+  do you want to proceed?
+  allow once
+  do you want to make this edit
+  would you like to run
+  allow command?
+  permission required
+  permission prompt
+  do you want to proceed
+  allow claude
+  yes, and don't ask again
+  yes, allow
+  do you trust
+  trust this folder
+  trust the files
+  allow this folder
+  trust this workspace
+  yes, i trust
+  is this a project you created
+  enter to confirm
+  enter continue
+  press enter to continue
+  (y/n)
+  [y/n]
+  select an option
+  select a model
+  choose an option
+  use arrow keys
+  ↑/↓ to
+  ↑/↓ navigate
+  update available, update now or skip
+  › 1. First choice
+    2. Second choice
+
+────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────
+  esc to interrupt

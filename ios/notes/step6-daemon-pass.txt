@@ -1,0 +1,19 @@
+Installed daemon build: a2f1611
+Command: python3 ios/UITests/gateway-smoke.py --checks
+
+PASS: real pairing gate refuses QR without verified HTTPS
+PASS: fixture daemon uses a private check-slot pool
+PASS: authenticated session, snapshot and event WebSocket
+PASS: real guarded plan approval from inspected remote context
+PASS: real guarded human review verdict
+PASS: real merge-when-ready authorization
+PASS: stale cancel refused; lead authorized a fresh-context cancellation
+PASS: real guarded cancel after fresh inspection and new authorization
+PASS: canonical local queue record confirms cancellation
+Waiting for private fixture check pool (up to 30 minutes)
+PASS: real check execution and retained check-log read
+PASS: real check/log and checked merge landed the disposable commit
+PASS: real terminal export, Type, observed typing, Mac takeover and refused stale input
+PASS: restart retains credential and changes snapshot epoch
+PASS: local revoke refuses subsequent authenticated request
+NOT VERIFIED: QR/confirm success, prompt/permission, HTTPS/WSS phone reachability

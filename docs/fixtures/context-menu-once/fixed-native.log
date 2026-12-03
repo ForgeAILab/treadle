@@ -1,0 +1,11 @@
+running 7 tests
+test monitor::tests::context_menu_session_and_shell_rows_have_one_panel ... ok
+test terminal_pane::interaction_tests::context_menu_agent_terminal_has_one_panel_with_mouse_reporting_off_and_on ... ok
+test terminal_pane::interaction_tests::context_menu_shell_terminal_has_one_panel_with_mouse_reporting_off_and_on ... ok
+test ui::pane_ui::tests::context_menu_order_and_disabled_states_follow_the_clicked_pane ... ok
+test ui::terminal_panel::dim_tests::dimmed_content_keeps_selection_copy_scroll_and_context_menu ... ok
+test ui::workspace_ui::context_menu_tests::context_menus_have_one_panel_at_the_innermost_project_row_tab_or_spec ... ok
+test workspace_report::merge_ui::tests::context_menu_held_merge_row_has_one_cancel_panel ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 500 filtered out; finished in 0.12s
+

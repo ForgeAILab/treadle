@@ -1,0 +1,505 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "two_documents",
+      "precondition": "Pending plan; both committed documents fit the byte caps",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t44/plan",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "task": {
+            "id": "t44",
+            "title": "Fixture plan",
+            "label": null,
+            "workspace": null,
+            "branch": "treadle/t44",
+            "settled": false,
+            "status": "waiting",
+            "activity_status": "idle",
+            "phase": "plan_pending",
+            "workspace_status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": {
+                "kind": "approve_plan"
+              },
+              "source_task": null,
+              "key": "plan_pending",
+              "name": "Plan ready \u00b7 approve",
+              "detail": "Fixture canonical plan_pending",
+              "colour": "amber"
+            },
+            "progress": {
+              "done": 0,
+              "total": 1
+            },
+            "steps": [
+              {
+                "kind": "work",
+                "id": "1",
+                "title": "Fixture work 1",
+                "status": "pending",
+                "summary": null,
+                "verification": null,
+                "note": null
+              }
+            ],
+            "has_terminal": true,
+            "plan": {
+              "required": true,
+              "state": "pending",
+              "documents": [
+                "docs/plans/remote-review/proposal.md",
+                "docs/plans/remote-review/validation.md"
+              ],
+              "revision": "local-plan:t44:1",
+              "notes": [
+                "Keep the proposed steps below the documents."
+              ],
+              "unavailable": null,
+              "input": null
+            },
+            "review": null,
+            "merge": null,
+            "remote_context": {
+              "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+              "run_id": "run:1111222233334444:t44:1",
+              "need_id": "need:t44:1",
+              "plan_revision": "plan:t44:1",
+              "review_revision": "review:t44:1",
+              "work_revision": "work:t44:1",
+              "head_sha": "1111111111111111111111111111111111111111",
+              "base_sha": "2222222222222222222222222222222222222222",
+              "preview_revision": "preview:t44:1",
+              "merge_revision": "merge:t44:1"
+            },
+            "detail": true,
+            "module": "core-machine",
+            "spec_file": null,
+            "spec": null,
+            "acceptance": [],
+            "prompt": "Synthetic plan for remote document review.",
+            "manual": false,
+            "agent": null,
+            "profile": null,
+            "review_fix": {
+              "rounds": 0,
+              "limit": 3,
+              "sent_for": null,
+              "exhausted": false
+            },
+            "review_enabled": false,
+            "review_of": null,
+            "approval": "ask",
+            "compacting": false,
+            "paused": false,
+            "saved_screen": false,
+            "session": null,
+            "last_progress_at": null,
+            "settled_at": null,
+            "owns": [],
+            "shares": [],
+            "warnings": [],
+            "setup_error": null,
+            "process": null,
+            "shared_daemon": false,
+            "worktree": "/synthetic/alpha/.treadle/worktrees/remote-review",
+            "created_at": 1793520000000,
+            "dispatched_at": null,
+            "last_output_at": null,
+            "exit_code": null,
+            "diff": null,
+            "last_lines": [],
+            "shells": []
+          },
+          "documents": [
+            {
+              "path": "docs/plans/remote-review/proposal.md",
+              "body": "# Review plan documents\n\nRead the **proposal** before approving work.\n\n## Proposed behavior\n\n- Show Markdown on iPhone.\n- Keep decisions tied to the inspected revision.\n\nUse `plan_revision` for Approve and Send back.\n",
+              "error": null
+            },
+            {
+              "path": "docs/plans/remote-review/validation.md",
+              "body": "# Validation\n\n1. Open both documents.\n2. Change a document on the Mac.\n3. Confirm the old approval is refused.\n\n> Refresh before making another decision.\n\n```swift\nawait model.load()\n```\n",
+              "error": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "document_errors",
+      "precondition": "Missing document; one body exceeds 262144 bytes; prior successful bodies use all 1048576 bytes",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t44/plan",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "task": {
+            "id": "t44",
+            "title": "Fixture plan",
+            "label": null,
+            "workspace": null,
+            "branch": "treadle/t44",
+            "settled": false,
+            "status": "waiting",
+            "activity_status": "idle",
+            "phase": "plan_pending",
+            "workspace_status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": {
+                "kind": "approve_plan"
+              },
+              "source_task": null,
+              "key": "plan_pending",
+              "name": "Plan ready \u00b7 approve",
+              "detail": "Fixture canonical plan_pending",
+              "colour": "amber"
+            },
+            "progress": {
+              "done": 0,
+              "total": 1
+            },
+            "steps": [
+              {
+                "kind": "work",
+                "id": "1",
+                "title": "Fixture work 1",
+                "status": "pending",
+                "summary": null,
+                "verification": null,
+                "note": null
+              }
+            ],
+            "has_terminal": true,
+            "plan": {
+              "required": true,
+              "state": "pending",
+              "documents": [
+                "docs/plans/missing.md",
+                "docs/plans/large.md",
+                "docs/plans/total.md"
+              ],
+              "revision": "local-plan:t44:errors",
+              "notes": [
+                "Keep the proposed steps below the documents."
+              ],
+              "unavailable": "A plan document is unavailable",
+              "input": null
+            },
+            "review": null,
+            "merge": null,
+            "remote_context": {
+              "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+              "run_id": "run:1111222233334444:t44:1",
+              "need_id": "need:t44:1",
+              "plan_revision": "plan:t44:errors",
+              "review_revision": "review:t44:1",
+              "work_revision": "work:t44:1",
+              "head_sha": "1111111111111111111111111111111111111111",
+              "base_sha": "2222222222222222222222222222222222222222",
+              "preview_revision": "preview:t44:1",
+              "merge_revision": "merge:t44:1"
+            },
+            "detail": true,
+            "module": "core-machine",
+            "spec_file": null,
+            "spec": null,
+            "acceptance": [],
+            "prompt": "Synthetic plan for remote document review.",
+            "manual": false,
+            "agent": null,
+            "profile": null,
+            "review_fix": {
+              "rounds": 0,
+              "limit": 3,
+              "sent_for": null,
+              "exhausted": false
+            },
+            "review_enabled": false,
+            "review_of": null,
+            "approval": "ask",
+            "compacting": false,
+            "paused": false,
+            "saved_screen": false,
+            "session": null,
+            "last_progress_at": null,
+            "settled_at": null,
+            "owns": [],
+            "shares": [],
+            "warnings": [],
+            "setup_error": null,
+            "process": null,
+            "shared_daemon": false,
+            "worktree": "/synthetic/alpha/.treadle/worktrees/remote-review",
+            "created_at": 1793520000000,
+            "dispatched_at": null,
+            "last_output_at": null,
+            "exit_code": null,
+            "diff": null,
+            "last_lines": [],
+            "shells": []
+          },
+          "documents": [
+            {
+              "path": "docs/plans/missing.md",
+              "body": "",
+              "error": "document_unavailable"
+            },
+            {
+              "path": "docs/plans/large.md",
+              "body": "",
+              "error": "document_too_large"
+            },
+            {
+              "path": "docs/plans/total.md",
+              "body": "",
+              "error": "plan_too_large"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "no_longer_pending",
+      "precondition": "The plan has already been approved or returned to planning",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t44/plan",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "plan_unavailable",
+            "message": "plan unavailable"
+          }
+        }
+      }
+    },
+    {
+      "name": "closed_project",
+      "precondition": "Project is no longer open on this Mac",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t44/plan",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "not_found",
+            "message": "not found"
+          }
+        }
+      }
+    },
+    {
+      "name": "direct_write_excluded",
+      "precondition": "Only revision-guarded action envelopes can approve a plan",
+      "request": {
+        "method": "POST",
+        "path": "/api/tasks/t44/plan/approve",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "route not allowed"
+          }
+        }
+      }
+    },
+    {
+      "name": "stale_plan_approve",
+      "precondition": "proposal.md changed after the two_documents response; the old context must have zero effects; this is the retained completed refusal after action lookup",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        },
+        "body": {
+          "request_id": "80000000-0000-4000-8000-000000000041",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_approve",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {}
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "stale context",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t44",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "need_id": "need:t44:1",
+                "plan_revision": "plan:t44:2",
+                "review_revision": "review:t44:1",
+                "work_revision": "work:t44:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t44:1",
+                "merge_revision": "merge:t44:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "approve_plan"
+                },
+                "source_task": null,
+                "key": "plan_pending",
+                "name": "Plan ready \u00b7 approve",
+                "detail": "Fixture canonical plan_pending",
+                "colour": "amber"
+              },
+              "need": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "plan_state": "pending",
+        "input_queued": false,
+        "notes_appended": false
+      }
+    },
+    {
+      "name": "stale_plan_send_back",
+      "precondition": "proposal.md changed after the two_documents response; the old context must have zero effects; this is the retained completed refusal after action lookup",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        },
+        "body": {
+          "request_id": "80000000-0000-4000-8000-000000000042",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_send_back",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {
+            "note": "Please revise the proposal."
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "stale context",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t44",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "need_id": "need:t44:1",
+                "plan_revision": "plan:t44:2",
+                "review_revision": "review:t44:1",
+                "work_revision": "work:t44:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t44:1",
+                "merge_revision": "merge:t44:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "approve_plan"
+                },
+                "source_task": null,
+                "key": "plan_pending",
+                "name": "Plan ready \u00b7 approve",
+                "detail": "Fixture canonical plan_pending",
+                "colour": "amber"
+              },
+              "need": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "plan_state": "pending",
+        "input_queued": false,
+        "notes_appended": false
+      }
+    }
+  ]
+}

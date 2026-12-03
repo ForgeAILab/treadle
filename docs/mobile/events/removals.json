@@ -1,0 +1,105 @@
+{
+  "type": "changes",
+  "cursor": {
+    "epoch": "30000000-0000-4000-8000-000000000001",
+    "seq": 12
+  },
+  "at": 1793520002000,
+  "projects": [],
+  "tasks": [
+    {
+      "project_id": "1111222233334444",
+      "id": "t42",
+      "title": "Shared fixture workspace",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t42",
+      "settled": false,
+      "status": "working",
+      "activity_status": "waiting",
+      "phase": "working",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": null,
+        "key": "working",
+        "name": "Working",
+        "detail": "Fixture canonical working",
+        "colour": "accent"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t42:2",
+        "run_id": "run:1111222233334444:t42:1",
+        "need_id": null,
+        "plan_revision": "plan:t42:1",
+        "review_revision": "review:t42:1",
+        "work_revision": "work:t42:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t42:1",
+        "merge_revision": "merge:t42:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "last_progress_at": 1793520000000
+    }
+  ],
+  "needs": [],
+  "terminals": [],
+  "removed": [
+    {
+      "entity": "need",
+      "project_id": "1111222233334444",
+      "id": "need:t43:1"
+    },
+    {
+      "entity": "terminal",
+      "project_id": "1111222233334444",
+      "id": "t43"
+    },
+    {
+      "entity": "task",
+      "project_id": "1111222233334444",
+      "id": "t43"
+    },
+    {
+      "entity": "project",
+      "project_id": "aaaabbbbccccdddd",
+      "id": "aaaabbbbccccdddd"
+    }
+  ],
+  "attention": []
+}

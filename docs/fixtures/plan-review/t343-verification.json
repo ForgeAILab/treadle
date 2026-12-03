@@ -1,0 +1,41 @@
+{
+  "code_commit": "5cd0dd8",
+  "fixture_pid": 19810,
+  "plan_tab_closed_after_approval": true,
+  "first_pending_step_input": "Plan approved. Start step 1.",
+  "approved_profile": "codex",
+  "source_scope_after_approval": {
+    "owns": [],
+    "shares": [
+      "specs/app.md",
+      "tests/login.test.ts"
+    ]
+  },
+  "peer_scope_after_approval": {
+    "owns": [
+      "tests/login.test.ts"
+    ],
+    "shares": []
+  },
+  "peer_guard_policy_matches_record": true,
+  "approval_off_kept_plan_pending": true,
+  "settings_on_updated_open_plan_header": true,
+  "runner_selection_verified": [
+    "codex",
+    "codex:fixture",
+    "codex"
+  ],
+  "lead_selection_verified": [
+    "workspace",
+    "request",
+    "workspace"
+  ],
+  "shared_files_open_peer": 1,
+  "shared_files_settled_peer": 0,
+  "blank_send_back_rejected": true,
+  "long_document_scrolled_to_lead_control": true,
+  "captures": "release; debug accessibility baseline documented in debug-ax.md",
+  "fixture_app_closed": true,
+  "fixture_backend_closed": true,
+  "fake_peer_stopped": true
+}

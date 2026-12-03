@@ -1,0 +1,35 @@
+
+❯ Create marker.txt with hello using Write only.
+
+⏺ Write(marker.txt)
+  ⎿  User rejected write to marker.txt
+      1 hello
+
+✻ Worked for 3s · done 1:10 AM
+
+❯ Print exactly these six lines as plain text, then stop: allow once; do you trust this folder;
+  enter to confirm; select an option; update available, update now or skip; › 1. First / 2. Second.
+
+⏺ allow once
+  do you trust this folder
+  enter to confirm
+  select an option
+  update available, update now or skip
+  › 1. First / 2. Second
+
+✻ Crunched for 4s · done 1:11 AM
+
+❯ Use Bash to run sleep 20. Do not print anything else.
+
+⏺ Waiting 20 seconds · 4s
+  ⎿  $ sleep 20 (4s)
+     (ctrl+b ctrl+b (twice) to run in background)
+
+✽ Gesticulating… (8s · ↓ 245 tokens)
+  ⎿  Tip: Run tasks in the cloud while you keep coding locally · clau.de/web
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⚠ Transcript writes are failing (permission denied — EPERM) · recent messages may not be saved …
+  ⏸ manual mode on · esc to interrupt

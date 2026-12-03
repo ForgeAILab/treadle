@@ -1,0 +1,96 @@
+/*
+ * Treadle design tokens.
+ * Source of truth: app/src/theme.rs (build 74ba87fa, 2026-11-06).
+ * The comment after each value names the Rust constant; an app test fails when
+ * they differ. Tokens marked "add" have no constant yet.
+ */
+:root {
+  /* Surfaces: tonal steps, darkest to lightest */
+  --background: #0c0f14;      /* BACKGROUND (terminal default background) */
+  --panel: #0e0f11;           /* PANEL: sidebars, inspector, settings nav */
+  --tab-bar: #202226;         /* TAB_BAR: title bar, tab strip */
+  --chrome: #303236;          /* CHROME: active tab, raised controls */
+  --hover: #242a33;           /* HOVER */
+  --selected: #293b5b;        /* SELECTED */
+  --border: #30343b;          /* BORDER */
+  --guide: #252a32;           /* GUIDE: tree guides, subtle rules */
+  --field: #15181d;           /* FIELD: input and select fill (between background and hover) */
+  --popover: #1a1d22;         /* POPOVER: menus, tooltips */
+  --qr-light: #ffffff;        /* add: pairing QR quiet zone only; scanners need true white */
+
+  /* Text */
+  --text: #dce0e5;            /* TEXT (terminal default foreground) */
+  --muted: #a0a4ab;           /* MUTED: secondary text */
+  --faint: #6e737b;           /* FAINT: placeholder, disabled, separators in text */
+
+  /* Status and accent */
+  --accent: #74ade8;          /* ACCENT: links, focus, toggles, selection text */
+  --green: #a1c181;           /* GREEN: done, passed, added lines */
+  --amber: #dec184;           /* AMBER: needs you */
+  --red: #d07277;             /* RED: failed, disconnected, removed lines */
+  --claude: #d97757;          /* CLAUDE_ORANGE: Claude agent mark only */
+  --accent-soft: rgba(116, 173, 232, 0.14);  /* ACCENT_SOFT: accent tint fill */
+  --amber-soft: rgba(222, 193, 132, 0.12);   /* AMBER_SOFT: needs-you tint fill */
+  --red-soft: rgba(208, 114, 119, 0.12);     /* RED_SOFT: failure tint fill */
+  --green-soft: rgba(161, 193, 129, 0.12);   /* GREEN_SOFT: success tint fill */
+
+  /* Type */
+  --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+  --text-ui: 13px;            /* UI_TEXT */
+  --text-small: 12px;         /* SMALL_TEXT */
+  --text-detail: 11px;        /* DETAIL_TEXT */
+  --text-page-title: 18px;    /* PAGE_TITLE_TEXT, weight 500 */
+  --text-section: 13px;       /* SECTION_HEADING_TEXT, weight 600 */
+  --text-stat: 20px;          /* STAT_VALUE_TEXT, weight 500 */
+  --line-body: 20px;          /* BODY_LINE_HEIGHT */
+  --line-row: 16px;           /* SETTINGS_ROW_LINE_HEIGHT */
+  --line-terminal: 16px;      /* LINE_TERMINAL: terminal cell height for 12px mono (box drawing joins) */
+
+  /* Spacing (4px base) */
+  --space-1: 4px;             /* SPACE_1 */
+  --space-2: 8px;             /* SPACE_2 */
+  --space-3: 12px;            /* SPACE_3 */
+  --space-4: 16px;            /* SPACE_4 */
+  --space-6: 24px;            /* SECTION_SPACE */
+  --space-8: 32px;            /* SETTINGS_CONTENT_PADDING */
+  --indent: 14px;             /* INDENT */
+  --tree-indent: 18px;        /* TREE_INDENT */
+
+  /* Sizes */
+  --icon: 14px;               /* ICON */
+  --icon-sm: 12px;            /* ICON_SM: crumb branch glyph, disclosure, link chevrons */
+  --icon-lg: 16px;            /* ICON_LG: toolbar and nav icons */
+  --control: 24px;            /* CONTROL: icon buttons, small buttons, segments */
+  --field-height: 28px;       /* FIELD_HEIGHT: select, stepper, text input in Settings */
+  --row: 28px;                /* ROW */
+  --tab-height: 32px;         /* TAB_HEIGHT */
+  --title-height: 34px;       /* TITLE_HEIGHT */
+  --status-height: 28px;      /* STATUS_HEIGHT */
+  --badge-dot: 6px;           /* BADGE_DOT */
+  --project-width: 250px;     /* PROJECT_WIDTH: left sidebar */
+  --inspector-width: 380px;   /* INSPECTOR_WIDTH: right panel */
+  --body-max: 680px;          /* BODY_MAX_WIDTH */
+  --tooltip-max: 320px;       /* TOOLTIP_MAX_WIDTH */
+  --settings-nav: 226px;      /* SETTINGS_NAV_WIDTH */
+  --settings-control: 220px;  /* SETTINGS_SELECT_WIDTH: the one control column width */
+  --settings-number: 88px;    /* SETTINGS_NUMBER_WIDTH */
+  --settings-row-min: 40px;   /* SETTINGS_ROW_MIN_HEIGHT */
+  --nav-child: 24px;          /* NAV_CHILD: Settings nav section child row (= --control) */
+  --hover-bleed: 8px;         /* HOVER_BLEED: list and setting row hover extends past the text column */
+  --qr-module: 3px;           /* add: pairing QR module (pages/remote.rs) */
+
+  /* Shape */
+  --radius-row: 3px;          /* ROW_RADIUS */
+  --radius-chip: 4px;         /* SETTINGS_CHIP_RADIUS, SETTINGS_SCOPE_SEGMENT_RADIUS */
+  --radius-control: 6px;      /* CONTROL_RADIUS, SETTINGS_SCOPE_RADIUS: buttons, fields, cards */
+  --radius-full: 999px;
+
+  /* Depth: tonal shift plus 1px borders; shadow only on floating layers */
+  --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--border);
+
+  /* Motion */
+  --t-micro: 120ms;
+  --t-standard: 200ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}

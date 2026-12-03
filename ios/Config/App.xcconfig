@@ -1,0 +1,3 @@
+TREADLE_BUNDLE_ID = dev.treadle.iphone
+// Optional Personal Team and unique bundle identifier, never committed.
+#include? "../Local.xcconfig"

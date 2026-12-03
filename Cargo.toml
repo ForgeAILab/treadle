@@ -1,0 +1,58 @@
+[package]
+name = "treadle"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "An agent-driven workbench: a plan tree of tasks, each a CLI agent in its own git worktree"
+default-run = "treadle"
+
+[profile.release]
+strip = true
+
+[[bin]]
+name = "treadle"
+path = "src/main.rs"
+
+[[bin]]
+name = "treadle-pty-host"
+path = "src/pty_host/main.rs"
+test = false
+bench = false
+
+[[test]]
+name = "pty_host_process"
+path = "src/pty_host/process_test.rs"
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.8", features = ["ws"] }
+bytes = "1"
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.29"
+dirs = "6"
+futures-util = "0.3"
+ghostty-vt = { version = "=0.8.0", features = ["png"] }
+ignore = "0.4"
+hyper = { version = "1", features = ["http1", "server", "client"] }
+hyper-util = { version = "0.1", features = ["tokio", "service"] }
+portable-pty = "0.9"
+rcgen = { version = "0.14", default-features = false, features = ["pem", "ring"] }
+reqwest = { version = "0.12", default-features = false, features = ["json"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pemfile = "2"
+regex = "1"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+subtle = "2.6"
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+tokio-tungstenite = "0.27"
+tower = { version = "0.5", features = ["util"] }
+x509-parser = "0.18"
+zstd = "0.13"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

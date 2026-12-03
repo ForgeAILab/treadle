@@ -1,0 +1,53 @@
+{
+  "ids": {
+    "working": "t2",
+    "question": "t3",
+    "idle": "t4"
+  },
+  "agents": {
+    "working": {
+      "status": "working",
+      "chat_title": "Fix lease expiry",
+      "need_id": null,
+      "glance": {
+        "title": "Fix lease expiry",
+        "text": "The renewal used the local clock, so a skewed host let the lease lapse early. I switched it to the server clock and added a skew test. Running the focused tests now.",
+        "at_ms": 1794034627537,
+        "source": "claude_transcript"
+      },
+      "cached_glance_ms": 0.41,
+      "state_has_words": false
+    },
+    "question": {
+      "status": "waiting",
+      "chat_title": "Pick the migration order",
+      "need_id": "0300ffb0-9f2d-4222-a516-3258c94df2b2",
+      "glance": {
+        "title": "Pick the migration order",
+        "text": "Should I run the backfill before the index change? The backfill is safer first but holds the table for about two minutes.",
+        "at_ms": 1794034627620,
+        "source": "claude_transcript"
+      },
+      "cached_glance_ms": 0.4,
+      "state_has_words": false
+    },
+    "idle": {
+      "status": "hibernated",
+      "chat_title": null,
+      "need_id": null,
+      "glance": {
+        "title": null,
+        "text": "Wrote 24 lines\nDocumented the retry policy in docs/retries.md: three attempts, doubling from 200 ms,\ncapped at 5 s. Nothing else is pending.",
+        "at_ms": null,
+        "source": "snapshot"
+      },
+      "cached_glance_ms": 0.26,
+      "state_has_words": null
+    }
+  },
+  "terminals": {
+    "t2": "Fix lease expiry",
+    "t3": "Pick the migration order",
+    "t4": null
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "events": [
+    {
+      "at": 1793605953163,
+      "detail": "Reproduced with delayed session responses.",
+      "kind": "step",
+      "target": {
+        "kind": "step",
+        "step": "1",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Reproduce the login race"
+    },
+    {
+      "at": 1793606553163,
+      "detail": "Kept the existing assertions.",
+      "kind": "step",
+      "target": {
+        "kind": "step",
+        "step": "2",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Wait for the session response"
+    },
+    {
+      "at": 1793606753163,
+      "detail": "cargo test login",
+      "kind": "check",
+      "target": {
+        "kind": "check",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Check passed"
+    },
+    {
+      "at": 1793606853163,
+      "detail": "Focused checks passed. Existing assertions remain.",
+      "kind": "review",
+      "target": {
+        "kind": "review",
+        "requested_at": 1793606653163,
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Review passed"
+    },
+    {
+      "at": 1793607153000,
+      "detail": "8afed469",
+      "kind": "commit",
+      "target": {
+        "kind": "commit",
+        "sha": "8afed4693d5a16ffa2da6a3beb6d694c652280a2",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Wait for the login session response"
+    },
+    {
+      "at": 1793607153000,
+      "detail": "9f878a4a",
+      "kind": "commit",
+      "target": {
+        "kind": "commit",
+        "sha": "9f878a4ab77fbc856317c122ba34eb56fa560c58",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Verify the login assertions"
+    },
+    {
+      "at": 1793607153000,
+      "detail": "2 files · +2 −0",
+      "kind": "diff",
+      "target": {
+        "kind": "diff",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "Branch changes"
+    },
+    {
+      "at": 1793607154672,
+      "detail": "Which checks should I run?\n1. Focused checks\n2. Full suite",
+      "kind": "need",
+      "target": {
+        "kind": "need",
+        "task": "question"
+      },
+      "task": "question",
+      "title": "Needs you"
+    },
+    {
+      "at": 1793607155141,
+      "detail": "Keep the existing assertions.",
+      "kind": "tell",
+      "target": {
+        "kind": "tell",
+        "task": "workspace"
+      },
+      "task": "workspace",
+      "title": "You said"
+    }
+  ],
+  "needs": [
+    {
+      "kind": "permission",
+      "need_id": "75a740cd-34dc-45fa-8185-25bb7c26e3ac",
+      "options": [
+        {
+          "action": "answer_need",
+          "label": "Focused checks",
+          "option_id": "39a94654ca4259d37ef25f58d454d623e06f7d161591f9d82af01449a7ec3c47",
+          "semantic": "approve_once"
+        },
+        {
+          "action": "answer_need",
+          "label": "Full suite",
+          "option_id": "40ff97cce0b0aae1d99c777220f9c7ce510670fd4a8f6cfadae540ac45f10e39",
+          "semantic": "approve_once"
+        }
+      ],
+      "project_id": "",
+      "prompt": "Which checks should I run?\n1. Focused checks\n2. Full suite",
+      "run_id": "30b69b307d8f964af0f2f48a8ef20998b40ee060a76a33c86fddfa7f595ae8f7",
+      "since": 1793607154672,
+      "task_id": "question",
+      "text_reply": false,
+      "workspace_id": "workspace"
+    }
+  ],
+  "since": 1793605353163,
+  "task": "workspace",
+  "tells": [
+    {
+      "at": 1793607155141,
+      "task": "workspace",
+      "text": "Keep the existing assertions."
+    }
+  ]
+}

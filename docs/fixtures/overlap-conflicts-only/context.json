@@ -1,0 +1,134 @@
+{
+  "conflict": [
+    {
+      "ignored": false,
+      "resolve_pending": false,
+      "peer_landed": false,
+      "conflict": true,
+      "told_at": 1793597648487,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs:2",
+      "text": "Overlaps t247 in live_status_at (app/views.rs)",
+      "summary": "Overlaps t247 in live_status_at (app/views.rs) \u00b7 Will conflict",
+      "full": "Overlaps t247 in live_status_at (src/app/views.rs) \u00b7 Will conflict",
+      "detail": "Overlaps t247 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt247: Live status\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "tooltip": "Overlaps t247 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt247: Live status\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "colour": "amber",
+      "peer": "t247",
+      "wait": null
+    },
+    {
+      "ignored": false,
+      "resolve_pending": false,
+      "peer_landed": false,
+      "conflict": true,
+      "told_at": 1793597649495,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs:2",
+      "text": "Overlaps t248 in live_status_at (app/views.rs)",
+      "summary": "Overlaps t248 in live_status_at (app/views.rs) \u00b7 Will conflict",
+      "full": "Overlaps t248 in live_status_at (src/app/views.rs) \u00b7 Will conflict",
+      "detail": "Overlaps t248 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt248: Report context\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/app/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/daemon/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "tooltip": "Overlaps t248 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt248: Report context\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/app/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/daemon/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "colour": "amber",
+      "peer": "t248",
+      "wait": null
+    }
+  ],
+  "clean": [
+    {
+      "ignored": false,
+      "resolve_pending": false,
+      "peer_landed": false,
+      "conflict": false,
+      "told_at": 1793597964601,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs",
+      "text": "Overlaps t247 in app/views.rs",
+      "summary": "Overlaps t247 in app/views.rs \u00b7 Same file; merges cleanly",
+      "full": "Overlaps t247 in src/app/views.rs \u00b7 Same file; merges cleanly",
+      "detail": "Overlaps t247 in src/app/views.rs\nSame file; merges cleanly.\nt247: Live status\nlive_status_at (src/app/views.rs): Same file; merges cleanly +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Same file; merges cleanly +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "tooltip": "Overlaps t247 in src/app/views.rs\nSame file; merges cleanly.\nt247: Live status\nlive_status_at (src/app/views.rs): Same file; merges cleanly +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Same file; merges cleanly +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "colour": "muted",
+      "peer": "t247",
+      "wait": null
+    },
+    {
+      "ignored": false,
+      "resolve_pending": false,
+      "peer_landed": false,
+      "conflict": false,
+      "told_at": 1793597649495,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs:23",
+      "text": "Overlaps t248 in report_context (app/views.rs)",
+      "summary": "Overlaps t248 in report_context (app/views.rs) \u00b7 Same file; merges cleanly",
+      "full": "Overlaps t248 in report_context (src/app/views.rs) \u00b7 Same file; merges cleanly",
+      "detail": "Overlaps t248 in report_context (src/app/views.rs)\nSame file; merges cleanly.\nt248: Report context\nreport_context (src/app/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nreport_context (src/daemon/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "tooltip": "Overlaps t248 in report_context (src/app/views.rs)\nSame file; merges cleanly.\nt248: Report context\nreport_context (src/app/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nreport_context (src/daemon/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "colour": "muted",
+      "peer": "t248",
+      "wait": null
+    }
+  ],
+  "resolve": [
+    {
+      "ignored": false,
+      "resolve_pending": true,
+      "peer_landed": false,
+      "conflict": true,
+      "told_at": 1793597964601,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs:2",
+      "text": "Overlaps t247 in live_status_at (app/views.rs)",
+      "summary": "Overlaps t247 in live_status_at (app/views.rs) \u00b7 Will conflict",
+      "full": "Overlaps t247 in live_status_at (src/app/views.rs) \u00b7 Will conflict",
+      "detail": "Overlaps t247 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt247: Live status\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "tooltip": "Overlaps t247 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt247: Live status\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at 8735470.",
+      "colour": "amber",
+      "peer": "t247",
+      "wait": null
+    },
+    {
+      "ignored": false,
+      "resolve_pending": false,
+      "peer_landed": false,
+      "conflict": true,
+      "told_at": 1793597965618,
+      "tell": true,
+      "paths": [
+        "src/app/views.rs",
+        "src/daemon/views.rs"
+      ],
+      "location": "app/views.rs:2",
+      "text": "Overlaps t248 in live_status_at (app/views.rs)",
+      "summary": "Overlaps t248 in live_status_at (app/views.rs) \u00b7 Will conflict",
+      "full": "Overlaps t248 in live_status_at (src/app/views.rs) \u00b7 Will conflict",
+      "detail": "Overlaps t248 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt248: Report context\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/app/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/daemon/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "tooltip": "Overlaps t248 in live_status_at (src/app/views.rs)\nWill conflict: Git reports a conflict.\nt248: Report context\nlive_status_at (src/app/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/app/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nlive_status_at (src/daemon/views.rs): Will conflict +1/-1; removed: let value = 1;; added: let value = 4;\nreport_context (src/daemon/views.rs): Will conflict +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at b9b4b33, includes uncommitted edits.",
+      "colour": "amber",
+      "peer": "t248",
+      "wait": null
+    }
+  ]
+}

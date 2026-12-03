@@ -1,0 +1,2 @@
+{"type":"assistant","sessionId":"session","message":{"id":"thinking","role":"assistant","content":[{"type":"thinking","thinking":"Tracing the remaining execution paths."}]}}
+{"type":"assistant","sessionId":"session","message":{"id":"tool","role":"assistant","content":[{"type":"tool_use","id":"fixture-call","name":"Bash","input":{"command":"cargo test monitor"}}]}}

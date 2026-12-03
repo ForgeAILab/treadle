@@ -1,0 +1,58 @@
+{
+  "workspace-foreground-click.json": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71590
+  },
+  "idle-click.json": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71590
+  },
+  "project-foreground-click.json": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71590
+  },
+  "closed.json": {
+    "closed": [
+      89652
+    ]
+  }
+}

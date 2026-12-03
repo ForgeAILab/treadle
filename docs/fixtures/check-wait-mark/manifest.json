@@ -1,0 +1,30 @@
+{
+  "captures": {
+    "project-report.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "c23edd0c8dfe84ec20d4d7c9b120a9309806fb478c07f3f069ff66f4d42c58a1"
+    },
+    "sidebar-tooltip.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "7fed9f86c97bf33f6f8345f2c1eead9774a306cba88b784a4ce6060de947501d"
+    },
+    "workspace-report.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "bdac4e323df53e40c2de3fea4cbfedadd3719e0816c5316107b45ded013e59ec"
+    }
+  },
+  "ui_source_sha256": {
+    "app/src/ui/sidebar.rs": "b0a8e7c64a5eff869ac207d25ee47d50f41240a017982468ce57fd5fe5da1c90",
+    "app/src/ui/workspace_ui.rs": "a53a0fba68958532faf3ac1f64957d19b3fa8b72d73dab5b505c35d8ccc453bd",
+    "app/src/workspaces.rs": "e69878cde902c45af3fd459a3a51be784be336fda7fcc8a354ff39a768f94e8f",
+    "app/src/ui/status_marks.rs": "d58a19a87e19896db47c3967a9d4472c4f818683329c0026f551b0934deeb6a3"
+  },
+  "focused_tests": {
+    "passed": 3,
+    "rendered_states": 2696
+  },
+  "fixture_daemon_closed": true
+}

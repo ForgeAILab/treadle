@@ -1,0 +1,54 @@
+{
+  "merge": {
+    "check": [
+      {
+        "paths": [
+          "src/**",
+          "tests/**",
+          "scripts/pty-host-upgrade-fixture.py",
+          "Cargo.*",
+          "build.rs",
+          "app/src/**",
+          "app/tests/**/*.rs",
+          "app/tests/data/fixture_app.py",
+          "app/assets/icon/treadle-256.png",
+          "app/docs/fixtures/review-status/report-reviewing.png",
+          "app/vendor/gpui-cn/src/terminal/png.rs",
+          "**/*.md",
+          "**/.gitignore",
+          "**/.ignore",
+          ".worktreeinclude",
+          "docs/mobile/actions/dispatch.json",
+          "docs/mobile/events/replacements.json",
+          "docs/mobile/pairing/admin.json",
+          "docs/mobile/plans/two-documents.json",
+          "docs/mobile/plans/unavailable.json",
+          "docs/mobile/snapshots/all-open.json",
+          "docs/mobile/status/merge-attention.json"
+        ],
+        "run": "cargo test --offline"
+      },
+      {
+        "paths": [
+          "app/**",
+          "src/**",
+          "Cargo.*",
+          "build.rs",
+          "tests/support/mod.rs",
+          "tests/data/message_agent.py",
+          "docs/mobile/pairing/admin.json",
+          "docs/mobile/pairing/exchanges.json",
+          "docs/mobile/logs/audit.json",
+          "docs/mobile/status/merge-attention.json"
+        ],
+        "run": "bash app/scripts/test.sh"
+      },
+      {
+        "paths": ["ios/**", "docs/mobile/**", "app/DESIGN.md"],
+        "run": "bash ios/scripts/check.sh"
+      }
+    ],
+    "check_timeout": 1800,
+    "resolve_timeout": 600
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "settled": {
+    "no_close_button": true,
+    "no_close_menu_item": true,
+    "cmd_w_kept_report": true,
+    "menu_items": [
+      "Close Others",
+      "Close to the Right",
+      "Close All in This Pane",
+      "Move to New Pane Right",
+      "Move to New Pane Down"
+    ],
+    "native_menu_verified": true,
+    "cmd_w_delivery_verified": false
+  },
+  "page_memory": {
+    "live_page": "Files",
+    "settled_page": "Agents",
+    "returned_live_report_page": "Files",
+    "verified": true
+  },
+  "live": {
+    "close_button_present": true,
+    "close_button_removed_report_tab": true
+  }
+}

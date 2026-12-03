@@ -1,0 +1,30 @@
+{
+  "captures": {
+    "working-agent-row.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "ad9ec5791b9aebe62eb2a5ae138e732669c82fa897b9699ce9fda790795771fe"
+    },
+    "needs-you-overview.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "d0a638de672e60d40ddab62eb462173a338ef383d1f0b7171d0e2037dea6f2b6"
+    },
+    "hibernated-tab.png": {
+      "width": 1441,
+      "height": 920,
+      "sha256": "2b8c2c67588efee83559147c0aea8d4b4cd79709ca231fdcb61eb8f359b51648"
+    }
+  },
+  "build_id": "0.1.0+7bc04be3818376cdde545c21e3011a20897f4c4e",
+  "source_sha256": {
+    "app/src/ui/glance.rs": "0489a2bc4aa8b98f61a95ecb4e6994769d60482c59913f7d44609e4370a6eea1",
+    "app/src/ui/sidebar.rs": "83dccacb9dc373bc1eaf56a507430533da58b5a2f78be9412fb8035852e4cd89",
+    "app/src/ui/default_overview.rs": "2b7e30d80dafbc35a99d8e6bf7795eebcede6f22f197d1a09ee9f57fedc52859",
+    "app/src/ui/workspace_ui.rs": "765631563dd5afb9f5edb4f85641aecfc0edf457c84e7706cdf82227b8bc1a1b",
+    "app/src/workspace_tabs.rs": "3f438075b8b4a1c42c12f4ef655b0bf666276af51baa7d6064e7020db39ed6a7",
+    "src/daemon/glance.rs": "57deae494b39c41f88d5bd06b3a44f6c941b3549eb84b0c553b3460fd0e86314",
+    "src/program_status.rs": "a9e9c2f98013923ff69f590e3ea4557d4d252fb9328f7c7e045f2f9b48563a5e"
+  },
+  "fixture_daemon_closed": true
+}

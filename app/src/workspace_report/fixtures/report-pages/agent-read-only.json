@@ -1,0 +1,30 @@
+{
+  "before": {
+    "id": "report",
+    "process": null,
+    "session": {
+      "agent": "codex",
+      "id": "fixture-report"
+    },
+    "saved_screen": true,
+    "canonical_agent_status": "hibernated"
+  },
+  "after": {
+    "id": "report",
+    "process": null,
+    "session": {
+      "agent": "codex",
+      "id": "fixture-report"
+    },
+    "saved_screen": true,
+    "canonical_agent_status": "hibernated"
+  },
+  "copy_rendered_ui_test": "passed",
+  "native_clipboard_check": "inconclusive: helper sandbox failure; no restoration claim",
+  "key_attempt_text_unchanged": {
+    "characters": 2377,
+    "before_sha256": "fb4c31196a5006350582f05ae6b04524975b5284883d4201457d5812984ef66e",
+    "after_sha256": "fb4c31196a5006350582f05ae6b04524975b5284883d4201457d5812984ef66e"
+  },
+  "native_editor_focus_verified": false
+}

@@ -1,0 +1,3 @@
+// Copy to Local.xcconfig and fill in your Personal Team if building in Xcode.
+DEVELOPMENT_TEAM =
+TREADLE_BUNDLE_ID = dev.treadle.iphone

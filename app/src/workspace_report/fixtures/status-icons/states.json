@@ -1,0 +1,55 @@
+{
+  "fixture_pid": 79776,
+  "window": 71549,
+  "dimensions": [
+    1441,
+    920
+  ],
+  "queue_head_check": "sleep 600",
+  "cases": [
+    {
+      "workspace": "workspace",
+      "title": "Report status icon fixture: needs-you",
+      "key": "plan_pending",
+      "name": "Plan ready \u00b7 approve",
+      "merge": {
+        "key": "none",
+        "name": "",
+        "position": null
+      }
+    },
+    {
+      "workspace": "report",
+      "title": "Report status icon fixture: conflicts",
+      "key": "conflicts",
+      "name": "Conflicts with main",
+      "merge": {
+        "key": "conflicts",
+        "name": "Conflicts",
+        "position": null
+      }
+    },
+    {
+      "workspace": "held",
+      "title": "Report status icon fixture: queued",
+      "key": "merge_queued",
+      "name": "Queued #2",
+      "merge": {
+        "key": "queued",
+        "name": "Queued #2",
+        "position": 2
+      }
+    },
+    {
+      "workspace": "done",
+      "title": "Report status icon fixture: merged",
+      "key": "merged",
+      "name": "Merged",
+      "merge": {
+        "key": "merged",
+        "name": "Merged",
+        "position": null
+      }
+    }
+  ]
+}

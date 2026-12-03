@@ -1,0 +1,950 @@
+{
+  "version": 1,
+  "machine_id": "10000000-0000-4000-8000-000000000001",
+  "captured_at": 1793520000000,
+  "scope": {
+    "projects": [
+      "1111222233334444"
+    ]
+  },
+  "cursor": {
+    "epoch": "30000000-0000-4000-8000-000000000001",
+    "seq": 10
+  },
+  "projects": [
+    {
+      "project_id": "1111222233334444",
+      "name": "Fixture Alpha",
+      "git": true,
+      "progress": {
+        "done": 3,
+        "total": 9
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "project_id": "1111222233334444",
+      "id": "root",
+      "title": "Default",
+      "label": null,
+      "workspace": null,
+      "branch": null,
+      "settled": false,
+      "status": "draft",
+      "activity_status": "idle",
+      "phase": "draft",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": null,
+        "key": "draft",
+        "name": "Draft",
+        "detail": "Fixture canonical draft",
+        "colour": "muted"
+      },
+      "progress": {
+        "done": 0,
+        "total": 0
+      },
+      "steps": [],
+      "has_terminal": false,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:root:1",
+        "run_id": null,
+        "need_id": null,
+        "plan_revision": "plan:root:1",
+        "review_revision": "review:root:1",
+        "work_revision": "work:root:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:root:1",
+        "merge_revision": "merge:root:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "last_progress_at": null
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t42",
+      "title": "Shared fixture workspace",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t42",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Allow the fixture adapter to read the selected file?"
+        },
+        "source_task": "t43",
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t42:1",
+        "run_id": "run:1111222233334444:t42:1",
+        "need_id": "need:t43:1",
+        "plan_revision": "plan:t42:1",
+        "review_revision": "review:t42:1",
+        "work_revision": "work:t42:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t42:1",
+        "merge_revision": "merge:t42:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793519760000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t43",
+      "title": "Fixture guest",
+      "label": null,
+      "workspace": "t42",
+      "branch": "treadle/t42",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Allow the fixture adapter to read the selected file?"
+        },
+        "source_task": null,
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+        "run_id": "run:1111222233334444:t43:1",
+        "need_id": "need:t43:1",
+        "plan_revision": "plan:t43:1",
+        "review_revision": "review:t43:1",
+        "work_revision": "work:t43:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t43:1",
+        "merge_revision": "merge:t43:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793498400000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t44",
+      "title": "Fixture plan",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t44",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "idle",
+      "phase": "plan_pending",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "approve_plan"
+        },
+        "source_task": null,
+        "key": "plan_pending",
+        "name": "Plan ready · approve",
+        "detail": "Fixture canonical plan_pending",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+        "run_id": "run:1111222233334444:t44:1",
+        "need_id": "need:t44:1",
+        "plan_revision": "plan:t44:1",
+        "review_revision": "review:t44:1",
+        "work_revision": "work:t44:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t44:1",
+        "merge_revision": "merge:t44:1"
+      },
+      "plan": {
+        "required": true,
+        "state": "pending"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793519280000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t45",
+      "title": "Fixture review",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t45",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "idle",
+      "phase": "awaiting_you",
+      "workspace_status": {
+        "agents": [],
+        "gate": "review",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "review"
+        },
+        "source_task": null,
+        "key": "awaiting_you",
+        "name": "Awaiting your review",
+        "detail": "Fixture canonical awaiting_you",
+        "colour": "accent"
+      },
+      "progress": {
+        "done": 1,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "done",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": false,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:1",
+        "run_id": "run:1111222233334444:t45:1",
+        "need_id": "need:t45:1",
+        "plan_revision": "plan:t45:1",
+        "review_revision": "review:t45:1",
+        "work_revision": "work:t45:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t45:1",
+        "merge_revision": "merge:t45:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": {
+        "state": "passed",
+        "summary": "Fixture agent review passed; awaiting human.",
+        "requested_at": 1793519940000,
+        "finished_at": 1793519970000
+      },
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793519940000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t46",
+      "title": "Fixture ready to merge",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t46",
+      "settled": false,
+      "status": "done",
+      "activity_status": "idle",
+      "phase": "ready",
+      "workspace_status": {
+        "agents": [],
+        "gate": "ready",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": null,
+        "key": "ready",
+        "name": "Ready to merge",
+        "detail": "Fixture canonical ready",
+        "colour": "green"
+      },
+      "progress": {
+        "done": 1,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "done",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": false,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t46:1",
+        "run_id": "run:1111222233334444:t46:1",
+        "need_id": null,
+        "plan_revision": "plan:t46:1",
+        "review_revision": "review:t46:1",
+        "work_revision": "work:t46:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t46:1",
+        "merge_revision": "merge:t46:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": false,
+      "last_progress_at": 1793516400000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t47",
+      "title": "Fixture held merge",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t47",
+      "settled": false,
+      "status": "done",
+      "activity_status": "idle",
+      "phase": "held",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "held",
+          "name": "Held",
+          "position": null
+        },
+        "needs": null,
+        "source_task": null,
+        "key": "held",
+        "name": "Held",
+        "detail": "Fixture canonical held",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 1,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "done",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": false,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t47:1",
+        "run_id": "run:1111222233334444:t47:1",
+        "need_id": "need:t47:1",
+        "plan_revision": "plan:t47:1",
+        "review_revision": "review:t47:1",
+        "work_revision": "work:t47:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t47:1",
+        "merge_revision": "merge:t47:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "held",
+        "position": null,
+        "reason": "Fixture check failed",
+        "when_ready": false,
+        "settle": false
+      },
+      "check": {
+        "state": "failed",
+        "command": "fixture-check",
+        "log_available": true
+      },
+      "unseen": true,
+      "last_progress_at": 1793512800000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t48",
+      "title": "Fixture unsupported dialog",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t48",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Fixture adapter cannot safely classify this dialog."
+        },
+        "source_task": null,
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t48:1",
+        "run_id": "run:1111222233334444:t48:1",
+        "need_id": "need:t48:1",
+        "plan_revision": "plan:t48:1",
+        "review_revision": "review:t48:1",
+        "work_revision": "work:t48:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t48:1",
+        "merge_revision": "merge:t48:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793518200000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t49",
+      "title": "Fixture text reply",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t49",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Which fixture should be included?"
+        },
+        "source_task": null,
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+        "run_id": "run:1111222233334444:t49:1",
+        "need_id": "need:t49:1",
+        "plan_revision": "plan:t49:1",
+        "review_revision": "review:t49:1",
+        "work_revision": "work:t49:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t49:1",
+        "merge_revision": "merge:t49:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793433600000
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t50",
+      "title": "Fixture saved terminal",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t50",
+      "settled": false,
+      "status": "hibernated",
+      "activity_status": "hibernated",
+      "phase": "hibernated",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": null,
+        "key": "hibernated",
+        "name": "Hibernated",
+        "detail": "Fixture canonical hibernated",
+        "colour": "muted"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": false,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t50:1",
+        "run_id": "run:1111222233334444:t50:1",
+        "need_id": null,
+        "plan_revision": "plan:t50:1",
+        "review_revision": "review:t50:1",
+        "work_revision": "work:t50:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t50:1",
+        "merge_revision": "merge:t50:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": false,
+      "last_progress_at": 1793260800000
+    }
+  ],
+  "needs": [
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t43",
+      "workspace_id": "t42",
+      "need_id": "need:t43:1",
+      "run_id": "run:1111222233334444:t43:1",
+      "kind": "permission",
+      "prompt": "Allow the fixture adapter to read the selected file?",
+      "text_reply": false,
+      "options": [
+        {
+          "option_id": "opt:7f1",
+          "label": "Approve once",
+          "semantic": "approve_once",
+          "action": "answer_need"
+        },
+        {
+          "option_id": "opt:a09",
+          "label": "Approve for session",
+          "semantic": "approve_session",
+          "action": "answer_need"
+        },
+        {
+          "option_id": "opt:2bc",
+          "label": "Deny",
+          "semantic": "deny",
+          "action": "answer_need"
+        }
+      ],
+      "since": 1793519760000
+    },
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t44",
+      "workspace_id": "t44",
+      "need_id": "need:t44:1",
+      "run_id": "run:1111222233334444:t44:1",
+      "kind": "approve_plan",
+      "prompt": "Review the proposed fixture steps.",
+      "text_reply": false,
+      "options": [],
+      "since": 1793519520000
+    },
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t45",
+      "workspace_id": "t45",
+      "need_id": "need:t45:1",
+      "run_id": "run:1111222233334444:t45:1",
+      "kind": "review",
+      "prompt": "Review the current fixture tree.",
+      "text_reply": false,
+      "options": [],
+      "since": 1793519280000
+    },
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t47",
+      "workspace_id": "t47",
+      "need_id": "need:t47:1",
+      "run_id": "run:1111222233334444:t47:1",
+      "kind": "merge_held",
+      "prompt": "Fixture check failed; inspect the retained log.",
+      "text_reply": false,
+      "options": [],
+      "since": 1793519040000
+    },
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t48",
+      "workspace_id": "t48",
+      "need_id": "need:t48:1",
+      "run_id": "run:1111222233334444:t48:1",
+      "kind": "unsupported",
+      "prompt": "Fixture adapter cannot safely classify this dialog.",
+      "text_reply": false,
+      "options": [
+        {
+          "option_id": "opt:terminal:91",
+          "label": "Open terminal",
+          "semantic": "open_terminal",
+          "action": null
+        }
+      ],
+      "since": 1793518800000
+    },
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t49",
+      "workspace_id": "t49",
+      "need_id": "need:t49:1",
+      "run_id": "run:1111222233334444:t49:1",
+      "kind": "reply",
+      "prompt": "Which fixture should be included?",
+      "text_reply": true,
+      "options": []
+    }
+  ],
+  "terminals": [
+    {
+      "project_id": "1111222233334444",
+      "id": "t42",
+      "workspace_id": "t42",
+      "kind": "agent",
+      "title": "Shared fixture workspace",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t42:1",
+      "saved_screen": false,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t43",
+      "workspace_id": "t42",
+      "kind": "agent",
+      "title": "Fixture guest",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t43:1",
+      "saved_screen": false,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t44",
+      "workspace_id": "t44",
+      "kind": "agent",
+      "title": "Fixture plan",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t44:1",
+      "saved_screen": false,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t48",
+      "workspace_id": "t48",
+      "kind": "agent",
+      "title": "Fixture unsupported dialog",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t48:1",
+      "saved_screen": false,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t49",
+      "workspace_id": "t49",
+      "kind": "agent",
+      "title": "Fixture text reply",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t49:1",
+      "saved_screen": false,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t50",
+      "workspace_id": "t50",
+      "kind": "agent",
+      "title": "Fixture saved terminal",
+      "status": "hibernated",
+      "run_id": "run:1111222233334444:t50:1",
+      "saved_screen": true,
+      "control": {
+        "controller": null,
+        "idle_deadline": null,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    }
+  ]
+}

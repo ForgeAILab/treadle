@@ -1,0 +1,496 @@
+[
+  {
+    "action": [
+      "click",
+      "140",
+      "168",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "140",
+      "140",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "1200",
+      "140",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "80",
+      "84",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "300",
+      "50",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "410",
+      "50",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "140",
+      "196",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "650",
+      "360",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "300",
+      "50",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "click",
+      "650",
+      "360",
+      "--right",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  },
+  {
+    "action": [
+      "key",
+      "escape",
+      "--mode",
+      "foreground"
+    ],
+    "receipt": {
+      "attempts": [
+        {
+          "delivered": true,
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "delivered": true,
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 66870
+    }
+  }
+]

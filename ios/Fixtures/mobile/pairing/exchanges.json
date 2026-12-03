@@ -1,0 +1,297 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "create_qr",
+      "precondition": "local socket; endpoint freshly verified at T",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/pairings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "pairing_id": "40000000-0000-4000-8000-000000000001",
+          "qr": {
+            "version": 1,
+            "origin": "https://100.101.102.103:57420",
+            "machine_id": "10000000-0000-4000-8000-000000000001",
+            "secret": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+            "expires_at": 1793520120000,
+            "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      }
+    },
+    {
+      "name": "local_qr_status",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/pairings/40000000-0000-4000-8000-000000000001",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "pairing_id": "40000000-0000-4000-8000-000000000001",
+          "state": "qr",
+          "expires_at": 1793520120000,
+          "device_name": null,
+          "device_id": null
+        }
+      }
+    },
+    {
+      "name": "submit_qr",
+      "precondition": "at T+7000; consumes QR and persists device before returning its credential once",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/pair",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "secret": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+          "device_name": "Fixture iPhone"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "device_id": "20000000-0000-4000-8000-000000000001",
+          "token": "AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "created_at": 1793520007000,
+          "scope": {
+            "projects": "all_open",
+            "actions": [
+              "needs",
+              "approvals",
+              "merge",
+              "terminal"
+            ]
+          },
+          "machine_name": "Fixture Mac"
+        }
+      },
+      "effects": {
+        "persist_token_digest_only": true,
+        "consume_qr": true,
+        "audit_action": "pair"
+      }
+    },
+    {
+      "name": "local_paired_status",
+      "precondition": "after successful QR POST; remains observable after the QR deadline",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/pairings/40000000-0000-4000-8000-000000000001",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "pairing_id": "40000000-0000-4000-8000-000000000001",
+          "state": "paired",
+          "expires_at": 1793520120000,
+          "device_name": "Fixture iPhone",
+          "device_id": "20000000-0000-4000-8000-000000000001"
+        }
+      }
+    },
+    {
+      "name": "reused_qr",
+      "precondition": "repeat the already successful QR POST",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/pair",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "secret": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+          "device_name": "Fixture iPhone"
+        }
+      },
+      "response": {
+        "status": 401,
+        "headers": {
+          "Cache-Control": "no-store"
+        },
+        "body": {
+          "error": {
+            "code": "invalid_pairing",
+            "message": "invalid pairing"
+          }
+        }
+      }
+    },
+    {
+      "name": "authenticated_session",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "machine_name": "Fixture Mac",
+          "origin": "https://100.101.102.103:57420",
+          "build_id": "fixture+0000000",
+          "device": {
+            "device_id": "20000000-0000-4000-8000-000000000001",
+            "name": "Fixture iPhone",
+            "scope": {
+              "projects": "all_open",
+              "actions": [
+                "needs",
+                "approvals",
+                "merge",
+                "terminal"
+              ]
+            },
+            "created_at": 1793520007000,
+            "last_seen_at": 1793520008000,
+            "revoked_at": null
+          },
+          "capabilities": {
+            "actions": [
+              "answer_need",
+              "tell",
+              "plan_approve",
+              "plan_send_back",
+              "review_verdict",
+              "merge",
+              "merge_when_ready",
+              "cancel",
+              "retry"
+            ],
+            "terminal": true,
+            "logs": true,
+            "notifications": {
+              "direct_foreground": true,
+              "relay": false
+            }
+          },
+          "limits": {
+            "http_per_minute": 120,
+            "event_connections": 1,
+            "terminal_connections": 1,
+            "input_bytes": 65536,
+            "snapshot_bytes": 8388608,
+            "log_bytes": 65536
+          }
+        }
+      }
+    },
+    {
+      "name": "list_devices_local",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/devices",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "devices": [
+            {
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "name": "Fixture iPhone",
+              "scope": {
+                "projects": "all_open",
+                "actions": [
+                  "needs",
+                  "approvals",
+                  "merge",
+                  "terminal"
+                ]
+              },
+              "created_at": 1793520007000,
+              "last_seen_at": 1793520008000,
+              "revoked_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "pairing_audit_local",
+      "precondition": "after the QR POST",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/audit",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "records": [
+            {
+              "at": 1793520007000,
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "project_id": null,
+              "task_id": null,
+              "request_id": null,
+              "action": "pair",
+              "result": "accepted"
+            }
+          ],
+          "next_offset": 159,
+          "eof": true
+        }
+      }
+    },
+    {
+      "name": "revoke_local",
+      "precondition": "",
+      "request": {
+        "method": "DELETE",
+        "path": "/api/remote/devices/20000000-0000-4000-8000-000000000001",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {}
+      },
+      "effects": {
+        "revocation_persisted": true,
+        "socket_close_code": 4001,
+        "control_released": true
+      }
+    }
+  ]
+}

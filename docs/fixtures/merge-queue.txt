@@ -1,0 +1,186 @@
+Three queued workspaces edit feature.txt differently; unrelated work can land during resolution.
+
+$ treadle check --list
+printf 'checked\n' >> .treadle/check-runs
+[exit 0]
+
+$ treadle check --all
+pass: printf 'checked\n' >> .treadle/check-runs
+passed (log: $FIXTURE/project/.treadle/merges/t1-1.log)
+[exit 0]
+
+$ treadle merge t1 t2 t3 --when-ready --keep
+t1: queued
+t2: queued
+t3: queued
+[exit 0]
+
+$ treadle merge --status
+t3: queued waiting (held behind t2 (overlapping files: feature.txt)); predicted conflicts: feature.txt
+t2: conflicts resolve (t2 has open steps: 2); predicted conflicts: feature.txt
+[exit 0]
+
+Unrelated clean work lands while t2 is being resolved; t3 stays held behind t2.
+
+$ treadle task create 'Clean settlement' --module core --step 'Clean feature'
+t4
+[exit 0]
+
+$ treadle dispatch t4 --agent shell -- -c 'exit 0'
+t4 dispatched to shell in $FIXTURE/project/.treadle/worktrees/t4
+[exit 0]
+
+$ treadle step done 1 --task t4
+[exit 0]
+
+$ treadle merge t4
+t4: queued
+t4: refuse: ready; worktrees are clean
+t4: check: run 1 applicable checks
+t4: land: passed
+t4: merged: 6c029ef4d6334f88e9cf41e1ee0fba57f819cfb5
+t4: settle: workspace settled
+[exit 0]
+
+$ treadle step start 2 --task t2
+[exit 0]
+
+$ worker: merge main, resolve feature.txt keeping both sides, commit
+[resolved in t2; main untouched]
+
+$ treadle check
+pass: printf 'checked\n' >> .treadle/check-runs
+passed (log: $FIXTURE/project/.treadle/merges/t2-3.log)
+[exit 0]
+
+$ treadle step done 2 --task t2 --summary 'Kept both feature sides' --verify 'treadle check passed'
+[exit 0]
+
+$ treadle merge --status
+t3: queued waiting; predicted conflicts: feature.txt
+[exit 0]
+
+$ treadle workspace report t2
+{
+  "agents": [
+    {
+      "agent": null,
+      "approval": "ask",
+      "peak_rss_mb": 0.0,
+      "profile": null,
+      "progress": {
+        "done": 2,
+        "total": 2
+      },
+      "role": null,
+      "sessions": [],
+      "status": "done",
+      "steps": [
+        {
+          "id": "1",
+          "kind": "work",
+          "note": null,
+          "status": "done",
+          "summary": "Feature implemented",
+          "title": "Feature",
+          "verification": "fixture"
+        },
+        {
+          "id": "2",
+          "kind": "merge",
+          "note": "Conflicted files:\nfeature.txt",
+          "status": "done",
+          "summary": "Kept both feature sides",
+          "title": "Resolve merge with main",
+          "verification": "treadle check passed"
+        }
+      ],
+      "task": "t2",
+      "time": {
+        "hibernated_ms": 0,
+        "idle_ms": 0,
+        "stuck_ms": 0,
+        "waiting_ms": 0,
+        "working_ms": 0
+      },
+      "title": "Second feature",
+      "usage": null,
+      "wakes": 0
+    }
+  ],
+  "branch": "treadle/t2",
+  "commits": [
+    {
+      "at": 1793337468000,
+      "sha": "7b4e03a43474113996c52122d885a340ddebc8d2",
+      "subject": "Resolve both features"
+    },
+    {
+      "at": 1793337467000,
+      "sha": "6c029ef4d6334f88e9cf41e1ee0fba57f819cfb5",
+      "subject": "Merge t4: Clean settlement"
+    },
+    {
+      "at": 1793337464000,
+      "sha": "01d67ede32bf9290de4b83b9dab210357e944d2f",
+      "subject": "Clean feature"
+    },
+    {
+      "at": 1793337461000,
+      "sha": "51b12c4f6b00e2abb2042196af808da0a440b843",
+      "subject": "Merge t1: First feature"
+    },
+    {
+      "at": 1793337457000,
+      "sha": "152255d97f1e7ea2f12dda5f5a55ca76bf144195",
+      "subject": "Second feature"
+    },
+    {
+      "at": 1793337457000,
+      "sha": "2fca08ae230e21dde3cebccac564b5fa5bcbe4ec",
+      "subject": "First feature"
+    }
+  ],
+  "created_at": 1,
+  "diff": {
+    "deletions": 1,
+    "files": 2,
+    "insertions": 3
+  },
+  "dispatched_at": 1,
+  "elapsed_ms": 1793337474671,
+  "files": [
+    {
+      "deletions": 0,
+      "insertions": 1,
+      "path": "clean.txt",
+      "untracked": false
+    },
+    {
+      "deletions": 1,
+      "insertions": 2,
+      "path": "feature.txt",
+      "untracked": false
+    }
+  ],
+  "id": "t2",
+  "merged": true,
+  "module": "core",
+  "progress": {
+    "done": 2,
+    "total": 2
+  },
+  "settled_at": null,
+  "time": {
+    "hibernated_ms": 0,
+    "idle_ms": 0,
+    "stuck_ms": 0,
+    "waiting_ms": 0,
+    "working_ms": 0
+  },
+  "title": "Second feature",
+  "usage": null
+}
+[exit 0]
+
+Main contains both sides. Merge commit: 4439c11cc899ae5d96e053b39f6c29bf4aed9329

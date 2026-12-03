@@ -1,0 +1,51 @@
+{
+  "pending": [],
+  "id": "root.2",
+  "kind": "shell",
+  "status": "running",
+  "quiet_for": 6.681,
+  "blocked": null,
+  "lines": [
+    " Kitty graphics fixture: inline pixels, crop, scale and layers",
+    "",
+    "  RGBA / 16 x 6 cells  PNG / 16 x 6 cells   Crop: blue quarter",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "  Below text (z=-1)    Above text (z=1)",
+    "",
+    "",
+    "   VISIBLE TEXT         HIDDEN TEXT",
+    "",
+    "",
+    "",
+    "",
+    " PNG and RGBA match; crop is solid blue; only left text shows.",
+    "",
+    " KITTY FIXTURE READY",
+    "Images deleted; labels and text remain.e/.treadle/worktrees/kitty-images/scripts/kitty-fixture.py -",
+    "$ elete"
+  ],
+  "cursor": {
+    "row": 23,
+    "col": 2
+  },
+  "size": {
+    "rows": 48,
+    "cols": 99
+  },
+  "bracketed_paste": false,
+  "modes": {
+    "mouse_tracking": false,
+    "alternate_screen": false,
+    "alternate_scroll": false,
+    "focus_reporting": false,
+    "bracketed_paste": false
+  },
+  "images": []
+}

@@ -1,0 +1,173 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "running_check",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=check&offset=0&limit=64",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t46",
+          "kind": "check",
+          "log_id": "log:check:t46:1",
+          "offset": 0,
+          "next_offset": 19,
+          "data_base64": "Zml4dHVyZS1jaGVjawpQQVNTCg==",
+          "eof": false,
+          "reset": false,
+          "reset_reason": null
+        }
+      }
+    },
+    {
+      "name": "running_at_eof",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=check&offset=19&log_id=log:check:t46:1",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t46",
+          "kind": "check",
+          "log_id": "log:check:t46:1",
+          "offset": 19,
+          "next_offset": 19,
+          "data_base64": "",
+          "eof": true,
+          "reset": false,
+          "reset_reason": null
+        }
+      }
+    },
+    {
+      "name": "settled_failed_check",
+      "precondition": "task settled; daemon retains check record and log",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t47/log?kind=check",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t47",
+          "kind": "check",
+          "log_id": "log:check:t47:1",
+          "offset": 0,
+          "next_offset": 5,
+          "data_base64": "RkFJTAo=",
+          "eof": true,
+          "reset": false,
+          "reset_reason": null
+        }
+      }
+    },
+    {
+      "name": "removed_worktree_merge_log",
+      "precondition": "worktree removed; retained merge record owns log",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=merge",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t46",
+          "kind": "merge",
+          "log_id": "log:merge:t46:1",
+          "offset": 0,
+          "next_offset": 7,
+          "data_base64": "TEFOREVECg==",
+          "eof": true,
+          "reset": false,
+          "reset_reason": null
+        }
+      }
+    },
+    {
+      "name": "replaced_log",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=check&offset=18&log_id=log:old",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t46",
+          "kind": "check",
+          "log_id": "log:check:t46:2",
+          "offset": 0,
+          "next_offset": 19,
+          "data_base64": "Zml4dHVyZS1jaGVjawpQQVNTCg==",
+          "eof": false,
+          "reset": true,
+          "reset_reason": "replaced"
+        }
+      }
+    },
+    {
+      "name": "truncated_log",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=check&offset=500&log_id=log:check:t46:1",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "task_id": "t46",
+          "kind": "check",
+          "log_id": "log:check:t46:1",
+          "offset": 0,
+          "next_offset": 19,
+          "data_base64": "Zml4dHVyZS1jaGVjawpQQVNTCg==",
+          "eof": false,
+          "reset": true,
+          "reset_reason": "truncated"
+        }
+      }
+    }
+  ]
+}

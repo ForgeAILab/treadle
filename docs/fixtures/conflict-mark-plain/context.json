@@ -1,0 +1,181 @@
+{
+  "one_peer_menu": {
+    "build_id": "0.1.0+06fad393c7a12be83944b3d03429a4c0ea88ce93",
+    "fixture_run": "treadle-fixture-49221-1793647499443",
+    "conflicting_peers": 1,
+    "peer_workspaces": [
+      {
+        "id": "t247",
+        "label": "Live status",
+        "branch": "treadle/fixture-t247"
+      },
+      {
+        "id": "t248",
+        "label": "Report context",
+        "branch": "treadle/fixture-t248"
+      }
+    ],
+    "context": [
+      {
+        "peer": "t247",
+        "conflict": true,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t247",
+        "resolve_pending": false,
+        "shared_part": null
+      },
+      {
+        "peer": "t248",
+        "conflict": false,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t248",
+        "resolve_pending": false,
+        "shared_part": null
+      }
+    ]
+  },
+  "one_peer_tooltip": {
+    "build_id": "0.1.0+99216c313e03e40ec2f946d58874b1d4026580d7",
+    "fixture_run": "treadle-fixture-56772-1793649798068",
+    "conflicting_peers": 1,
+    "peer_workspaces": [
+      {
+        "id": "t247",
+        "label": "Live status",
+        "branch": "treadle/fixture-t247"
+      },
+      {
+        "id": "t248",
+        "label": "Report context",
+        "branch": "treadle/fixture-t248"
+      }
+    ],
+    "context": [
+      {
+        "peer": "t247",
+        "conflict": true,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t247",
+        "resolve_pending": false,
+        "shared_part": null
+      },
+      {
+        "peer": "t248",
+        "conflict": false,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t248",
+        "resolve_pending": false,
+        "shared_part": null
+      }
+    ]
+  },
+  "two_peers": {
+    "build_id": "0.1.0+99216c313e03e40ec2f946d58874b1d4026580d7",
+    "fixture_run": "treadle-fixture-56772-1793649798068",
+    "conflicting_peers": 2,
+    "peer_workspaces": [
+      {
+        "id": "t247",
+        "label": "Live status",
+        "branch": "treadle/fixture-t247"
+      },
+      {
+        "id": "t248",
+        "label": "Report context",
+        "branch": "treadle/fixture-t248"
+      }
+    ],
+    "context": [
+      {
+        "peer": "t247",
+        "conflict": true,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t247",
+        "resolve_pending": false,
+        "shared_part": null
+      },
+      {
+        "peer": "t248",
+        "conflict": true,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t248",
+        "resolve_pending": false,
+        "shared_part": null
+      }
+    ]
+  },
+  "ordering_requested": {
+    "build_id": "0.1.0+06fad393c7a12be83944b3d03429a4c0ea88ce93",
+    "fixture_run": "treadle-fixture-49221-1793647499443",
+    "conflicting_peers": 1,
+    "peer_workspaces": [
+      {
+        "id": "t247",
+        "label": "Live status",
+        "branch": "treadle/fixture-t247"
+      },
+      {
+        "id": "t248",
+        "label": "Report context",
+        "branch": "treadle/fixture-t248"
+      }
+    ],
+    "context": [
+      {
+        "peer": "t247",
+        "conflict": true,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "workspace",
+        "resolve_pending": true,
+        "shared_part": {
+          "branch": "treadle/shared/t247-workspace",
+          "commit": "",
+          "base_task": "workspace",
+          "state": "needs_hand",
+          "summary": "The base side has no committed overlap changes to extract from main; make a self-contained part commit",
+          "log": ""
+        }
+      },
+      {
+        "peer": "t248",
+        "conflict": false,
+        "ignored": false,
+        "paths": [
+          "src/app/views.rs",
+          "src/daemon/views.rs"
+        ],
+        "resolve_base": "t248",
+        "resolve_pending": false,
+        "shared_part": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "research": "t2",
+  "build": "t3",
+  "phase": "done",
+  "brief": "TASK-t3.md",
+  "results": [
+    {
+      "id": "t2",
+      "title": "Research storage",
+      "agent": "shell",
+      "summaries": [
+        "Write storage research: Compared local storage options; chose SQLite."
+      ],
+      "files": [
+        "docs/research/storage.md"
+      ],
+      "review": null
+    }
+  ]
+}

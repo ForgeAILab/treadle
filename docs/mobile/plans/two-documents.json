@@ -1,0 +1,124 @@
+{
+  "task": {
+    "id": "t44",
+    "title": "Fixture plan",
+    "label": null,
+    "workspace": null,
+    "branch": "treadle/t44",
+    "settled": false,
+    "status": "waiting",
+    "activity_status": "idle",
+    "phase": "plan_pending",
+    "workspace_status": {
+      "agents": [],
+      "gate": "work",
+      "merge": {
+        "key": "none",
+        "name": "",
+        "position": null
+      },
+      "needs": {
+        "kind": "approve_plan"
+      },
+      "source_task": null,
+      "key": "plan_pending",
+      "name": "Plan ready \u00b7 approve",
+      "detail": "Fixture canonical plan_pending",
+      "colour": "amber"
+    },
+    "progress": {
+      "done": 0,
+      "total": 1
+    },
+    "steps": [
+      {
+        "kind": "work",
+        "id": "1",
+        "title": "Fixture work 1",
+        "status": "pending",
+        "summary": null,
+        "verification": null,
+        "note": null
+      }
+    ],
+    "has_terminal": true,
+    "plan": {
+      "required": true,
+      "state": "pending",
+      "documents": [
+        "docs/plans/remote-review/proposal.md",
+        "docs/plans/remote-review/validation.md"
+      ],
+      "revision": "local-plan:t44:1",
+      "notes": [
+        "Keep the proposed steps below the documents."
+      ],
+      "unavailable": null,
+      "input": null
+    },
+    "review": null,
+    "merge": null,
+    "remote_context": {
+      "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+      "run_id": "run:1111222233334444:t44:1",
+      "need_id": "need:t44:1",
+      "plan_revision": "plan:t44:1",
+      "review_revision": "review:t44:1",
+      "work_revision": "work:t44:1",
+      "head_sha": "1111111111111111111111111111111111111111",
+      "base_sha": "2222222222222222222222222222222222222222",
+      "preview_revision": "preview:t44:1",
+      "merge_revision": "merge:t44:1"
+    },
+    "detail": true,
+    "module": "core-machine",
+    "spec_file": null,
+    "spec": null,
+    "acceptance": [],
+    "prompt": "Synthetic plan for remote document review.",
+    "manual": false,
+    "agent": null,
+    "profile": null,
+    "review_fix": {
+      "rounds": 0,
+      "limit": 3,
+      "sent_for": null,
+      "exhausted": false
+    },
+    "review_enabled": false,
+    "review_of": null,
+    "approval": "ask",
+    "compacting": false,
+    "paused": false,
+    "saved_screen": false,
+    "session": null,
+    "last_progress_at": null,
+    "settled_at": null,
+    "owns": [],
+    "shares": [],
+    "warnings": [],
+    "setup_error": null,
+    "process": null,
+    "shared_daemon": false,
+    "worktree": "/synthetic/alpha/.treadle/worktrees/remote-review",
+    "created_at": 1793520000000,
+    "dispatched_at": null,
+    "last_output_at": null,
+    "exit_code": null,
+    "diff": null,
+    "last_lines": [],
+    "shells": []
+  },
+  "documents": [
+    {
+      "path": "docs/plans/remote-review/proposal.md",
+      "body": "# Review plan documents\n\nRead the **proposal** before approving work.\n\n## Proposed behavior\n\n- Show Markdown on iPhone.\n- Keep decisions tied to the inspected revision.\n\nUse `plan_revision` for Approve and Send back.\n",
+      "error": null
+    },
+    {
+      "path": "docs/plans/remote-review/validation.md",
+      "body": "# Validation\n\n1. Open both documents.\n2. Change a document on the Mac.\n3. Confirm the old approval is refused.\n\n> Refresh before making another decision.\n\n```swift\nawait model.load()\n```\n",
+      "error": null
+    }
+  ]
+}

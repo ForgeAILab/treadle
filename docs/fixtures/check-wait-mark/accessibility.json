@@ -1,0 +1,35 @@
+{
+  "clock_and_tooltip": [
+    {
+      "role": "AXButton",
+      "label": "Waiting for check",
+      "frame": {
+        "height": 28.0,
+        "width": 28.0,
+        "x": 209.0,
+        "y": 190.0
+      }
+    },
+    {
+      "role": "AXButton",
+      "label": "Waiting for check",
+      "frame": {
+        "height": 28.0,
+        "width": 28.0,
+        "x": 149.0,
+        "y": 246.0
+      }
+    },
+    {
+      "role": "AXGroup",
+      "label": "Waiting for check",
+      "frame": {
+        "height": 37.0,
+        "width": 125.0,
+        "x": 101.0,
+        "y": 274.0
+      }
+    }
+  ],
+  "project_click_selected_report": true
+}

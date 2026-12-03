@@ -1,0 +1,4 @@
+{"type":"event_msg","payload":{"type":"task_started","turn_id":"thinking-turn"}}
+{"type":"response_item","payload":{"type":"reasoning","summary":[{"type":"summary_text","text":"Tracing the remaining execution paths."}],"content":null,"encrypted_content":"fixture"}}
+{"type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"cargo test monitor\"}","call_id":"fixture-call"}}
+{"type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"The focused checks passed."}]}}

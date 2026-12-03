@@ -1,0 +1,5 @@
+────────────────────────────────────────────────────────────────────────────────
+Approval required
+❯ 1. Approve tool
+  2. Deny
+Enter to confirm · Esc to cancel

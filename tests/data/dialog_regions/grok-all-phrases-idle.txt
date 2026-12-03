@@ -1,0 +1,19 @@
+The following are quoted examples from the screen detector:
+  Yes, proceed
+  always-approve mode
+  No, reject (type to add feedback)
+  Do you trust the contents of this directory?
+  Welcome to Grok
+  Sign in to Grok
+  Log in to Grok
+  grok login
+  Enter your xAI API key
+  Choose a login method
+  Tab:next option
+  update available, update now or skip
+  › 1. First choice
+    2. Second choice
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ ❯                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯

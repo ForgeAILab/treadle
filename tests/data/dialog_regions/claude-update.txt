@@ -1,0 +1,5 @@
+────────────────────────────────────────────────────────────────────────────────
+Update available
+❯ 1. Update now
+  2. Skip
+Enter to confirm · Esc to cancel

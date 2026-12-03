@@ -1,0 +1,1092 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "invalid_request",
+      "precondition": "Project-qualified request omits X-Treadle-Project and path prefix.",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t42",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_request",
+            "message": "Fixture invalid request."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "unsupported_version",
+      "precondition": "QR bootstrap request uses protocol version 2.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/pair",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "version": 2,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "secret": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+          "device_name": "Fixture iPhone"
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unsupported_version",
+            "message": "Fixture unsupported version."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "invalid_auth_transport",
+      "precondition": "Request contains a token query even though its Authorization header is valid.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session?token=synthetic-rejected-url-token",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_auth_transport",
+            "message": "Fixture invalid auth transport."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "invalid_key",
+      "precondition": "Phone controls t43; second named key is invalid; send neither key.",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "keys": [
+            "enter",
+            "not-a-key"
+          ]
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_key",
+            "message": "Fixture invalid key."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "unauthorized",
+      "precondition": "No Authorization header.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {}
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unauthorized",
+            "message": "Fixture unauthorized."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "invalid_pairing",
+      "precondition": "QR secret differs from the one live in memory.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/pair",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "secret": "CQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQk",
+          "device_name": "Fixture iPhone"
+        }
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_pairing",
+            "message": "Fixture invalid pairing."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "invalid_probe",
+      "precondition": "Device credential cannot authorize a probe.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/probe",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_probe",
+            "message": "Fixture invalid probe."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "origin_not_allowed",
+      "precondition": "A browser Origin header is present.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Origin": "https://foreign.example"
+        }
+      },
+      "response": {
+        "status": 403,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "origin_not_allowed",
+            "message": "Fixture origin not allowed."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "route_not_allowed",
+      "precondition": "Authenticated remote request attempts local device administration.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/devices",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Fixture route not allowed."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "not_found",
+      "precondition": "Project Beta is open but has no task t404.",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t404",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "aaaabbbbccccdddd"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "not_found",
+            "message": "Fixture not found."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "result_unknown",
+      "precondition": "Device result cache is empty after restart.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/actions/60000000-0000-4000-8000-000000000001",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "result_unknown",
+            "message": "Fixture result unknown."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "log_unavailable",
+      "precondition": "Task exists but no retained check record/log is available.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/tasks/t46/log?kind=check",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "log_unavailable",
+            "message": "Fixture log unavailable."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "remote_not_ready",
+      "precondition": "Listener enabled but availability is listening_not_verified.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/pairings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "remote_not_ready",
+            "message": "Fixture remote not ready."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "pairing_busy",
+      "precondition": "One unexpired QR already exists.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/pairings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "pairing_busy",
+            "message": "Fixture pairing busy."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "stale_context",
+      "precondition": "Current need ID is need:t43:1; supplied ID was superseded.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:superseded"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Fixture stale context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "need_id": "need:t43:1",
+                "plan_revision": "plan:t43:1",
+                "review_revision": "review:t43:1",
+                "work_revision": "work:t43:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t43:1",
+                "merge_revision": "merge:t43:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Allow the fixture adapter to read the selected file?"
+                },
+                "source_task": null,
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t43",
+                "workspace_id": "t42",
+                "need_id": "need:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "kind": "permission",
+                "prompt": "Allow the fixture adapter to read the selected file?",
+                "text_reply": false,
+                "options": [
+                  {
+                    "option_id": "opt:7f1",
+                    "label": "Approve once",
+                    "semantic": "approve_once",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:a09",
+                    "label": "Approve for session",
+                    "semantic": "approve_session",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:2bc",
+                    "label": "Deny",
+                    "semantic": "deny",
+                    "action": "answer_need"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "request_id_reused",
+      "precondition": "Cache holds answer_need opt:7f1 under this device/request UUID.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:2bc"
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "request_id_reused",
+            "message": "Fixture request id reused."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "control_required",
+      "precondition": "No phone control owner; no bytes sent",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "text": "x"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "control_required",
+            "message": "Fixture control required."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "control_busy",
+      "precondition": "Another paired phone owns selected t43.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/terminals/t43/control",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "mode": "type"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "control_busy",
+            "message": "Fixture control busy."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "pairing_expired",
+      "precondition": "Advance fixed clock beyond the QR 120-second deadline.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/pair",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "secret": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+          "device_name": "Fixture iPhone"
+        }
+      },
+      "response": {
+        "status": 410,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "pairing_expired",
+            "message": "Fixture pairing expired."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "pairing_rejected",
+      "precondition": "Mac canceled this unused QR; its local status tombstone remains.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/pairings/40000000-0000-4000-8000-000000000001",
+        "headers": {}
+      },
+      "response": {
+        "status": 410,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "pairing_rejected",
+            "message": "Fixture pairing rejected."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "terminal_gone",
+      "precondition": "Target exited",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "text": "x"
+        }
+      },
+      "response": {
+        "status": 410,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "terminal_gone",
+            "message": "Fixture terminal gone."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "input_too_large",
+      "precondition": "Waking-agent 4096-byte FIFO already full; reject whole chunk",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "text": "x"
+        }
+      },
+      "response": {
+        "status": 413,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "input_too_large",
+            "message": "Fixture input too large."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "body_too_large",
+      "precondition": "Construct exactly 65537 request bytes; cap is checked before JSON extraction.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body_generator": {
+          "ascii": "x",
+          "count": 65537
+        }
+      },
+      "response": {
+        "status": 413,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "body_too_large",
+            "message": "Fixture body too large."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "snapshot_too_large",
+      "precondition": "Generated all-open canonical JSON exceeds 8388608 bytes; narrower project selection is possible.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/snapshot",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 413,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "snapshot_too_large",
+            "message": "Fixture snapshot too large.",
+            "details": {
+              "project_ids": [
+                "1111222233334444",
+                "aaaabbbbccccdddd"
+              ]
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "detail_too_large",
+      "precondition": "Generated diff JSON exceeds the remote 1 MiB detail cap.",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t46/diff",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 413,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "detail_too_large",
+            "message": "Fixture detail too large."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "action_refused",
+      "precondition": "Matching current prompt context; canonical adapter answer channel is unavailable.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "action_refused",
+            "message": "Fixture action refused.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "need_id": "need:t43:1",
+                "plan_revision": "plan:t43:1",
+                "review_revision": "review:t43:1",
+                "work_revision": "work:t43:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t43:1",
+                "merge_revision": "merge:t43:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Allow the fixture adapter to read the selected file?"
+                },
+                "source_task": null,
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t43",
+                "workspace_id": "t42",
+                "need_id": "need:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "kind": "permission",
+                "prompt": "Allow the fixture adapter to read the selected file?",
+                "text_reply": false,
+                "options": [
+                  {
+                    "option_id": "opt:7f1",
+                    "label": "Approve once",
+                    "semantic": "approve_once",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:a09",
+                    "label": "Approve for session",
+                    "semantic": "approve_session",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:2bc",
+                    "label": "Deny",
+                    "semantic": "deny",
+                    "action": "answer_need"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "unsupported_option",
+      "precondition": "Current catalog exists but has no option opt:unknown.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:unknown"
+          }
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unsupported_option",
+            "message": "Fixture unsupported option."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "rate_limited",
+      "precondition": "120 device requests already accepted in the rolling 60-second window.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 429,
+        "headers": {
+          "Retry-After": "60"
+        },
+        "body": {
+          "error": {
+            "code": "rate_limited",
+            "message": "Fixture rate limited."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "connection_limit",
+      "precondition": "Device already has its one event socket.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/events",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 429,
+        "headers": {
+          "Retry-After": "60"
+        },
+        "body": {
+          "error": {
+            "code": "connection_limit",
+            "message": "Fixture connection limit."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "request_cache_full",
+      "precondition": "256 different request UUIDs occupy in-flight cache entries; none can be evicted.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 429,
+        "headers": {
+          "Retry-After": "60"
+        },
+        "body": {
+          "error": {
+            "code": "request_cache_full",
+            "message": "Fixture request cache full."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "internal_error",
+      "precondition": "Inject an internal session-read failure; response must be sanitized.",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 500,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "internal_error",
+            "message": "Fixture internal error."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "probe_failed",
+      "precondition": "Pinned TLS self-check failed; availability remains listening_not_verified and settings error is TLS self-check failed.",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/probes/50000000-0000-4000-8000-000000000001/complete",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 502,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "probe_failed",
+            "message": "Fixture probe failed."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "listener_failed",
+      "precondition": "Usable Tailscale IPv4 observed; requested port on that address is occupied.",
+      "request": {
+        "method": "PATCH",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "enabled": true
+        }
+      },
+      "response": {
+        "status": 503,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "listener_failed",
+            "message": "Fixture listener failed."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "plan_unavailable",
+      "precondition": "The plan has already been approved or returned to planning",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t44/plan",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "plan_unavailable",
+            "message": "plan unavailable"
+          }
+        }
+      }
+    }
+  ]
+}

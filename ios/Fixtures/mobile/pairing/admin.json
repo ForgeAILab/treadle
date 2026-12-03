@@ -1,0 +1,284 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "off_by_default",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/settings",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": false,
+          "port": 57420,
+          "origin": null,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "off",
+          "availability": "off",
+          "verified_at": null,
+          "error": null,
+          "tailscale_address": null,
+          "tls_spki_sha256": null
+        }
+      }
+    },
+    {
+      "name": "enable_listener",
+      "precondition": "read-only Tailscale status is Running at 100.101.102.103; TLS key generated on first enable",
+      "request": {
+        "method": "PATCH",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "enabled": true,
+          "port": 57420
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": true,
+          "port": 57420,
+          "origin": "https://100.101.102.103:57420",
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "listening",
+          "availability": "listening_not_verified",
+          "verified_at": null,
+          "error": null,
+          "tailscale_address": "100.101.102.103",
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    },
+    {
+      "name": "create_probe",
+      "precondition": "",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/probes",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "probe_id": "50000000-0000-4000-8000-000000000001",
+          "bearer": "BAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ",
+          "expires_at": 1793520010000
+        }
+      }
+    },
+    {
+      "name": "one_use_https_probe",
+      "precondition": "daemon completion request fetches this over the advertised numeric origin after pin-only TLS verification",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/probe",
+        "headers": {
+          "Authorization": "Bearer BAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQ"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "version": 1,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "probe_id": "50000000-0000-4000-8000-000000000001"
+        }
+      }
+    },
+    {
+      "name": "complete_probe",
+      "precondition": "fresh Tailscale status matches the bound address; self-probe connects to the numeric origin and verifies its SPKI pin",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/probes/50000000-0000-4000-8000-000000000001/complete",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": true,
+          "port": 57420,
+          "origin": "https://100.101.102.103:57420",
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "listening",
+          "availability": "available",
+          "verified_at": 1793520000000,
+          "error": null,
+          "tailscale_address": "100.101.102.103",
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    },
+    {
+      "name": "cancel_pairing",
+      "precondition": "independent unused QR; cancellation invalidates its secret",
+      "request": {
+        "method": "DELETE",
+        "path": "/api/remote/pairings/40000000-0000-4000-8000-000000000001",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {}
+      }
+    },
+    {
+      "name": "failed_probe_observed",
+      "precondition": "independent failed pinned TLS self-check",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/settings",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": true,
+          "port": 57420,
+          "origin": "https://100.101.102.103:57420",
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "listening",
+          "availability": "listening_not_verified",
+          "verified_at": null,
+          "error": "TLS self-check failed.",
+          "tailscale_address": "100.101.102.103",
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    },
+    {
+      "name": "disable_listener",
+      "precondition": "",
+      "request": {
+        "method": "PATCH",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "enabled": false
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": false,
+          "port": 57420,
+          "origin": null,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "off",
+          "availability": "off",
+          "verified_at": null,
+          "error": null,
+          "tailscale_address": null,
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      },
+      "effects": {
+        "remote_sockets_closed": true,
+        "pairings_invalidated": true,
+        "devices_retained": true
+      }
+    },
+    {
+      "name": "tailscale_not_connected",
+      "precondition": "Tailscale status is Stopped or has no usable IPv4; enable flag still saves",
+      "request": {
+        "method": "PATCH",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "enabled": true,
+          "port": 57420
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": true,
+          "port": 57420,
+          "origin": null,
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "off",
+          "availability": "tailscale_not_connected",
+          "verified_at": null,
+          "error": null,
+          "tailscale_address": null,
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    },
+    {
+      "name": "listener_failed_observed",
+      "precondition": "independent GET after a bind failure on the observed Tailscale address",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/settings",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "enabled": true,
+          "port": 57420,
+          "origin": "https://100.101.102.103:57420",
+          "machine_id": "10000000-0000-4000-8000-000000000001",
+          "listener": "failed",
+          "availability": "listener_failed",
+          "verified_at": null,
+          "error": "Remote listener bind failed",
+          "tailscale_address": "100.101.102.103",
+          "tls_spki_sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    },
+    {
+      "name": "read_only_origin_rejected",
+      "precondition": "origin is derived and cannot be patched",
+      "request": {
+        "method": "PATCH",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "origin": "https://100.101.102.103:57420"
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_request",
+            "message": "invalid request"
+          }
+        }
+      }
+    }
+  ]
+}

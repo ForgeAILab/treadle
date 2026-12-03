@@ -1,0 +1,155 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "watch_control",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/terminals/t43/control",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "run_id": "run:1111222233334444:t43:1",
+          "control": {
+            "controller": null,
+            "idle_deadline": null,
+            "size": {
+              "rows": 6,
+              "cols": 20
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "take_type_control",
+      "precondition": "at T+1000; selected terminal socket connected",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/terminals/t43/control",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "mode": "type"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "run_id": "run:1111222233334444:t43:1",
+          "control": {
+            "controller": {
+              "kind": "device",
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "name": "Fixture iPhone"
+            },
+            "idle_deadline": 1793520061000,
+            "size": {
+              "rows": 6,
+              "cols": 20
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "named_keys",
+      "precondition": "phone controls live terminal",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "keys": [
+            "esc",
+            "ctrl-c",
+            "tab",
+            "up"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {}
+      },
+      "effects": {
+        "pty_bytes_base64": "GwMJG1tB",
+        "client_label": "Sent"
+      }
+    },
+    {
+      "name": "paste_and_enter",
+      "precondition": "phone controls, bracketed paste enabled, human confirmed multiline paste",
+      "request": {
+        "method": "POST",
+        "path": "/api/terminals/t43/input",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "text": "first\nsecond",
+          "paste": true,
+          "enter": true
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {}
+      },
+      "effects": {
+        "pty_bytes_base64": "G1syMDB+Zmlyc3QKc2Vjb25kG1syMDF+DQ==",
+        "client_label": "Sent"
+      }
+    },
+    {
+      "name": "release_on_navigation",
+      "precondition": "",
+      "request": {
+        "method": "DELETE",
+        "path": "/api/remote/v1/terminals/t43/control",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {}
+      },
+      "effects": {
+        "control": {
+          "controller": null,
+          "idle_deadline": null,
+          "size": {
+            "rows": 6,
+            "cols": 20
+          }
+        }
+      }
+    }
+  ]
+}

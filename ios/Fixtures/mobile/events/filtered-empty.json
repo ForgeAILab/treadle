@@ -1,0 +1,14 @@
+{
+  "type": "changes",
+  "cursor": {
+    "epoch": "30000000-0000-4000-8000-000000000001",
+    "seq": 13
+  },
+  "at": 1793520003000,
+  "projects": [],
+  "tasks": [],
+  "needs": [],
+  "terminals": [],
+  "removed": [],
+  "attention": []
+}

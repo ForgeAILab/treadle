@@ -1,0 +1,754 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "answer_need_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "need_id": "need:t43:1",
+                "plan_revision": "plan:t43:1",
+                "review_revision": "review:t43:1",
+                "work_revision": "work:t43:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t43:1",
+                "merge_revision": "merge:t43:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Allow the fixture adapter to read the selected file?"
+                },
+                "source_task": null,
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t43",
+                "workspace_id": "t42",
+                "need_id": "need:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "kind": "permission",
+                "prompt": "Allow the fixture adapter to read the selected file?",
+                "text_reply": false,
+                "options": [
+                  {
+                    "option_id": "opt:7f1",
+                    "label": "Approve once",
+                    "semantic": "approve_once",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:a09",
+                    "label": "Approve for session",
+                    "semantic": "approve_session",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:2bc",
+                    "label": "Deny",
+                    "semantic": "deny",
+                    "action": "answer_need"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "tell_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t49",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+                "run_id": "run:1111222233334444:t49:1",
+                "need_id": "need:t49:1",
+                "plan_revision": "plan:t49:1",
+                "review_revision": "review:t49:1",
+                "work_revision": "work:t49:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t49:1",
+                "merge_revision": "merge:t49:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Which fixture should be included?"
+                },
+                "source_task": null,
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t49",
+                "workspace_id": "t49",
+                "need_id": "need:t49:1",
+                "run_id": "run:1111222233334444:t49:1",
+                "kind": "reply",
+                "prompt": "Which fixture should be included?",
+                "text_reply": true,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "plan_approve_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000003",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_approve",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {}
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t44",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "need_id": "need:t44:1",
+                "plan_revision": "plan:t44:1",
+                "review_revision": "review:t44:1",
+                "work_revision": "work:t44:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t44:1",
+                "merge_revision": "merge:t44:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "approve_plan"
+                },
+                "source_task": null,
+                "key": "plan_pending",
+                "name": "Plan ready · approve",
+                "detail": "Fixture canonical plan_pending",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t44",
+                "workspace_id": "t44",
+                "need_id": "need:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "kind": "approve_plan",
+                "prompt": "Review the proposed fixture steps.",
+                "text_reply": false,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "plan_send_back_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000004",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_send_back",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {
+            "note": "Add a fixture for an empty board."
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t44",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "need_id": "need:t44:1",
+                "plan_revision": "plan:t44:1",
+                "review_revision": "review:t44:1",
+                "work_revision": "work:t44:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t44:1",
+                "merge_revision": "merge:t44:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "approve_plan"
+                },
+                "source_task": null,
+                "key": "plan_pending",
+                "name": "Plan ready · approve",
+                "detail": "Fixture canonical plan_pending",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t44",
+                "workspace_id": "t44",
+                "need_id": "need:t44:1",
+                "run_id": "run:1111222233334444:t44:1",
+                "kind": "approve_plan",
+                "prompt": "Review the proposed fixture steps.",
+                "text_reply": false,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "review_verdict_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000005",
+          "project_id": "1111222233334444",
+          "target": "t45",
+          "action": "review_verdict",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "review_revision": "review:t45:1",
+            "work_revision": "work:t45:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "verdict": "pass",
+            "note": "Approved",
+            "comments": []
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t45",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:1",
+                "run_id": "run:1111222233334444:t45:1",
+                "need_id": "need:t45:1",
+                "plan_revision": "plan:t45:1",
+                "review_revision": "review:t45:1",
+                "work_revision": "work:t45:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t45:1",
+                "merge_revision": "merge:t45:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "review",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "review"
+                },
+                "source_task": null,
+                "key": "awaiting_you",
+                "name": "Awaiting your review",
+                "detail": "Fixture canonical awaiting_you",
+                "colour": "accent"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t45",
+                "workspace_id": "t45",
+                "need_id": "need:t45:1",
+                "run_id": "run:1111222233334444:t45:1",
+                "kind": "review",
+                "prompt": "Review the current fixture tree.",
+                "text_reply": false,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "merge_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000006",
+          "project_id": "1111222233334444",
+          "target": "t46",
+          "action": "merge",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "merge_revision": "merge:t46:1",
+            "preview_revision": "preview:t46:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": false
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t46",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t46:1",
+                "run_id": "run:1111222233334444:t46:1",
+                "need_id": null,
+                "plan_revision": "plan:t46:1",
+                "review_revision": "review:t46:1",
+                "work_revision": "work:t46:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t46:1",
+                "merge_revision": "merge:t46:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "ready",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": null,
+                "source_task": null,
+                "key": "ready",
+                "name": "Ready to merge",
+                "detail": "Fixture canonical ready",
+                "colour": "green"
+              },
+              "need": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "merge_when_ready_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000007",
+          "project_id": "1111222233334444",
+          "target": "t42",
+          "action": "merge_when_ready",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "merge_revision": "merge:t42:1",
+            "preview_revision": "preview:t42:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": true
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t42",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t42:1",
+                "run_id": "run:1111222233334444:t42:1",
+                "need_id": "need:t43:1",
+                "plan_revision": "plan:t42:1",
+                "review_revision": "review:t42:1",
+                "work_revision": "work:t42:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t42:1",
+                "merge_revision": "merge:t42:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Allow the fixture adapter to read the selected file?"
+                },
+                "source_task": "t43",
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "cancel_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000008",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "cancel",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "merge_revision": "merge:t47:1"
+          },
+          "body": {}
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t47",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t47:1",
+                "run_id": "run:1111222233334444:t47:1",
+                "need_id": "need:t47:1",
+                "plan_revision": "plan:t47:1",
+                "review_revision": "review:t47:1",
+                "work_revision": "work:t47:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t47:1",
+                "merge_revision": "merge:t47:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "held",
+                  "name": "Held",
+                  "position": null
+                },
+                "needs": null,
+                "source_task": null,
+                "key": "held",
+                "name": "Held",
+                "detail": "Fixture canonical held",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t47",
+                "workspace_id": "t47",
+                "need_id": "need:t47:1",
+                "run_id": "run:1111222233334444:t47:1",
+                "kind": "merge_held",
+                "prompt": "Fixture check failed; inspect the retained log.",
+                "text_reply": false,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "retry_stale",
+      "precondition": "At least one required precondition differs",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000009",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "retry",
+          "expected": {
+            "task_revision": "obsolete:task:revision",
+            "merge_revision": "merge:t47:1",
+            "preview_revision": "preview:t47:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": false,
+            "when_ready": true
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t47",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t47:1",
+                "run_id": "run:1111222233334444:t47:1",
+                "need_id": "need:t47:1",
+                "plan_revision": "plan:t47:1",
+                "review_revision": "review:t47:1",
+                "work_revision": "work:t47:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t47:1",
+                "merge_revision": "merge:t47:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "held",
+                  "name": "Held",
+                  "position": null
+                },
+                "needs": null,
+                "source_task": null,
+                "key": "held",
+                "name": "Held",
+                "detail": "Fixture canonical held",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t47",
+                "workspace_id": "t47",
+                "need_id": "need:t47:1",
+                "run_id": "run:1111222233334444:t47:1",
+                "kind": "merge_held",
+                "prompt": "Fixture check failed; inspect the retained log.",
+                "text_reply": false,
+                "options": []
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    }
+  ]
+}

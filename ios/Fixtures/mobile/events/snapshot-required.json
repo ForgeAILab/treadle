@@ -1,0 +1,50 @@
+[
+  {
+    "type": "snapshot_required",
+    "reason": "invalid_cursor",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  },
+  {
+    "type": "snapshot_required",
+    "reason": "epoch_changed",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  },
+  {
+    "type": "snapshot_required",
+    "reason": "cursor_expired",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  },
+  {
+    "type": "snapshot_required",
+    "reason": "gap",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  },
+  {
+    "type": "snapshot_required",
+    "reason": "slow_consumer",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  },
+  {
+    "type": "snapshot_required",
+    "reason": "scope_changed",
+    "cursor": {
+      "epoch": "30000000-0000-4000-8000-000000000001",
+      "seq": 99
+    }
+  }
+]

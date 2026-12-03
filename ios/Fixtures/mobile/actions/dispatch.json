@@ -1,0 +1,540 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "answer_need",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "completed",
+          "result": {
+            "kind": "answer",
+            "accepted": true
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "delivered",
+              "reason": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "plan_approve",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000003",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_approve",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {}
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000003",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_approve",
+          "state": "completed",
+          "result": {
+            "kind": "task",
+            "task_id": "t44",
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:2"
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "plan_send_back",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000004",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_send_back",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:1",
+            "plan_revision": "plan:t44:1"
+          },
+          "body": {
+            "note": "Add a fixture for an empty board."
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000004",
+          "project_id": "1111222233334444",
+          "target": "t44",
+          "action": "plan_send_back",
+          "state": "completed",
+          "result": {
+            "kind": "task",
+            "task_id": "t44",
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t44:2"
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "review_verdict",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000005",
+          "project_id": "1111222233334444",
+          "target": "t45",
+          "action": "review_verdict",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:1",
+            "review_revision": "review:t45:1",
+            "work_revision": "work:t45:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "verdict": "pass",
+            "note": "Approved",
+            "comments": []
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000005",
+          "project_id": "1111222233334444",
+          "target": "t45",
+          "action": "review_verdict",
+          "state": "completed",
+          "result": {
+            "kind": "task",
+            "task_id": "t45",
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:2"
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "merge",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000006",
+          "project_id": "1111222233334444",
+          "target": "t46",
+          "action": "merge",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t46:1",
+            "merge_revision": "merge:t46:1",
+            "preview_revision": "preview:t46:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": false
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000006",
+          "project_id": "1111222233334444",
+          "target": "t46",
+          "action": "merge",
+          "state": "completed",
+          "result": {
+            "kind": "merge",
+            "task_id": "t46",
+            "merge": {
+              "key": "queued",
+              "position": 1,
+              "reason": null,
+              "when_ready": false,
+              "settle": false
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "merge_when_ready",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000007",
+          "project_id": "1111222233334444",
+          "target": "t42",
+          "action": "merge_when_ready",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t42:1",
+            "merge_revision": "merge:t42:1",
+            "preview_revision": "preview:t42:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": true
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000007",
+          "project_id": "1111222233334444",
+          "target": "t42",
+          "action": "merge_when_ready",
+          "state": "completed",
+          "result": {
+            "kind": "merge",
+            "task_id": "t42",
+            "merge": {
+              "key": "armed",
+              "position": null,
+              "reason": null,
+              "when_ready": true,
+              "settle": true
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "cancel",
+      "precondition": "Independent setup: t47 is queued and cancellable under the context printed in this request, rather than the held baseline",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000008",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "cancel",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t47:1",
+            "merge_revision": "merge:t47:1"
+          },
+          "body": {}
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000008",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "cancel",
+          "state": "completed",
+          "result": {
+            "kind": "merge",
+            "task_id": "t47",
+            "merge": {
+              "key": "cancelled",
+              "position": null,
+              "reason": null,
+              "when_ready": false,
+              "settle": false
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "retry",
+      "precondition": "snapshot all-open; current revisions; target satisfies canonical policy",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000009",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "retry",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t47:1",
+            "merge_revision": "merge:t47:1",
+            "preview_revision": "preview:t47:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "settle": false,
+            "when_ready": true
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000009",
+          "project_id": "1111222233334444",
+          "target": "t47",
+          "action": "retry",
+          "state": "completed",
+          "result": {
+            "kind": "merge",
+            "task_id": "t47",
+            "merge": {
+              "key": "queued",
+              "position": 1,
+              "reason": null,
+              "when_ready": true,
+              "settle": false
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "review_verdict_changes",
+      "precondition": "t45 owns fixture-capture-1 assigned to step 1; current reviewed tree",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000010",
+          "project_id": "1111222233334444",
+          "target": "t45",
+          "action": "review_verdict",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:1",
+            "review_revision": "review:t45:1",
+            "work_revision": "work:t45:1",
+            "head_sha": "1111111111111111111111111111111111111111",
+            "base_sha": "2222222222222222222222222222222222222222"
+          },
+          "body": {
+            "verdict": "changes",
+            "note": "Keep the permission prompt visible.",
+            "comments": [
+              {
+                "step": "1",
+                "evidence": "fixture-capture-1",
+                "note": "Wrap this label."
+              }
+            ]
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000010",
+          "project_id": "1111222233334444",
+          "target": "t45",
+          "action": "review_verdict",
+          "state": "completed",
+          "result": {
+            "kind": "task",
+            "task_id": "t45",
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t45:2"
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "answer_need_text",
+      "precondition": "Synthetic adapter explicitly supports this prompt-specific text action",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000011",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "JSON"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000011",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "answer_need",
+          "state": "completed",
+          "result": {
+            "kind": "answer",
+            "accepted": true
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    }
+  ]
+}

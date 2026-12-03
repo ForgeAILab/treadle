@@ -1,0 +1,51 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "local_action_log_read",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/audit?offset=0&limit=100",
+        "headers": {}
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "records": [
+            {
+              "at": 1793520001000,
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "request_id": "60000000-0000-4000-8000-000000000001",
+              "action": "answer_need",
+              "result": "accepted"
+            },
+            {
+              "at": 1793520002000,
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "request_id": null,
+              "action": "terminal_input",
+              "result": "accepted"
+            },
+            {
+              "at": 1793520003000,
+              "device_id": "20000000-0000-4000-8000-000000000001",
+              "project_id": "1111222233334444",
+              "task_id": "t44",
+              "request_id": "60000000-0000-4000-8000-000000000003",
+              "action": "plan_approve",
+              "result": "stale_context"
+            }
+          ],
+          "next_offset": 620,
+          "eof": true
+        }
+      }
+    }
+  ]
+}

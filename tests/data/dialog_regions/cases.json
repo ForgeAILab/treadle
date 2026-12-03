@@ -1,0 +1,212 @@
+[
+  {
+    "file": "claude-transcript-idle.txt",
+    "agent": "claude",
+    "blocked": null,
+    "busy": false
+  },
+  {
+    "file": "claude-transcript-busy.txt",
+    "agent": "claude",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "claude-trust.txt",
+    "agent": "claude",
+    "blocked": "trust",
+    "busy": false
+  },
+  {
+    "file": "claude-approval.txt",
+    "agent": "claude",
+    "blocked": "selection",
+    "busy": false
+  },
+  {
+    "file": "claude-selection.txt",
+    "agent": "claude",
+    "blocked": "selection",
+    "busy": false
+  },
+  {
+    "file": "grok-trust.txt",
+    "agent": "grok",
+    "blocked": "trust",
+    "busy": false
+  },
+  {
+    "file": "codex-approval.txt",
+    "agent": "codex",
+    "blocked": "approval",
+    "busy": false
+  },
+  {
+    "file": "codex-trust.txt",
+    "agent": "codex",
+    "blocked": "trust",
+    "busy": false
+  },
+  {
+    "file": "codex-selection.txt",
+    "agent": "codex",
+    "blocked": "selection",
+    "busy": true
+  },
+  {
+    "file": "codex-update.txt",
+    "agent": "codex",
+    "blocked": "update",
+    "busy": false
+  },
+  {
+    "file": "claude-all-phrases-idle.txt",
+    "agent": "claude",
+    "blocked": null,
+    "busy": false
+  },
+  {
+    "file": "claude-all-phrases-busy.txt",
+    "agent": "claude",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "codex-all-phrases-idle.txt",
+    "agent": "codex",
+    "blocked": null,
+    "busy": false
+  },
+  {
+    "file": "codex-all-phrases-busy.txt",
+    "agent": "codex",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "smith-all-phrases-idle.txt",
+    "agent": "smith",
+    "blocked": null,
+    "busy": false
+  },
+  {
+    "file": "smith-all-phrases-busy.txt",
+    "agent": "smith",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "grok-all-phrases-idle.txt",
+    "agent": "grok",
+    "blocked": null,
+    "busy": false
+  },
+  {
+    "file": "grok-all-phrases-busy.txt",
+    "agent": "grok",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "claude-auth.txt",
+    "agent": "claude",
+    "blocked": "selection",
+    "busy": false
+  },
+  {
+    "file": "smith-trust.txt",
+    "agent": "smith",
+    "blocked": "trust",
+    "busy": false
+  },
+  {
+    "file": "smith-approval.txt",
+    "agent": "smith",
+    "blocked": "approval",
+    "busy": false
+  },
+  {
+    "file": "smith-update.txt",
+    "agent": "smith",
+    "blocked": "update",
+    "busy": false
+  },
+  {
+    "file": "smith-auth.txt",
+    "agent": "smith",
+    "blocked": "prompt",
+    "busy": false
+  },
+  {
+    "file": "smith-selection.txt",
+    "agent": "smith",
+    "blocked": "selection",
+    "busy": false
+  },
+  {
+    "file": "grok-approval.txt",
+    "agent": "grok",
+    "blocked": "approval",
+    "busy": false
+  },
+  {
+    "file": "grok-auth.txt",
+    "agent": "grok",
+    "blocked": "prompt",
+    "busy": false
+  },
+  {
+    "file": "grok-selection.txt",
+    "agent": "grok",
+    "blocked": "selection",
+    "busy": false
+  },
+  {
+    "file": "codex-auth.txt",
+    "agent": "codex",
+    "blocked": "prompt",
+    "busy": false
+  },
+  {
+    "file": "claude-update.txt",
+    "agent": "claude",
+    "blocked": "update",
+    "busy": false
+  },
+  {
+    "file": "claude-transcript-busy-no-composer.txt",
+    "agent": "claude",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "codex-transcript-busy-no-composer.txt",
+    "agent": "codex",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "smith-transcript-busy-no-composer.txt",
+    "agent": "smith",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "grok-transcript-busy-no-composer.txt",
+    "agent": "grok",
+    "blocked": null,
+    "busy": true
+  },
+  {
+    "file": "pi-trust.txt",
+    "agent": "pi",
+    "blocked": "trust",
+    "busy": false
+  },
+  {
+    "file": "codex-trust-local.txt",
+    "agent": "codex",
+    "blocked": "trust",
+    "busy": false
+  }
+]

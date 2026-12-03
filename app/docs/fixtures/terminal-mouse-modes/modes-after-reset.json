@@ -1,0 +1,28 @@
+{
+  "id": "root.1",
+  "kind": "shell",
+  "status": "running",
+  "quiet_for": 53.918,
+  "blocked": null,
+  "lines": [
+    "dev@mac treadle % sh /Users/dev/treadle/.treadle/worktrees/terminal-mouse-modes/tests/data/mouse_mod",
+    "es.sh 1003 hold",
+    "scrollback before mouse program"
+  ],
+  "cursor": {
+    "row": 47,
+    "col": 0
+  },
+  "size": {
+    "rows": 48,
+    "cols": 99
+  },
+  "bracketed_paste": false,
+  "modes": {
+    "mouse_tracking": false,
+    "alternate_screen": false,
+    "alternate_scroll": false,
+    "focus_reporting": false,
+    "bracketed_paste": false
+  }
+}

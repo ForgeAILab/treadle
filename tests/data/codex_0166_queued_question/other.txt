@@ -1,0 +1,42 @@
+
+
+? Which fixture color should we use?
+
+  • Amber (Recommended)
+  • Blue
+  • Green
+
+• The color question is open. I’ll keep this turn running for ten minutes.
+
+• The asynchronous color question is open. I attempted sleep 600, but the sandbox blocked execution with
+  sandbox_apply: Operation not permitted.
+
+  Worked for 9s • 2:08 PM
+
+
+› Ask the same async fixture color question again. Then use functions.exec with JavaScript await new
+  Promise(resolve => setTimeout(resolve, 600000)) to keep this turn open without any shell command. Do not
+  finish early.
+
+
+? Which fixture color should we use?
+
+  • Amber (Recommended)
+  • Blue
+  • Green
+
+• The color question is open again. I’ll keep this turn open for ten minutes using the JavaScript timer.
+
+• Working (1m 22s • esc to interrupt)
+
+• Queued follow-up inputs
+
+  Which fixture color should we use?
+
+    1. Amber (Recommended)
+    2. Blue
+    3. Green
+  › 4. Other
+
+  enter submit   ⌃] skip   ⇧→ main prompt
+

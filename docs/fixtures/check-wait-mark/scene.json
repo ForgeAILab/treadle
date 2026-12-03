@@ -1,0 +1,147 @@
+{
+  "fixture": "/private/tmp/t377-check-wait-fixture/treadle-fixture-89652-1793655761084/treadle",
+  "socket": "/private/tmp/t377-check-wait-fixture/treadle-fixture-89652-1793655761084/home/.treadle/run/treadle.sock",
+  "project": "b05e9866a88dc738",
+  "waiting_position": 2,
+  "rows": [
+    {
+      "id": "workspace",
+      "label": "Waiting fixture",
+      "branch": "treadle/fixture-workspace",
+      "agent": null,
+      "workspace_status": {
+        "check_slot_wait": true,
+        "context": [],
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "workspace",
+        "key": "checking",
+        "name": "Waiting for a check slot",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "accent"
+      },
+      "shells": []
+    },
+    {
+      "id": "reviewing",
+      "label": "Checking fixture",
+      "branch": "treadle/fixture-reviewing",
+      "agent": "codex",
+      "workspace_status": {
+        "context": [],
+        "agents": [
+          {
+            "task": "reviewing",
+            "who": "codex",
+            "now": "Draft",
+            "needs": null,
+            "colour": "muted",
+            "status": {
+              "context": [],
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "reviewing",
+              "key": "draft",
+              "name": "Draft",
+              "detail": "This work has not started.",
+              "colour": "muted"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "reviewing",
+        "key": "checking",
+        "name": "Checking \u00b7 printf 'Fixture check running\\n'; while [ ! -e .treadle/release-check-fixture ]; do sleep 1; done (1 of 1) \u00b7 0m",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "accent"
+      },
+      "shells": [
+        {
+          "check": {
+            "kind": "worker",
+            "command": "printf 'Fixture check running\\n'; while [ ! -e .treadle/release-check-fixture ]; do sleep 1; done",
+            "index": 1,
+            "total": 1,
+            "started_at": 1793655775290,
+            "passed": null
+          },
+          "run_generation": 1,
+          "ports": [],
+          "is_run": false,
+          "foreground": "bash",
+          "running": true,
+          "id": "reviewing.1",
+          "task": "reviewing",
+          "title": "Check",
+          "cwd": "/private/tmp/t377-check-wait-fixture/treadle-fixture-89652-1793655761084/treadle/.treadle/worktrees/fixture-reviewing",
+          "process": null
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "label": "Idle fixture",
+      "branch": "treadle/fixture-changes",
+      "agent": "shell",
+      "workspace_status": {
+        "context": [],
+        "agents": [
+          {
+            "task": "changes",
+            "who": "shell",
+            "now": "Idle",
+            "needs": null,
+            "colour": "muted",
+            "status": {
+              "context": [],
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "changes",
+              "key": "idle",
+              "name": "Idle",
+              "detail": "The agent is waiting for work.",
+              "colour": "muted"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "changes",
+        "key": "idle",
+        "name": "Idle",
+        "detail": "The agent is waiting for work.",
+        "colour": "muted"
+      },
+      "shells": []
+    }
+  ]
+}

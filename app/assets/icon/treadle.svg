@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Treadle: two threads woven over and under; each thread is an agent. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="100" x2="0" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2d323b"/><stop offset="1" stop-color="#131519"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.18"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.03"/><stop offset="1" stop-color="#fff" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="warp" x1="0" y1="262" x2="0" y2="762" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e3e7ed"/><stop offset="1" stop-color="#b4bac4"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="262" y1="0" x2="762" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8cc0f2"/><stop offset="1" stop-color="#5e98d8"/>
+    </linearGradient>
+    <linearGradient id="green" x1="262" y1="0" x2="762" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4d197"/><stop offset="1" stop-color="#88aa69"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)" filter="url(#drop)"/>
+  <rect x="101.5" y="101.5" width="821" height="821" rx="184.5" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <!-- wefts, then warps -->
+  <rect x="262" y="341" width="500" height="132" rx="66" fill="url(#blue)"/>
+  <rect x="262" y="551" width="500" height="132" rx="66" fill="url(#green)"/>
+  <rect x="341" y="262" width="132" height="500" rx="66" fill="url(#warp)"/>
+  <rect x="551" y="262" width="132" height="500" rx="66" fill="url(#warp)"/>
+  <!-- crossings: a gap on the thread that passes under, then the top thread -->
+  <rect x="323" y="341" width="168" height="132" fill="#1b1e24"/>
+  <rect x="341" y="340" width="132" height="134" fill="url(#warp)"/>
+  <rect x="551" y="323" width="132" height="168" fill="#1b1e24"/>
+  <rect x="550" y="341" width="134" height="132" fill="url(#blue)"/>
+  <rect x="341" y="533" width="132" height="168" fill="#1b1e24"/>
+  <rect x="340" y="551" width="134" height="132" fill="url(#green)"/>
+  <rect x="533" y="551" width="168" height="132" fill="#1b1e24"/>
+  <rect x="551" y="550" width="132" height="134" fill="url(#warp)"/>
+</svg>

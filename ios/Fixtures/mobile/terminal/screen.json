@@ -1,0 +1,36 @@
+{
+  "id": "t43",
+  "kind": "agent",
+  "status": "waiting",
+  "quiet_for": null,
+  "blocked": "approval",
+  "needs": {
+    "kind": "reply",
+    "prompt": "Allow the fixture adapter to read the selected file?"
+  },
+  "lines": [
+    "Treadle",
+    "café 界",
+    "$ ",
+    "",
+    "",
+    ""
+  ],
+  "cursor": {
+    "row": 2,
+    "col": 2
+  },
+  "size": {
+    "rows": 6,
+    "cols": 20
+  },
+  "bracketed_paste": true,
+  "images": [],
+  "modes": {
+    "mouse_tracking": false,
+    "alternate_screen": false,
+    "alternate_scroll": false,
+    "focus_reporting": false,
+    "bracketed_paste": true
+  }
+}

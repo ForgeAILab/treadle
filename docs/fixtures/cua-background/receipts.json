@@ -1,0 +1,118 @@
+{
+  "frontmost_pid": 91712,
+  "pointer": {
+    "x": 240.0,
+    "y": 375.0
+  },
+  "receipts": [
+    {
+      "attempts": [
+        {
+          "error": null,
+          "rung": "ax",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "ax",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 59223
+    },
+    {
+      "attempts": [
+        {
+          "error": null,
+          "rung": "ax",
+          "verification": "ax_value",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "ax",
+      "verification": "ax_value",
+      "verified": true,
+      "window": 59223
+    },
+    {
+      "attempts": [
+        {
+          "error": null,
+          "rung": "process",
+          "verification": null,
+          "verified": false
+        },
+        {
+          "error": null,
+          "rung": "authenticated",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "authenticated",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 59223
+    },
+    {
+      "attempts": [
+        {
+          "error": null,
+          "rung": "foreground",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "foreground",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 59223
+    },
+    {
+      "attempts": [
+        {
+          "error": "shortcut has no AX action",
+          "rung": "ax",
+          "verification": null,
+          "verified": false
+        },
+        {
+          "error": null,
+          "rung": "process",
+          "verification": "screenshot_diff",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "process",
+      "verification": "screenshot_diff",
+      "verified": true,
+      "window": 59223
+    },
+    {
+      "attempts": [
+        {
+          "error": null,
+          "rung": "process",
+          "verification": null,
+          "verified": false
+        },
+        {
+          "error": null,
+          "rung": "authenticated",
+          "verification": "ax_tree",
+          "verified": true
+        }
+      ],
+      "ok": true,
+      "rung": "authenticated",
+      "verification": "ax_tree",
+      "verified": true,
+      "window": 59223
+    }
+  ],
+  "target_pid": 91372
+}

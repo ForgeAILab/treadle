@@ -1,0 +1,44 @@
+[
+  {
+    "file": "clean-only-report.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "3852b02c14c272b0e8edbe8ba8976e193a4b7aef0f1ff33bde4211370658ae6b"
+  },
+  {
+    "file": "conflict-report.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "2a8adba01fdacbefc88c3939b8e1c653eea5fc44f4ba07f32743d767df76629f"
+  },
+  {
+    "file": "conflict-tooltip.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "493cf5233acfb56aef0b1e222111c64c993dbb0851b1d80b7863e97efd5044ed"
+  },
+  {
+    "file": "ignored-report.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "13818ae961870f48dee82e152305b1da22a46a960107f931f0de9b8c03a5556b"
+  },
+  {
+    "file": "resolve-requested.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "337ecad47467a6a62a51f1237e680a582c4593dbd50b30e576ff508dad1f226d"
+  },
+  {
+    "file": "two-peer-menu.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "12ce405d4cfffadf0d92213bc62ba44e8c6ba00275258de8af33c7828f52d3c8"
+  },
+  {
+    "file": "workspace-context-menu.png",
+    "width": 1441,
+    "height": 920,
+    "sha256": "0a9de686aa04e90a34714c25b0ea4f2f269d26c260bcff82bebdc3d2a721d589"
+  }
+]

@@ -1,0 +1,56 @@
+running 1 test
+native fixture action: {"action":"ax","window":59223,"pid":null}
+native fixture action: {"action":"click","mode":"background","x":null,"y":null,"element":1,"right":false,"double":false,"window":59223,"pid":null}
+native fixture receipt: {"attempts":[{"error":null,"rung":"ax","verification":"ax_tree","verified":true}],"ok":true,"rung":"ax","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"type","mode":"background","element":2,"text":"AX background text","window":59223,"pid":null}
+native fixture receipt: {"attempts":[{"error":null,"rung":"ax","verification":"ax_value","verified":true}],"ok":true,"rung":"ax","verification":"ax_value","verified":true,"window":59223}
+native fixture action: {"action":"ax","window":59223,"pid":null}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"ax","window":59223,"pid":null}
+native fixture action: {"action":"click","mode":"foreground","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (245.0, 80.0), active=true
+CUA fixture event 2 at (245.0, 80.0), active=true
+native fixture receipt: {"attempts":[{"error":null,"rung":"foreground","verification":"ax_tree","verified":true}],"ok":true,"rung":"foreground","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"ax","window":59223,"pid":null}
+native fixture action: {"action":"key","mode":"background","element":2,"combo":"end","window":59223,"pid":null}
+native fixture receipt: {"attempts":[{"error":"shortcut has no AX action","rung":"ax","verification":null,"verified":false},{"error":null,"rung":"process","verification":"screenshot_diff","verified":true}],"ok":true,"rung":"process","verification":"screenshot_diff","verified":true,"window":59223}
+native fixture action: {"action":"scroll","mode":"background","element":null,"x":245.0,"y":252.0,"dx":0,"dy":-120,"window":59223,"pid":null}
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+native fixture action: {"action":"click","mode":"background","x":245.0,"y":252.0,"element":null,"right":false,"double":false,"window":59223,"pid":null}
+CUA fixture event 1 at (0.0, 332.0), active=false
+CUA fixture event 2 at (0.0, 332.0), active=false
+CUA fixture event 1 at (245.0, 80.0), active=false
+CUA fixture event 2 at (245.0, 80.0), active=false
+native fixture receipt: {"attempts":[{"error":null,"rung":"process","verification":null,"verified":false},{"error":null,"rung":"authenticated","verification":"ax_tree","verified":true}],"ok":true,"rung":"authenticated","verification":"ax_tree","verified":true,"window":59223}
+test cua::native::mac::tests::background_fixture_preserves_focus_pointer_and_reports_delivery ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 392 filtered out; finished in 15.95s

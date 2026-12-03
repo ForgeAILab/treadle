@@ -1,0 +1,351 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "working",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Working",
+            "needs": null,
+            "colour": "accent",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "working",
+              "name": "Working",
+              "detail": "The agent is working.",
+              "colour": "accent"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "conflicts",
+          "name": "Conflicts",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "working",
+        "name": "Working",
+        "detail": "The agent is working.",
+        "colour": "accent"
+      },
+      "needs_you": false,
+      "merge_icon": false
+    },
+    {
+      "name": "checking",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Checking · cargo test (1 of 1) · 0m",
+            "needs": null,
+            "colour": "accent",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "checking",
+              "name": "Checking · cargo test (1 of 1) · 0m",
+              "detail": "The agent is waiting for work.",
+              "colour": "accent"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "conflicts",
+          "name": "Conflicts",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "checking",
+        "name": "Checking · cargo test (1 of 1) · 0m",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "accent"
+      },
+      "needs_you": false,
+      "merge_icon": false
+    },
+    {
+      "name": "conflicts",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Idle",
+            "needs": null,
+            "colour": "muted",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "idle",
+              "name": "Idle",
+              "detail": "The agent is waiting for work.",
+              "colour": "muted"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "conflicts",
+          "name": "Conflicts",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "conflicts",
+        "name": "Conflicts with main",
+        "detail": "Resolve the merge conflicts before continuing.\napp/src/ui/specs/specs_panel.rs",
+        "colour": "amber"
+      },
+      "needs_you": true,
+      "merge_icon": false
+    },
+    {
+      "name": "held",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Working",
+            "needs": null,
+            "colour": "accent",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "working",
+              "name": "Working",
+              "detail": "The agent is working.",
+              "colour": "accent"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "held",
+          "name": "Held",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "held",
+        "name": "Held",
+        "detail": "Choose a review profile.",
+        "colour": "amber"
+      },
+      "needs_you": true,
+      "merge_icon": false
+    },
+    {
+      "name": "check_failed",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Working",
+            "needs": null,
+            "colour": "accent",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "working",
+              "name": "Working",
+              "detail": "The agent is working.",
+              "colour": "accent"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "check_failed",
+          "name": "Checks failed",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "check_failed",
+        "name": "Checks failed",
+        "detail": "The merge checks failed.",
+        "colour": "amber"
+      },
+      "needs_you": true,
+      "merge_icon": false
+    },
+    {
+      "name": "merge_queued",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Idle",
+            "needs": null,
+            "colour": "muted",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "idle",
+              "name": "Idle",
+              "detail": "The agent is waiting for work.",
+              "colour": "muted"
+            }
+          }
+        ],
+        "gate": "queued",
+        "merge": {
+          "key": "queued",
+          "name": "Queued #1",
+          "position": 1
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "merge_queued",
+        "name": "Queued #1",
+        "detail": "Waiting for its turn to merge.",
+        "colour": "green"
+      },
+      "needs_you": false,
+      "merge_icon": false
+    },
+    {
+      "name": "merged",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Idle",
+            "needs": null,
+            "colour": "muted",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "idle",
+              "name": "Idle",
+              "detail": "The agent is waiting for work.",
+              "colour": "muted"
+            }
+          }
+        ],
+        "gate": "merged",
+        "merge": {
+          "key": "merged",
+          "name": "Merged",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "merged",
+        "name": "Merged",
+        "detail": "Merged abc1234",
+        "colour": "muted"
+      },
+      "needs_you": false,
+      "merge_icon": true
+    },
+    {
+      "name": "check_slot_wait",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Waiting for a check slot",
+            "needs": null,
+            "colour": "accent",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "checking",
+              "name": "Waiting for a check slot",
+              "detail": "Watch the Check tab. Ctrl-C stops this check.",
+              "colour": "accent",
+              "check_slot_wait": true
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "conflicts",
+          "name": "Conflicts",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "checking",
+        "name": "Waiting for a check slot",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "accent",
+        "check_slot_wait": true
+      },
+      "needs_you": false,
+      "merge_icon": false
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "claude": {
+    "command": "claude",
+    "pass_env": ["ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_OAUTH_TOKEN"],
+    "approval": {
+      "ask": [],
+      "auto": [
+        "--permission-mode",
+        "auto"
+      ],
+      "yolo": [
+        "--dangerously-skip-permissions"
+      ],
+      "read_only": [
+        "--permission-mode",
+        "auto"
+      ],
+      "strip": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "--approve-for-me",
+        "--full-auto"
+      ],
+      "strip_values": [
+        "-a",
+        "--ask-for-approval",
+        "-s",
+        "--sandbox",
+        "--permission-mode",
+        "--approval"
+      ],
+      "dangerous": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "danger-full-access",
+        "allow-all",
+        "bypassPermissions"
+      ]
+    },
+    "model": [
+      "--model",
+      "{model}"
+    ],
+    "brief": {
+      "flag": "--append-system-prompt"
+    },
+    "kickoff": "type",
+    "session": {
+      "strategy": "assigned",
+      "id": "uuid",
+      "launch": [
+        "--session-id",
+        "{id}"
+      ],
+      "resume": [
+        "--resume",
+        "{id}"
+      ]
+    },
+    "state": "claude_hooks",
+    "update": {
+      "run": ["claude", "update"],
+      "version": ["npm", "view", "@anthropic-ai/claude-code", "version"],
+      "env": {
+        "DISABLE_AUTOUPDATER": "1"
+      }
+    },
+    "errors": {
+      "ignore": ["retrying.*(?:in |[0-9]+/[0-9]+)", "reconnecting.*[0-9]+/[0-9]+", "conversation interrupted|interrupted \\(ctrl-c\\)"],
+      "ending": [
+        "^\\s*(?:[⎿✻✽✢✶✳✼!⚠]\\s*)?(?:API Error:|Error:|Selected model is at capacity|Unable to connect|Connection error|Request timed out|You.ve hit your (?:(?:usage|session|weekly|Opus|Sonnet) )?limit|Usage limit|Login expired|Invalid model|Billing error|Permission denied)"
+      ],
+      "busy": [
+        "selected model is at capacity",
+        "overload",
+        "rate.?limit",
+        "\\b429\\b",
+        "\\b5\\d\\d\\b",
+        "stream disconnected"
+      ],
+      "network": [
+        "connection (?:reset|error|refused)",
+        "timed? ?out|timeout",
+        "\\boffline\\b",
+        "network (?:error|unreachable)",
+        "error sending request",
+        "could not connect|unable to connect|fetch failed"
+      ],
+      "usage_limit": [
+        "usage limit",
+        "(?:you.ve hit|you have reached|you.ve reached) your (?:(?:session|weekly|Opus|Sonnet) )?limit",
+        "extra usage.*(?:spent|limit)"
+      ],
+      "not_retryable": [
+        "log.?in|sign.?in|authentication|unauthorized|invalid.*(?:api.?key|token)|token.*expired",
+        "invalid model|model.*(?:not found|does not exist|not supported|not available|access to)",
+        "billing|credit balance|payment|insufficient.?quota",
+        "permission.*denied|denied.*(?:permission|profile)|not allowed by.*(?:profile|policy)|sandbox.*(?:denied|disallowed)"
+      ]
+    },
+    "screens": {
+      "busy": [
+        "esc to interrupt"
+      ],
+      "trust": [
+        "do\\ you\\ trust",
+        "trust\\ this\\ folder",
+        "trust\\ the\\ files",
+        "allow\\ this\\ folder",
+        "trust\\ this\\ workspace",
+        "yes,\\ i\\ trust",
+        "is\\ this\\ a\\ project\\ you\\ created"
+      ],
+      "approval": [
+        "do\\ you\\ want\\ to\\ proceed\\?",
+        "allow\\ once",
+        "do\\ you\\ want\\ to\\ make\\ this\\ edit",
+        "would\\ you\\ like\\ to\\ run",
+        "allow\\ command\\?",
+        "permission\\ required",
+        "permission\\ prompt",
+        "do\\ you\\ want\\ to\\ proceed",
+        "allow\\ claude",
+        "yes,\\ and\\ don't\\ ask\\ again",
+        "yes,\\ allow"
+      ],
+      "selection": [
+        "select\\ an\\ option",
+        "select\\ a\\ model",
+        "choose\\ an\\ option",
+        "use\\ arrow\\ keys",
+        "↑/↓\\ to",
+        "↑/↓\\ navigate"
+      ],
+      "auth": [
+        "enter\\ to\\ confirm",
+        "enter\\ continue",
+        "press\\ enter\\ to\\ continue",
+        "\\(y/n\\)",
+        "\\[y/n\\]"
+      ],
+      "update": [
+        "(?s:(?:update available|new version available|update codex|update claude|update smith).*(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\))|(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\)).*(?:update available|new version available|update codex|update claude|update smith))"
+      ]
+    }
+  },
+  "codex": {
+    "command": "codex",
+    "pass_env": ["OPENAI_API_KEY", "CODEX_API_KEY", "CODEX_HOME"],
+    "approval": {
+      "ask": [],
+      "auto": [
+        "-a",
+        "never",
+        "-s",
+        "workspace-write"
+      ],
+      "yolo": [
+        "--dangerously-bypass-approvals-and-sandbox"
+      ],
+      "read_only": [
+        "-a",
+        "never",
+        "-s",
+        "read-only"
+      ],
+      "strip": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "--approve-for-me",
+        "--full-auto"
+      ],
+      "strip_values": [
+        "-a",
+        "--ask-for-approval",
+        "-s",
+        "--sandbox",
+        "--permission-mode",
+        "--approval"
+      ],
+      "dangerous": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "danger-full-access",
+        "allow-all",
+        "bypassPermissions"
+      ]
+    },
+    "model": [
+      "-m",
+      "{model}"
+    ],
+    "brief": {
+      "strategy": "codex_config"
+    },
+    "kickoff": "arg",
+    "session": {
+      "strategy": "discovered",
+      "scanner": "codex",
+      "resume": [
+        "resume",
+        "{id}"
+      ]
+    },
+    "state": "screen",
+    "update": {
+      "run": ["npm", "install", "-g", "@openai/codex"],
+      "version": ["npm", "view", "@openai/codex", "version"],
+      "args": [
+        "-c",
+        "check_for_update_on_startup=false"
+      ]
+    },
+    "sandbox_grants": {
+      "flag": "--add-dir",
+      "git_metadata": true
+    },
+    "errors": {
+      "ignore": ["retrying.*(?:in |[0-9]+/[0-9]+)", "reconnecting.*[0-9]+/[0-9]+", "conversation interrupted|interrupted \\(ctrl-c\\)"],
+      "ending": [
+        "^\\s*(?:[■🖐⚠]\\s*|ERROR[: ]|Error:)(?:.*)",
+        "^\\s*(?:stream disconnected before completion|Selected model is at capacity|You.ve hit your usage limit|Usage limit|Connection error|Request timed out)"
+      ],
+      "busy": [
+        "selected model is at capacity",
+        "overload",
+        "rate.?limit",
+        "\\b429\\b",
+        "\\b5\\d\\d\\b",
+        "stream disconnected"
+      ],
+      "network": [
+        "connection (?:reset|error|refused)",
+        "timed? ?out|timeout",
+        "\\boffline\\b",
+        "network (?:error|unreachable)",
+        "error sending request",
+        "could not connect|unable to connect|fetch failed"
+      ],
+      "usage_limit": [
+        "usage limit",
+        "(?:you.ve hit|you have reached|you.ve reached) your (?:(?:session|weekly|Opus|Sonnet) )?limit",
+        "extra usage.*(?:spent|limit)"
+      ],
+      "not_retryable": [
+        "log.?in|sign.?in|authentication|unauthorized|invalid.*(?:api.?key|token)|token.*expired",
+        "invalid model|model.*(?:not found|does not exist|not supported|not available|access to)",
+        "billing|credit balance|payment|insufficient.?quota",
+        "permission.*denied|denied.*(?:permission|profile)|not allowed by.*(?:profile|policy)|sandbox.*(?:denied|disallowed)"
+      ]
+    },
+    "screens": {
+      "busy": [
+        "esc to interrupt"
+      ],
+      "trust": [
+        "do\\ you\\ trust",
+        "trust\\ this\\ folder",
+        "trust\\ the\\ files",
+        "allow\\ this\\ folder",
+        "trust\\ this\\ workspace",
+        "yes,\\ i\\ trust",
+        "is\\ this\\ a\\ project\\ you\\ created"
+      ],
+      "approval": [
+        "do\\ you\\ want\\ to\\ proceed\\?",
+        "allow\\ once",
+        "do\\ you\\ want\\ to\\ make\\ this\\ edit",
+        "would\\ you\\ like\\ to\\ run",
+        "allow\\ command\\?",
+        "permission\\ required",
+        "permission\\ prompt",
+        "approve\\ this",
+        "approve\\ once",
+        "yes,\\ proceed",
+        "allow\\ codex\\ to"
+      ],
+      "selection": [
+        "select\\ an\\ option",
+        "select\\ a\\ model",
+        "choose\\ an\\ option",
+        "use\\ arrow\\ keys",
+        "↑/↓\\ to",
+        "↑/↓\\ navigate"
+      ],
+      "auth": [
+        "enter\\ to\\ confirm",
+        "enter\\ continue",
+        "press\\ enter\\ to\\ continue",
+        "\\(y/n\\)",
+        "\\[y/n\\]"
+      ],
+      "update": [
+        "(?s:(?:update available|new version available|update codex|update claude|update smith).*(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\))|(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\)).*(?:update available|new version available|update codex|update claude|update smith))"
+      ]
+    }
+  },
+  "smith": {
+    "command": "smith",
+    "pass_env": ["OPENAI_API_KEY", "GEMINI_API_KEY", "ZAI_API_KEY", "DDDAI_API_KEY"],
+    "approval": {
+      "ask": [],
+      "auto": [
+        "--approval",
+        "ask"
+      ],
+      "yolo": [
+        "--yolo"
+      ],
+      "read_only": [
+        "--approval",
+        "ask"
+      ],
+      "strip": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "--approve-for-me",
+        "--full-auto"
+      ],
+      "strip_values": [
+        "-a",
+        "--ask-for-approval",
+        "-s",
+        "--sandbox",
+        "--permission-mode",
+        "--approval"
+      ],
+      "dangerous": [
+        "--yolo",
+        "--dangerously-skip-permissions",
+        "--dangerously-bypass-approvals-and-sandbox",
+        "danger-full-access",
+        "allow-all",
+        "bypassPermissions"
+      ]
+    },
+    "model": [
+      "--model",
+      "{model}"
+    ],
+    "brief": {
+      "strategy": "smith_overlay"
+    },
+    "kickoff": "type",
+    "session": {
+      "strategy": "discovered",
+      "scanner": "smith",
+      "resume": [
+        "--resume",
+        "{id}"
+      ]
+    },
+    "state": "screen",
+    "screens": {
+      "busy": [
+        "esc to interrupt",
+        "esc interrupt",
+        "^\\s*\\S+\\s+(?:working… \\(|interrupting… \\(|retrying ).*esc\\)\\s*$"
+      ],
+      "trust": [
+        "do\\ you\\ trust",
+        "trust\\ this\\ folder",
+        "trust\\ the\\ files",
+        "allow\\ this\\ folder",
+        "trust\\ this\\ workspace",
+        "yes,\\ i\\ trust",
+        "is\\ this\\ a\\ project\\ you\\ created"
+      ],
+      "approval": [
+        "do\\ you\\ want\\ to\\ proceed\\?",
+        "allow\\ once",
+        "do\\ you\\ want\\ to\\ make\\ this\\ edit",
+        "would\\ you\\ like\\ to\\ run",
+        "allow\\ command\\?",
+        "permission\\ required",
+        "permission\\ prompt",
+        "approve\\ tool",
+        "approve\\ this",
+        "approval\\ required"
+      ],
+      "selection": [
+        "select\\ an\\ option",
+        "select\\ a\\ model",
+        "choose\\ an\\ option",
+        "use\\ arrow\\ keys",
+        "↑/↓\\ to",
+        "↑/↓\\ navigate"
+      ],
+      "auth": [
+        "enter\\ to\\ confirm",
+        "enter\\ continue",
+        "press\\ enter\\ to\\ continue",
+        "\\(y/n\\)",
+        "\\[y/n\\]"
+      ],
+      "update": [
+        "(?s:(?:update available|new version available|update codex|update claude|update smith).*(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\))|(?:update now|skip|not now|later|press enter|enter to|1\\.|1\\)).*(?:update available|new version available|update codex|update claude|update smith))"
+      ]
+    }
+  },
+  "grok": {
+    "command": "grok",
+    "pass_env": ["XAI_API_KEY", "GROK_CODE_XAI_API_KEY", "GROK_AUTH_PROVIDER_ACCESS_TOKEN", "GROK_AUTH_PROVIDER_REFRESH_TOKEN"],
+    "update": {
+      "env": { "GROK_DISABLE_AUTOUPDATER": "1" },
+      "run": ["grok", "update"],
+      "version": ["npm", "view", "@xai-official/grok", "version"]
+    },
+    "env_drop": ["AI_AGENT", "GROK_SESSION_ID", "GROK_SANDBOX"],
+    "approval": {
+      "ask": ["--permission-mode", "default"],
+      "auto": ["--permission-mode", "auto"],
+      "yolo": ["--always-approve"],
+      "read_only": "unsupported",
+      "strip": ["--always-approve", "--yolo", "--dangerously-skip-permissions", "--no-plan", "--trust"],
+      "strip_values": ["--permission-mode", "--sandbox", "--allow", "--allowedTools", "--allowed-tools"],
+      "dangerous": ["--always-approve", "--yolo", "--dangerously-skip-permissions", "bypassPermissions", "dontAsk", "--trust"]
+    },
+    "model": ["-m", "{model}"],
+    "brief": { "flag": "--rules" },
+    "kickoff": "arg",
+    "session": {
+      "strategy": "assigned",
+      "id": "uuid",
+      "launch": ["-s", "{id}"],
+      "resume": ["--resume", "{id}"]
+    },
+    "screens": {
+      "trust": ["Do you trust the contents of this directory\\?"],
+      "approval": ["Yes, proceed", "always-approve mode", "No, reject \\(type to add feedback\\)"],
+      "auth": ["Welcome to Grok", "Sign in to Grok", "Log in to Grok", "grok login", "Enter your (?:xAI )?API key", "Choose (?:a |an )?(?:login|authentication|sign.in) method"],
+      "selection": ["Tab:next option"],
+      "busy": ["\\[stop\\]"]
+    },
+    "state": "screen",
+    "exit": { "resume_hint": "grok --resume ([0-9a-f-]{36})" },
+    "context_files": ["AGENTS.md", "CLAUDE.md"]
+  },
+  "pi": {
+    "command": "pi",
+    "pass_env": [
+      "ANTHROPIC_AUTH_TOKEN",
+      "ANTHROPIC_API_KEY",
+      "ANTHROPIC_OAUTH_TOKEN",
+      "ANT_LING_API_KEY",
+      "OPENAI_API_KEY",
+      "AZURE_OPENAI_API_KEY",
+      "DEEPSEEK_API_KEY",
+      "NVIDIA_API_KEY",
+      "GEMINI_API_KEY",
+      "GROQ_API_KEY",
+      "CEREBRAS_API_KEY",
+      "XAI_API_KEY",
+      "FIREWORKS_API_KEY",
+      "TOGETHER_API_KEY",
+      "BASETEN_API_KEY",
+      "OPENROUTER_API_KEY",
+      "AI_GATEWAY_API_KEY",
+      "ZAI_API_KEY",
+      "ZAI_CODING_CN_API_KEY",
+      "MISTRAL_API_KEY",
+      "MINIMAX_API_KEY",
+      "MOONSHOT_API_KEY",
+      "OPENCODE_API_KEY",
+      "KIMI_API_KEY",
+      "META_API_KEY",
+      "CLOUDFLARE_API_KEY",
+      "QWEN_TOKEN_PLAN_API_KEY",
+      "QWEN_TOKEN_PLAN_CN_API_KEY",
+      "XIAOMI_API_KEY",
+      "XIAOMI_TOKEN_PLAN_CN_API_KEY",
+      "XIAOMI_TOKEN_PLAN_AMS_API_KEY",
+      "XIAOMI_TOKEN_PLAN_SGP_API_KEY",
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "AWS_BEARER_TOKEN_BEDROCK"
+    ],
+    "update": {
+      "env": {
+        "PI_SKIP_VERSION_CHECK": "1"
+      },
+      "run": [
+        "pi",
+        "update"
+      ],
+      "version": [
+        "npm",
+        "view",
+        "@earendil-works/pi-coding-agent",
+        "version"
+      ]
+    },
+    "env_drop": [
+      "AI_AGENT",
+      "PI_CODING_AGENT",
+      "PI_SESSION_ID",
+      "PI_SESSION_FILE"
+    ],
+    "approval": {
+      "ask": "unsupported",
+      "auto": "unsupported",
+      "yolo": [],
+      "read_only": "unsupported",
+      "strip": [
+        "--approve",
+        "-a",
+        "--no-approve",
+        "-na"
+      ],
+      "refusal": "pi has no approval layer; enable allow_yolo"
+    },
+    "model": [
+      "--model",
+      "{model}"
+    ],
+    "brief": {
+      "flag": "--append-system-prompt"
+    },
+    "kickoff": "arg",
+    "session": {
+      "strategy": "assigned",
+      "id": "uuid",
+      "launch": [
+        "--session-id",
+        "{id}"
+      ],
+      "resume": [
+        "--session-id",
+        "{id}"
+      ]
+    },
+    "screens": {
+      "busy": [
+        "^\\s*── \\S Working ──",
+        "Working \\(escape to interrupt\\)"
+      ],
+      "trust": [
+        "Trust project folder\\?"
+      ]
+    },
+    "state": "screen",
+    "exit": {
+      "resume_hint": "pi --session ([0-9a-f-]{36})"
+    },
+    "context_files": [
+      "AGENTS.md",
+      "CLAUDE.md"
+    ]
+  }
+}

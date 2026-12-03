@@ -1,0 +1,528 @@
+{
+  "history_budget_bytes": 67108864,
+  "agent_history_cap_bytes": 1048576,
+  "shell_disk_cap_bytes": 104857600,
+  "binary_sha256": "da8b9620060b19ae9175d2e4652e882f25db947a2afa1e7083ccbfb4be161628",
+  "host_version": "treadle-pty-host 0.1.0+12267cad0487546189a057df80942abda2ee755b",
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "measured_at_utc": "2026-11-10T10:45:43Z",
+  "measurement_scope": "Dedicated debug PTY host(s), Python RPC driver and fake Python agents; no native app panes or production machine server",
+  "workload": "65536 styled 89-column rows per terminal, followed by a live alternate-screen marker with bracketed paste enabled; configured line ceiling 100000",
+  "results": [
+    {
+      "terminals": 1,
+      "host_generations": 1,
+      "agent_terminals": 1,
+      "shell_terminals": 0,
+      "on_disk_history_bytes": 0,
+      "on_disk_file_bytes_verified": 0,
+      "per_terminal": [
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        }
+      ],
+      "all_started": true,
+      "live_screens_and_modes_preserved": true,
+      "history_budget_bytes": 67108864,
+      "retained_history_bytes": 1029066,
+      "per_terminal_history_bytes_min": 1029066,
+      "per_terminal_history_bytes_max": 1029066,
+      "per_terminal_grant_bytes_min": 1048576,
+      "per_terminal_grant_bytes_max": 1048576,
+      "idle_host_rss_bytes": 9076736,
+      "noisy_host_rss_bytes": 11468800,
+      "idle_fake_agent_rss_bytes": 13549568,
+      "noisy_fake_agent_rss_bytes": 14008320,
+      "driver_rss_bytes": 26214400
+    },
+    {
+      "terminals": 1,
+      "host_generations": 1,
+      "agent_terminals": 0,
+      "shell_terminals": 1,
+      "on_disk_history_bytes": 0,
+      "on_disk_file_bytes_verified": 0,
+      "per_terminal": [
+        {
+          "kind": "shell",
+          "history_bytes": 13931960,
+          "history_limit": 67108864,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        }
+      ],
+      "all_started": true,
+      "live_screens_and_modes_preserved": true,
+      "history_budget_bytes": 67108864,
+      "retained_history_bytes": 13931960,
+      "per_terminal_history_bytes_min": 13931960,
+      "per_terminal_history_bytes_max": 13931960,
+      "per_terminal_grant_bytes_min": 67108864,
+      "per_terminal_grant_bytes_max": 67108864,
+      "idle_host_rss_bytes": 9076736,
+      "noisy_host_rss_bytes": 26951680,
+      "idle_fake_agent_rss_bytes": 13762560,
+      "noisy_fake_agent_rss_bytes": 14221312,
+      "driver_rss_bytes": 26279936
+    },
+    {
+      "terminals": 6,
+      "host_generations": 1,
+      "agent_terminals": 3,
+      "shell_terminals": 3,
+      "on_disk_history_bytes": 0,
+      "on_disk_file_bytes_verified": 0,
+      "per_terminal": [
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 13931960,
+          "history_limit": 21321046,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 13931960,
+          "history_limit": 21321045,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 13931960,
+          "history_limit": 21321045,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        }
+      ],
+      "all_started": true,
+      "live_screens_and_modes_preserved": true,
+      "history_budget_bytes": 67108864,
+      "retained_history_bytes": 44883078,
+      "per_terminal_history_bytes_min": 1029066,
+      "per_terminal_history_bytes_max": 13931960,
+      "per_terminal_grant_bytes_min": 1048576,
+      "per_terminal_grant_bytes_max": 21321046,
+      "idle_host_rss_bytes": 10403840,
+      "noisy_host_rss_bytes": 67125248,
+      "idle_fake_agent_rss_bytes": 82395136,
+      "noisy_fake_agent_rss_bytes": 85377024,
+      "driver_rss_bytes": 26312704
+    },
+    {
+      "terminals": 24,
+      "host_generations": 1,
+      "agent_terminals": 12,
+      "shell_terminals": 12,
+      "on_disk_history_bytes": 9296287,
+      "on_disk_file_bytes_verified": 9296287,
+      "per_terminal": [
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        }
+      ],
+      "all_started": true,
+      "live_screens_and_modes_preserved": true,
+      "history_budget_bytes": 67108864,
+      "retained_history_bytes": 66035404,
+      "per_terminal_history_bytes_min": 1029066,
+      "per_terminal_history_bytes_max": 4473884,
+      "per_terminal_grant_bytes_min": 1048576,
+      "per_terminal_grant_bytes_max": 4543830,
+      "idle_host_rss_bytes": 13516800,
+      "noisy_host_rss_bytes": 112623616,
+      "idle_fake_agent_rss_bytes": 327680000,
+      "noisy_fake_agent_rss_bytes": 342818816,
+      "driver_rss_bytes": 26591232
+    },
+    {
+      "terminals": 24,
+      "host_generations": 2,
+      "agent_terminals": 12,
+      "shell_terminals": 12,
+      "on_disk_history_bytes": 9296287,
+      "on_disk_file_bytes_verified": 9296287,
+      "per_terminal": [
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029066,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "agent",
+          "history_bytes": 1029068,
+          "history_limit": 1048576,
+          "disk_history_bytes": 0,
+          "disk_history_lines": 0
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543830,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473882,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774690,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        },
+        {
+          "kind": "shell",
+          "history_bytes": 4473884,
+          "history_limit": 4543829,
+          "disk_history_bytes": 774691,
+          "disk_history_lines": 44420
+        }
+      ],
+      "all_started": true,
+      "live_screens_and_modes_preserved": true,
+      "history_budget_bytes": 67108864,
+      "retained_history_bytes": 66035404,
+      "per_terminal_history_bytes_min": 1029066,
+      "per_terminal_history_bytes_max": 4473884,
+      "per_terminal_grant_bytes_min": 1048576,
+      "per_terminal_grant_bytes_max": 4543830,
+      "idle_host_rss_bytes": 22855680,
+      "noisy_host_rss_bytes": 119783424,
+      "idle_fake_agent_rss_bytes": 328269824,
+      "noisy_fake_agent_rss_bytes": 343031808,
+      "driver_rss_bytes": 26673152
+    }
+  ],
+  "source_commit": "12267cad0487546189a057df80942abda2ee755b",
+  "approval": "approved by the user on 2026-11-10, as reported by the workspace lead",
+  "packaging_verification": {
+    "build": "Treadle Core/App recipes built this executable",
+    "signature": "codesign --verify --strict target/debug/treadle-pty-host: passed",
+    "measurement_binary": "immutable copied executable; SHA-256 verified unchanged before and after all cases"
+  },
+  "approval_scope": "B2 dedicated debug-host change C measurements; B7 still verifies and measures integrated server/viewer behavior"
+}

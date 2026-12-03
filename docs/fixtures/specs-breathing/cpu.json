@@ -1,0 +1,31 @@
+{
+  "method": "proc_pid_rusage RUSAGE_INFO_V2; delta user+system nanoseconds / elapsed seconds / 1e9 * 100; 100% = one core",
+  "baseline_revision": "93f54e0",
+  "build": "dev (unoptimized + debuginfo), same Mac, one working stub agent and one waiting stub agent, Specs visible in a maximized fixture window",
+  "before": {
+    "pid": 19091,
+    "seconds": 15.002690833061934,
+    "start_user_system_ns": [
+      29170461,
+      5013073
+    ],
+    "end_user_system_ns": [
+      41979095,
+      6414625
+    ],
+    "percent_one_core": 0.0947175820532443
+  },
+  "after": {
+    "pid": 87526,
+    "seconds": 15.005104791955091,
+    "start_user_system_ns": [
+      71194306,
+      6524189
+    ],
+    "end_user_system_ns": [
+      140307421,
+      10272698
+    ],
+    "percent_one_core": 0.4855789080464429
+  }
+}

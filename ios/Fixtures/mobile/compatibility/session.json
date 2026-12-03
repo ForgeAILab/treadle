@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "machine_id": "10000000-0000-4000-8000-000000000001",
+  "machine_name": "Fixture Mac",
+  "origin": "https://100.101.102.103:57420",
+  "build_id": "fixture+0000000",
+  "device": {
+    "device_id": "20000000-0000-4000-8000-000000000001",
+    "name": "Fixture iPhone",
+    "scope": {
+      "projects": "all_open",
+      "actions": [
+        "needs",
+        "approvals",
+        "merge",
+        "terminal",
+        "future_scope"
+      ]
+    },
+    "created_at": 1793520007000,
+    "last_seen_at": 1793520008000,
+    "revoked_at": null
+  },
+  "capabilities": {
+    "actions": [
+      "answer_need",
+      "tell",
+      "plan_approve",
+      "future_action",
+      "plan_send_back",
+      "review_verdict",
+      "merge",
+      "merge_when_ready",
+      "cancel",
+      "retry"
+    ],
+    "terminal": true,
+    "logs": true,
+    "notifications": {
+      "direct_foreground": true,
+      "relay": false
+    }
+  },
+  "limits": {
+    "http_per_minute": 120,
+    "event_connections": 1,
+    "terminal_connections": 1,
+    "input_bytes": 65536,
+    "snapshot_bytes": 8388608,
+    "log_bytes": 65536
+  }
+}

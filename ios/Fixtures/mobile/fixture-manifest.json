@@ -1,0 +1,310 @@
+{
+  "fixture_version": 1,
+  "protocol_version": 1,
+  "clock_origin_ms": 1793520000000,
+  "machine_id": "10000000-0000-4000-8000-000000000001",
+  "device_id": "20000000-0000-4000-8000-000000000001",
+  "epoch": "30000000-0000-4000-8000-000000000001",
+  "project_ids": [
+    "1111222233334444",
+    "aaaabbbbccccdddd"
+  ],
+  "files": [
+    {
+      "path": "snapshots/all-open.json",
+      "format": "json",
+      "shape": "RemoteSnapshot",
+      "purpose": "Multi-project identity, inherited guest need, plans/review/merge, saved terminal",
+      "byte_length": 29084,
+      "sha256": "1573aebb3103cdea6f80286b78007f29c4cc6492adbf73d9f1c49fbadc19bb04"
+    },
+    {
+      "path": "snapshots/selected-project.json",
+      "format": "json",
+      "shape": "RemoteSnapshot",
+      "purpose": "Narrowed scope at the same machine cursor",
+      "byte_length": 25011,
+      "sha256": "07d39602cbcd5baf2becd8a17980979733805f52e1395e9bf7255a4c4bbdbb51"
+    },
+    {
+      "path": "snapshots/empty.json",
+      "format": "json",
+      "shape": "RemoteSnapshot",
+      "purpose": "Verified empty machine; no invented Ready state",
+      "byte_length": 304,
+      "sha256": "62c88f70c361c042a72e8cb746288c32687c67a3726994926c31691ec0b23695"
+    },
+    {
+      "path": "needs/catalog.json",
+      "format": "json",
+      "shape": "RemoteNeed[]",
+      "purpose": "All need kinds and opaque exact-label catalogs; synthetic adapter",
+      "byte_length": 4211,
+      "sha256": "a427f803aa3c1c95792ac77f5bfa2734c0af91139495f3480a72aa98056dbd63"
+    },
+    {
+      "path": "session.json",
+      "format": "json",
+      "shape": "RemoteSession",
+      "purpose": "Capabilities, all-open scope and fixed limits",
+      "byte_length": 1070,
+      "sha256": "b4101747dab007d7822012a26179b91fdbc1f52c3648c9d524caccd71992ac95"
+    },
+    {
+      "path": "actions/dispatch.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Nine named actions plus review changes/evidence and adapter text answer",
+      "byte_length": 16951,
+      "sha256": "e9e9f7ed33addaf6210e29ae4840fbff363c013d24b359da3add119d367b526a"
+    },
+    {
+      "path": "actions/tell-outcomes.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "All real tell delivery states; no invented crash outcome",
+      "byte_length": 8810,
+      "sha256": "662d73ae9955aefa3af909e436177be8338d3099cd3de995c116b2d78cf72e3d"
+    },
+    {
+      "path": "actions/dedup.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "In-memory same-process suppression and missing-result behavior",
+      "byte_length": 10367,
+      "sha256": "393e223dbd41f7bc82c7eedf49649489605e6faa20441b0cf332bab16f6ceac1"
+    },
+    {
+      "path": "pairing/qr.json",
+      "format": "json",
+      "shape": "PairingQR",
+      "purpose": "Synthetic versioned single-use QR with a 120-second lifetime",
+      "byte_length": 278,
+      "sha256": "96f28eea55d9c8f9ba9e0cc10dc912e26fc017a00152f14fe6e012924e097ec2"
+    },
+    {
+      "path": "pairing/exchanges.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Ordered one-request pairing, local device status/audit, reuse refusal and revoke",
+      "byte_length": 8045,
+      "sha256": "22c684f2a3de30acca2c2bcdfd4cc2edc9579d9b7ed8fc5741ffc23d54f5256a"
+    },
+    {
+      "path": "pairing/admin.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Local management requests and observed readiness, independent failure/disable cases",
+      "byte_length": 8125,
+      "sha256": "f8bac2c7ec7b7da180cda0492b8c9026edd5ab8eb0756086f426f39bc046636e"
+    },
+    {
+      "path": "errors/catalog.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "One exchange for each frozen error code; generated oversized request described explicitly",
+      "byte_length": 31101,
+      "sha256": "6c745a8edea3a2159224716342ba48e92b7f1eda697b12d68436adfe42890fd8"
+    },
+    {
+      "path": "errors/stale-actions.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "409 current context and zero side effects for all nine actions",
+      "byte_length": 26130,
+      "sha256": "e5b7ebe1544af4510d164a197d175219a89d8b831dd71f9bd1f5e0453a6f0f15"
+    },
+    {
+      "path": "errors/security.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "HTTP/WS auth boundaries, aliases, local-only exclusion and unavailable relay",
+      "byte_length": 12587,
+      "sha256": "cf8db4ac81e8634e2eac3e1141c48fabb15a87e5ec0a6076212f1c9d4eb765e9"
+    },
+    {
+      "path": "events/attention.json",
+      "format": "json",
+      "shape": "AttentionEvent[]",
+      "purpose": "Relay-safe hints with opaque navigation targets; no authority",
+      "byte_length": 1467,
+      "sha256": "11706ab8e6768d99b67a6d0a44726c76f41d71469a844e1554c859b2b84238b2"
+    },
+    {
+      "path": "events/ready.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "Resume metadata does not advance reducer cursor",
+      "byte_length": 307,
+      "sha256": "d627938192e04b994364580bff45ce1fcb05b6e9078b5b21d5dcc9d0072637fd"
+    },
+    {
+      "path": "events/snapshot.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "Initial baseline when no since is supplied",
+      "byte_length": 31292,
+      "sha256": "19c30a46d8188c3457da49c27a21014422848565803e6cd2fb710d1725b4e563"
+    },
+    {
+      "path": "events/replacements.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "Complete records for every replacement entity and attention hints",
+      "byte_length": 7351,
+      "sha256": "4c5c96ed29af42e936103fbd49594705162d8b85717892adbcf1a352d9d71112"
+    },
+    {
+      "path": "events/removals.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "All removal entity kinds; project cascade and inherited-need cleanup",
+      "byte_length": 2499,
+      "sha256": "f0e88abc107a61b28603bef410f9d9291e144bbf8c8259f84bc89e0f94854979"
+    },
+    {
+      "path": "events/heartbeat.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "Heartbeat never increments the cursor",
+      "byte_length": 135,
+      "sha256": "cb1eed885332938111a89521b65a09e159943fa207123eb6f530bb9adb14f02e"
+    },
+    {
+      "path": "events/filtered-empty.json",
+      "format": "json",
+      "shape": "RemoteEvent",
+      "purpose": "Selected scope advances global sequence without foreign records",
+      "byte_length": 236,
+      "sha256": "286f7d21c9b36a8d06ad7edeb3bc856ae4d4a1bf825fa6533b2c3d886d190b70"
+    },
+    {
+      "path": "events/snapshot-required.json",
+      "format": "json",
+      "shape": "RemoteEvent[]",
+      "purpose": "Each gap reason requires snapshot and close 4009",
+      "byte_length": 991,
+      "sha256": "85af92d11bddb268da89837a6698dcfce5aebc97ec2cd6a925e8fe74c8bda46d"
+    },
+    {
+      "path": "events/scenarios.json",
+      "format": "json",
+      "shape": "event_scenarios",
+      "purpose": "Deterministic reducer and notification-baseline assertions",
+      "byte_length": 1590,
+      "sha256": "9f822d42563d364678711d08661845c0ce2557cadb393b8bde5795e45f523e5b"
+    },
+    {
+      "path": "logs/reads.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Running, failed/settled, removed-worktree, replacement and truncation byte-offset reads",
+      "byte_length": 4858,
+      "sha256": "2b85a3d32d06ea8a70b0c5041e5af258b893a3705c4a1cd3f5e08d8e2d2a1e78"
+    },
+    {
+      "path": "logs/actions.jsonl",
+      "format": "jsonl",
+      "shape": "RemoteActionLog",
+      "purpose": "Secret-free append-only records; no command/note/output bodies",
+      "byte_length": 620,
+      "sha256": "c4a442c75eb2e6c6005bedbbd018df31074c1729bb2d3e146fc176f741ca442f"
+    },
+    {
+      "path": "logs/audit.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Local-only bounded action-log read",
+      "byte_length": 1476,
+      "sha256": "5ea997bebb754fe90962d0929d07ce5a44a22f26db813c89221366010589f4ab"
+    },
+    {
+      "path": "terminal/export.vt",
+      "format": "bytes",
+      "shape": "VT export",
+      "purpose": "Synthetic portable VT with SGR, Unicode width, cursor and bracketed-paste mode",
+      "byte_length": 68,
+      "sha256": "37c63b1f6103df0585f4a544fd046446934ee00cd351dff1da58830d4e134354"
+    },
+    {
+      "path": "terminal/queries.vt",
+      "format": "bytes",
+      "shape": "VT output",
+      "purpose": "Cursor/device queries must not generate client PTY replies",
+      "byte_length": 7,
+      "sha256": "2dd51db61d098b65e44a5ce57835384942d61bd6921e2ffb2e71635f7e57ae6c"
+    },
+    {
+      "path": "terminal/screen.json",
+      "format": "json",
+      "shape": "TerminalScreen",
+      "purpose": "Plain preview and expected visible grid after synthetic export",
+      "byte_length": 600,
+      "sha256": "3888e5b778b9f8bc824f9d69145b1d51c2f3f8a82731e532dfde63063fb82221"
+    },
+    {
+      "path": "terminal/exchanges.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Watch/Type, named keys, bracketed paste and explicit release",
+      "byte_length": 4015,
+      "sha256": "ad94e445c5f7d66a6ff69b2e26f19cb0f19905d05d3a1b5f12f79442c0dbfd98"
+    },
+    {
+      "path": "terminal/scenarios.json",
+      "format": "json",
+      "shape": "terminal_scenarios",
+      "purpose": "Byte parsing, query suppression, lean control handoff, idle timer and resize assertions",
+      "byte_length": 3445,
+      "sha256": "70a28021d0ee0d5e97dccb84c3e8e52b7c010948cd1bbb6213eb6b128a2a7eae"
+    },
+    {
+      "path": "status/merge-attention.json",
+      "format": "json",
+      "shape": "workspace_status_cases",
+      "purpose": "Agent-only presentation, active resolution, unattended merge needs, and branch icon contract",
+      "byte_length": 9111,
+      "sha256": "c5b259e4aa844d8fa24cdb392cc96b097b7378379bfff8445c48a74cd670f907"
+    },
+    {
+      "path": "plans/two-documents.json",
+      "format": "json",
+      "shape": "RemotePlan",
+      "purpose": "Two Markdown documents and the inspected plan action context",
+      "byte_length": 3464,
+      "sha256": "23d2814366195c07cb3c140ca180bb5f1d3ff839a3d693ebaedbf0ca10145251"
+    },
+    {
+      "path": "plans/unavailable.json",
+      "format": "json",
+      "shape": "RemotePlan",
+      "purpose": "Missing document and both byte cap errors without partial bodies",
+      "byte_length": 3174,
+      "sha256": "323e30a6e26efc13276b17989a5e45beef87b1e65e1cba7809378d41d076bc94"
+    },
+    {
+      "path": "plans/exchanges.json",
+      "format": "json",
+      "shape": "exchange_cases",
+      "purpose": "Scoped read-only plan documents and stale decisions",
+      "byte_length": 16650,
+      "sha256": "8cee694b9ca2e4a6e73b3999c1d0915d86748eeca528dd446371b547bd4a36b4"
+    },
+    {
+      "path": "status/recovery.json",
+      "format": "json",
+      "shape": "workspace_status_cases",
+      "purpose": "Agent error and automatic retry marks, with canonical blocked need versus no human need",
+      "byte_length": 2415,
+      "sha256": "829aef9b0fd1efad29a21d9ed97f5a1c6b4efa522bc6bd3afdd27e7000378077"
+    },
+    {
+      "path": "compatibility/session.json",
+      "format": "json",
+      "shape": "RemoteSession",
+      "purpose": "Additive Remote v1 action and scope names unknown to installed phones",
+      "byte_length": 1117,
+      "sha256": "9c5bfcdef8580f9903dfba1bd430e21a1f20e241b27f0220f0676eb59fc84bc8"
+    }
+  ]
+}

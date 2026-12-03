@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "source_commit": "1648187ba591db0016489e0b77892d88344ff28a",
+  "major": 1,
+  "minor": 0,
+  "required": ["core-v1", "live-checkpoint-v1", "host-query-replies-v1", "input-receipts-v1", "pause-v1", "orphan-idle-v1"],
+  "supported": ["core-v1", "live-checkpoint-v1", "host-query-replies-v1", "input-receipts-v1", "pause-v1", "orphan-idle-v1", "kind-history-v1", "canonical-attach-v1", "terminal-reset-v1"]
+}

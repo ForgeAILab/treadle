@@ -1,0 +1,100 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "agent_error",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Agent error",
+            "needs": {
+              "kind": "blocked",
+              "reason": "Agent error"
+            },
+            "colour": "amber",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": {
+                "kind": "blocked",
+                "reason": "Agent error"
+              },
+              "source_task": "t42",
+              "key": "agent_error",
+              "name": "Agent error",
+              "detail": "Agent error",
+              "colour": "amber"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "blocked",
+          "reason": "Agent error"
+        },
+        "source_task": "t42",
+        "key": "agent_error",
+        "name": "Agent error",
+        "detail": "Agent error",
+        "colour": "amber"
+      },
+      "needs_you": true,
+      "merge_icon": false
+    },
+    {
+      "name": "retrying",
+      "workspace_status": {
+        "agents": [
+          {
+            "task": "t42",
+            "who": "codex",
+            "now": "Model busy",
+            "needs": null,
+            "colour": "amber",
+            "status": {
+              "agents": [],
+              "gate": "work",
+              "merge": {
+                "key": "none",
+                "name": "",
+                "position": null
+              },
+              "needs": null,
+              "source_task": "t42",
+              "key": "retrying",
+              "name": "Model busy",
+              "detail": "Model busy",
+              "colour": "amber"
+            }
+          }
+        ],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": null,
+        "source_task": "t42",
+        "key": "retrying",
+        "name": "Model busy",
+        "detail": "Model busy",
+        "colour": "amber"
+      },
+      "needs_you": false,
+      "merge_icon": false
+    }
+  ]
+}

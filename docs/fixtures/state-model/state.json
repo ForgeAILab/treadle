@@ -1,0 +1,157 @@
+{
+  "tasks": [
+    {
+      "id": "t1",
+      "status": "exited",
+      "activity_status": "exited",
+      "phase": "exited",
+      "settled": false,
+      "stage": null,
+      "starting_reason": null,
+      "review": null,
+      "merge": null,
+      "workspace_status": {
+        "source_task": "t1",
+        "key": "exited",
+        "name": "Exited",
+        "detail": "The agent has stopped.",
+        "colour": "red",
+        "queue_position": null
+      },
+      "progress": {
+        "done": 0,
+        "total": 0
+      },
+      "shells": []
+    },
+    {
+      "id": "t237",
+      "status": "working",
+      "activity_status": "working",
+      "phase": "working",
+      "settled": false,
+      "stage": null,
+      "starting_reason": null,
+      "review": null,
+      "merge": {
+        "state": "queued",
+        "stage": "waiting",
+        "queued": true,
+        "held": false,
+        "position": null,
+        "ready_at": null,
+        "reason": "Still working",
+        "error": null,
+        "automatic": false,
+        "auto_stopped": false
+      },
+      "workspace_status": {
+        "source_task": "t237",
+        "key": "merging",
+        "name": "Checking \u00b7 bash app/scripts/test.sh (1 of 1) \u00b7 0m",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "green",
+        "queue_position": null
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "shells": [
+        {
+          "title": "Check",
+          "check": {
+            "command": "bash app/scripts/test.sh",
+            "index": 1,
+            "total": 1,
+            "started_at": 1793446411623,
+            "passed": null
+          },
+          "running": true
+        }
+      ]
+    },
+    {
+      "id": "t238",
+      "status": "working",
+      "activity_status": "working",
+      "phase": "working",
+      "settled": false,
+      "stage": null,
+      "starting_reason": null,
+      "review": null,
+      "merge": {
+        "state": "queued",
+        "stage": "waiting",
+        "queued": true,
+        "held": false,
+        "position": null,
+        "ready_at": null,
+        "reason": "Still working",
+        "error": null,
+        "automatic": false,
+        "auto_stopped": false
+      },
+      "workspace_status": {
+        "source_task": "t238",
+        "key": "merging",
+        "name": "Checking \u00b7 bash app/scripts/test.sh (2 of 2) \u00b7 0m",
+        "detail": "Watch the Check tab. Ctrl-C stops this check.",
+        "colour": "green",
+        "queue_position": null
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "shells": [
+        {
+          "title": "Check",
+          "check": {
+            "command": "bash app/scripts/test.sh",
+            "index": 2,
+            "total": 2,
+            "started_at": 1793446394519,
+            "passed": null
+          },
+          "running": true
+        }
+      ]
+    },
+    {
+      "id": "t239",
+      "status": "working",
+      "activity_status": "working",
+      "phase": "working",
+      "settled": false,
+      "stage": null,
+      "starting_reason": null,
+      "review": null,
+      "merge": {
+        "state": "queued",
+        "stage": "waiting",
+        "queued": true,
+        "held": false,
+        "position": null,
+        "ready_at": null,
+        "reason": "Still working",
+        "error": null,
+        "automatic": false,
+        "auto_stopped": false
+      },
+      "workspace_status": {
+        "source_task": "t239",
+        "key": "working",
+        "name": "Working",
+        "detail": "The agent is working. Merges automatically when ready",
+        "colour": "accent",
+        "queue_position": null
+      },
+      "progress": {
+        "done": 0,
+        "total": 3
+      },
+      "shells": []
+    }
+  ]
+}

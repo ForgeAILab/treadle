@@ -1,0 +1,265 @@
+{
+  "type": "changes",
+  "cursor": {
+    "epoch": "30000000-0000-4000-8000-000000000001",
+    "seq": 11
+  },
+  "at": 1793520001000,
+  "projects": [
+    {
+      "project_id": "1111222233334444",
+      "name": "Fixture Alpha (replacement)",
+      "git": true,
+      "progress": {
+        "done": 3,
+        "total": 9
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "project_id": "1111222233334444",
+      "id": "t42",
+      "title": "Shared fixture workspace",
+      "label": null,
+      "workspace": null,
+      "branch": "treadle/t42",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Allow the fixture adapter to read the selected file?"
+        },
+        "source_task": "t43",
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t42:1",
+        "run_id": "run:1111222233334444:t42:1",
+        "need_id": "need:t43:1",
+        "plan_revision": "plan:t42:1",
+        "review_revision": "review:t42:1",
+        "work_revision": "work:t42:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t42:1",
+        "merge_revision": "merge:t42:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "unseen": true,
+      "last_progress_at": 1793519760000,
+      "chat_title": "Test lease expiry"
+    },
+    {
+      "project_id": "1111222233334444",
+      "id": "t43",
+      "title": "Fixture guest (replacement)",
+      "label": null,
+      "workspace": "t42",
+      "branch": "treadle/t42",
+      "settled": false,
+      "status": "waiting",
+      "activity_status": "waiting",
+      "phase": "waiting",
+      "workspace_status": {
+        "agents": [],
+        "gate": "work",
+        "merge": {
+          "key": "none",
+          "name": "",
+          "position": null
+        },
+        "needs": {
+          "kind": "reply",
+          "prompt": "Allow the fixture adapter to read the selected file?"
+        },
+        "source_task": null,
+        "key": "waiting",
+        "name": "Needs you",
+        "detail": "Fixture canonical waiting",
+        "colour": "amber"
+      },
+      "progress": {
+        "done": 0,
+        "total": 1
+      },
+      "steps": [
+        {
+          "kind": "work",
+          "id": "1",
+          "title": "Fixture work 1",
+          "status": "pending",
+          "summary": null,
+          "verification": null,
+          "note": null
+        }
+      ],
+      "has_terminal": true,
+      "context": {
+        "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+        "run_id": "run:1111222233334444:t43:1",
+        "need_id": "need:t43:1",
+        "plan_revision": "plan:t43:1",
+        "review_revision": "review:t43:1",
+        "work_revision": "work:t43:1",
+        "head_sha": "1111111111111111111111111111111111111111",
+        "base_sha": "2222222222222222222222222222222222222222",
+        "preview_revision": "preview:t43:1",
+        "merge_revision": "merge:t43:1"
+      },
+      "plan": {
+        "required": false,
+        "state": "approved"
+      },
+      "review": null,
+      "merge": {
+        "key": "none",
+        "position": null,
+        "reason": null,
+        "when_ready": false,
+        "settle": false
+      },
+      "check": null,
+      "last_progress_at": 1793498400000
+    }
+  ],
+  "needs": [
+    {
+      "project_id": "1111222233334444",
+      "task_id": "t43",
+      "workspace_id": "t42",
+      "need_id": "need:t43:1",
+      "run_id": "run:1111222233334444:t43:1",
+      "kind": "permission",
+      "prompt": "Allow the fixture adapter to read the selected file?",
+      "text_reply": false,
+      "options": [
+        {
+          "option_id": "opt:7f1",
+          "label": "Approve once",
+          "semantic": "approve_once",
+          "action": "answer_need"
+        },
+        {
+          "option_id": "opt:a09",
+          "label": "Approve for session",
+          "semantic": "approve_session",
+          "action": "answer_need"
+        },
+        {
+          "option_id": "opt:2bc",
+          "label": "Deny",
+          "semantic": "deny",
+          "action": "answer_need"
+        }
+      ]
+    }
+  ],
+  "terminals": [
+    {
+      "project_id": "1111222233334444",
+      "id": "t43",
+      "workspace_id": "t42",
+      "kind": "agent",
+      "title": "Fixture guest",
+      "status": "waiting",
+      "run_id": "run:1111222233334444:t43:1",
+      "saved_screen": false,
+      "control": {
+        "controller": {
+          "kind": "device",
+          "device_id": "20000000-0000-4000-8000-000000000001",
+          "name": "Fixture iPhone"
+        },
+        "idle_deadline": 1793520061000,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      }
+    }
+  ],
+  "removed": [],
+  "attention": [
+    {
+      "version": 1,
+      "event_id": "70000000-0000-4000-8000-000000000001",
+      "machine_id": "10000000-0000-4000-8000-000000000001",
+      "project_id": "1111222233334444",
+      "task_id": "t43",
+      "kind": "need",
+      "at": 1793520001000,
+      "identity": {
+        "need_id": "need:t43:1"
+      },
+      "target": "eyJ2ZXJzaW9uIjoxLCJtYWNoaW5lX2lkIjoiMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIiwicHJvamVjdF9pZCI6IjExMTEyMjIyMzMzMzQ0NDQiLCJ0YXNrX2lkIjoidDQzIiwibmVlZF9pZCI6Im5lZWQ6dDQzOjEifQ"
+    },
+    {
+      "version": 1,
+      "event_id": "70000000-0000-4000-8000-000000000002",
+      "machine_id": "10000000-0000-4000-8000-000000000001",
+      "project_id": "1111222233334444",
+      "task_id": "t45",
+      "kind": "review",
+      "at": 1793520001000,
+      "identity": {
+        "review_revision": "review:t45:1"
+      },
+      "target": "eyJ2ZXJzaW9uIjoxLCJtYWNoaW5lX2lkIjoiMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIiwicHJvamVjdF9pZCI6IjExMTEyMjIyMzMzMzQ0NDQiLCJ0YXNrX2lkIjoidDQ1In0"
+    },
+    {
+      "version": 1,
+      "event_id": "70000000-0000-4000-8000-000000000003",
+      "machine_id": "10000000-0000-4000-8000-000000000001",
+      "project_id": "1111222233334444",
+      "task_id": "t47",
+      "kind": "merge_held",
+      "at": 1793520001000,
+      "identity": {
+        "merge_revision": "merge:t47:1"
+      },
+      "target": "eyJ2ZXJzaW9uIjoxLCJtYWNoaW5lX2lkIjoiMTAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAxIiwicHJvamVjdF9pZCI6IjExMTEyMjIyMzMzMzQ0NDQiLCJ0YXNrX2lkIjoidDQ3In0"
+    }
+  ]
+}

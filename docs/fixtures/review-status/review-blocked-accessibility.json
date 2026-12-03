@@ -1,0 +1,115 @@
+{
+  "source": "cua ax from the isolated release fixture",
+  "nodes": [
+    {
+      "frame": {
+        "height": 858.0,
+        "width": 811.0,
+        "x": 250.0,
+        "y": 34.0
+      },
+      "label": "Pane 1, Review blocked fixture task",
+      "role": "AXGroup"
+    },
+    {
+      "frame": {
+        "height": 826.0,
+        "width": 811.0,
+        "x": 250.0,
+        "y": 66.0
+      },
+      "label": "Empty workspace: Review blocked fixture task \u00b7 treadle/fixture-blocked",
+      "role": "AXGroup"
+    },
+    {
+      "frame": {
+        "height": 19.0,
+        "width": 540.0,
+        "x": 385.0,
+        "y": 387.0
+      },
+      "label": "Review blocked fixture task \u00b7 treadle/fixture-blocked",
+      "role": "AXStaticText"
+    },
+    {
+      "frame": {
+        "height": 80.0,
+        "width": 112.0,
+        "x": 413.0,
+        "y": 461.0
+      },
+      "label": "Start Claude in Review blocked fixture task",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 80.0,
+        "width": 112.0,
+        "x": 537.0,
+        "y": 461.0
+      },
+      "label": "Start Codex in Review blocked fixture task",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 80.0,
+        "width": 112.0,
+        "x": 661.0,
+        "y": 461.0
+      },
+      "label": "Start Smith in Review blocked fixture task",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 80.0,
+        "width": 112.0,
+        "x": 785.0,
+        "y": 461.0
+      },
+      "label": "Start Shell in Review blocked fixture task",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 28.0,
+        "width": 14.0,
+        "x": 1110.0,
+        "y": 262.0
+      },
+      "label": "Task Review blocked fixture task, expanded",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 28.0,
+        "width": 301.0,
+        "x": 1128.0,
+        "y": 262.0
+      },
+      "label": "Review blocked fixture task, treadle/fixture-blocked \u00b7 codex:codex, review_blocked, 1 of 1 steps complete, /private/tmp/t131-review1.OdJ9FA/treadle-fixture-72258-1793366106535/treadle/.treadle/worktrees/fixture-blocked, Review blocked: set a review profile or provide {profile}",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 28.0,
+        "width": 189.0,
+        "x": 48.0,
+        "y": 238.0
+      },
+      "label": "Review blocked fixture task, treadle/fixture-blocked \u00b7 codex:codex, review_blocked, 1 of 1 steps complete, /private/tmp/t131-review1.OdJ9FA/treadle-fixture-72258-1793366106535/treadle/.treadle/worktrees/fixture-blocked, Review blocked: set a review profile or provide {profile}, Needs you",
+      "role": "AXButton"
+    },
+    {
+      "frame": {
+        "height": 28.0,
+        "width": 189.0,
+        "x": 48.0,
+        "y": 470.0
+      },
+      "label": "Review blocked fixture task, treadle/fixture-blocked \u00b7 codex:codex, review_blocked, 1 of 1 steps complete, /private/tmp/t131-review1.OdJ9FA/treadle-fixture-72258-1793366106535/sample-app/.treadle/worktrees/fixture-blocked, Review blocked: set a review profile or provide {profile}, Needs you",
+      "role": "AXButton"
+    }
+  ]
+}

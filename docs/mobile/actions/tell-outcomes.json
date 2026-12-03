@@ -1,0 +1,299 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "tell_delivered",
+      "precondition": "Independent adapter delivery outcome: delivered",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "delivered",
+              "reason": null
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell_steered",
+      "precondition": "Independent adapter delivery outcome: steered",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "steered",
+              "reason": "Fixture delivery steered"
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell_queued",
+      "precondition": "Independent adapter delivery outcome: queued",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "queued",
+              "reason": "Fixture delivery queued"
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell_held",
+      "precondition": "Independent adapter delivery outcome: held",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "held",
+              "reason": "Fixture delivery held"
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell_unverified",
+      "precondition": "Independent adapter delivery outcome: unverified",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "unverified",
+              "reason": "Fixture delivery unverified"
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "tell_failed",
+      "precondition": "Independent adapter delivery outcome: failed",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t49:1",
+            "run_id": "run:1111222233334444:t49:1",
+            "need_id": "need:t49:1"
+          },
+          "body": {
+            "text": "Include the JSON fixture.",
+            "now": false,
+            "timeout": 10
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000002",
+          "project_id": "1111222233334444",
+          "target": "t49",
+          "action": "tell",
+          "state": "completed",
+          "result": {
+            "kind": "tell",
+            "delivery": {
+              "state": "failed",
+              "reason": "Fixture delivery failed"
+            }
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "initial_in_flight",
+      "precondition": "",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "pending",
+          "result": null
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "duplicate_in_flight",
+      "precondition": "same cache entry in flight",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "pending",
+          "result": null
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1
+      }
+    },
+    {
+      "name": "lookup_in_flight",
+      "precondition": "same cache entry in flight",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/actions/60000000-0000-4000-8000-000000000001",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 202,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "pending",
+          "result": null
+        }
+      }
+    },
+    {
+      "name": "duplicate_completed",
+      "precondition": "original completed, prompt has advanced; cached result wins",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:7f1"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "completed",
+          "result": {
+            "kind": "answer",
+            "accepted": true
+          }
+        }
+      },
+      "effects": {
+        "canonical_operation_count": 1,
+        "action_log_records": 1
+      }
+    },
+    {
+      "name": "lookup_completed",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/actions/60000000-0000-4000-8000-000000000001",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "state": "completed",
+          "result": {
+            "kind": "answer",
+            "accepted": true
+          }
+        }
+      }
+    },
+    {
+      "name": "different_body_same_id",
+      "precondition": "same device/request_id already cached",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000001",
+          "project_id": "1111222233334444",
+          "target": "t43",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+            "run_id": "run:1111222233334444:t43:1",
+            "need_id": "need:t43:1"
+          },
+          "body": {
+            "option_id": "opt:2bc"
+          }
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "request_id_reused",
+            "message": "Request ID already identifies another action."
+          }
+        }
+      },
+      "effects": {
+        "additional_operations": 0
+      }
+    },
+    {
+      "name": "lookup_after_restart_or_eviction",
+      "precondition": "cache no longer contains ID",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/actions/60000000-0000-4000-8000-000000000001",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "result_unknown",
+            "message": "Refresh state before another deliberate action."
+          }
+        }
+      },
+      "effects": {
+        "client_next_step": "refresh_then_deliberate_action",
+        "automatic_resend": false
+      }
+    },
+    {
+      "name": "cached_rejection_lookup",
+      "precondition": "Same parsed action already returned this 409; return cached rejection even if context later changes",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/actions/60000000-0000-4000-8000-000000000001",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 409,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "stale_context",
+            "message": "Refresh and inspect the changed context.",
+            "current": {
+              "project_id": "1111222233334444",
+              "task_id": "t43",
+              "context": {
+                "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "need_id": "need:t43:1",
+                "plan_revision": "plan:t43:1",
+                "review_revision": "review:t43:1",
+                "work_revision": "work:t43:1",
+                "head_sha": "1111111111111111111111111111111111111111",
+                "base_sha": "2222222222222222222222222222222222222222",
+                "preview_revision": "preview:t43:1",
+                "merge_revision": "merge:t43:1"
+              },
+              "workspace_status": {
+                "agents": [],
+                "gate": "work",
+                "merge": {
+                  "key": "none",
+                  "name": "",
+                  "position": null
+                },
+                "needs": {
+                  "kind": "reply",
+                  "prompt": "Allow the fixture adapter to read the selected file?"
+                },
+                "source_task": null,
+                "key": "waiting",
+                "name": "Needs you",
+                "detail": "Fixture canonical waiting",
+                "colour": "amber"
+              },
+              "need": {
+                "project_id": "1111222233334444",
+                "task_id": "t43",
+                "workspace_id": "t42",
+                "need_id": "need:t43:1",
+                "run_id": "run:1111222233334444:t43:1",
+                "kind": "permission",
+                "prompt": "Allow the fixture adapter to read the selected file?",
+                "text_reply": false,
+                "options": [
+                  {
+                    "option_id": "opt:7f1",
+                    "label": "Approve once",
+                    "semantic": "approve_once",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:a09",
+                    "label": "Approve for session",
+                    "semantic": "approve_session",
+                    "action": "answer_need"
+                  },
+                  {
+                    "option_id": "opt:2bc",
+                    "label": "Deny",
+                    "semantic": "deny",
+                    "action": "answer_need"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    }
+  ]
+}

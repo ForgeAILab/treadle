@@ -1,0 +1,6 @@
+target/
+.DS_Store
+
+# Local code index created by some tools
+.codegraph/
+.treadle/evidence/

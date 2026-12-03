@@ -1,0 +1,141 @@
+{
+  "pending": [],
+  "id": "root.2",
+  "kind": "shell",
+  "status": "running",
+  "quiet_for": 8.97,
+  "blocked": null,
+  "lines": [
+    " Kitty graphics fixture: inline pixels, crop, scale and layers",
+    "",
+    "  RGBA / 16 x 6 cells  PNG / 16 x 6 cells   Crop: blue quarter",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "  Below text (z=-1)    Above text (z=1)",
+    "",
+    "",
+    "   VISIBLE TEXT         HIDDEN TEXT",
+    "",
+    "",
+    "",
+    "",
+    " PNG and RGBA match; crop is solid blue; only left text shows.",
+    "",
+    " KITTY FIXTURE READY",
+    "$"
+  ],
+  "cursor": {
+    "row": 22,
+    "col": 2
+  },
+  "size": {
+    "rows": 48,
+    "cols": 99
+  },
+  "bracketed_paste": false,
+  "modes": {
+    "mouse_tracking": false,
+    "alternate_screen": false,
+    "alternate_scroll": false,
+    "focus_reporting": false,
+    "bracketed_paste": false
+  },
+  "images": [
+    {
+      "image_id": 101,
+      "placement_id": 3,
+      "width": 16,
+      "height": 16,
+      "columns": 16,
+      "rows": 5,
+      "z": -1,
+      "virtual_placement": false,
+      "column": 2,
+      "row": 12,
+      "source": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    {
+      "image_id": 101,
+      "placement_id": 1,
+      "width": 16,
+      "height": 16,
+      "columns": 16,
+      "rows": 6,
+      "z": 0,
+      "virtual_placement": false,
+      "column": 2,
+      "row": 3,
+      "source": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    {
+      "image_id": 101,
+      "placement_id": 2,
+      "width": 16,
+      "height": 16,
+      "columns": 12,
+      "rows": 6,
+      "z": 0,
+      "virtual_placement": false,
+      "column": 44,
+      "row": 3,
+      "source": [
+        0,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "image_id": 102,
+      "placement_id": 1,
+      "width": 16,
+      "height": 16,
+      "columns": 16,
+      "rows": 6,
+      "z": 0,
+      "virtual_placement": false,
+      "column": 23,
+      "row": 3,
+      "source": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    {
+      "image_id": 101,
+      "placement_id": 4,
+      "width": 16,
+      "height": 16,
+      "columns": 16,
+      "rows": 5,
+      "z": 1,
+      "virtual_placement": false,
+      "column": 23,
+      "row": 12,
+      "source": [
+        0,
+        0,
+        16,
+        16
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "lines": [
+    "",
+    "  >_ OpenAI Codex (v0.166.0)",
+    "     /private/tmp/t244-repro/project",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "› Startup delivery probe: reply RECEIVED. Do not run commands or change files."
+  ],
+  "cursor": {
+    "row": 32,
+    "col": 78
+  },
+  "size": {
+    "rows": 36,
+    "cols": 120
+  },
+  "bracketed_paste": true,
+  "modes": {
+    "mouse_tracking": true,
+    "alternate_screen": true,
+    "alternate_scroll": false,
+    "focus_reporting": true,
+    "bracketed_paste": true
+  },
+  "images": []
+}

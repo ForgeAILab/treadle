@@ -1,0 +1,166 @@
+[
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t43",
+    "workspace_id": "t42",
+    "need_id": "need:t43:1",
+    "run_id": "run:1111222233334444:t43:1",
+    "kind": "permission",
+    "prompt": "Allow the fixture adapter to read the selected file?",
+    "text_reply": false,
+    "options": [
+      {
+        "option_id": "opt:7f1",
+        "label": "Approve once",
+        "semantic": "approve_once",
+        "action": "answer_need"
+      },
+      {
+        "option_id": "opt:a09",
+        "label": "Approve for session",
+        "semantic": "approve_session",
+        "action": "answer_need"
+      },
+      {
+        "option_id": "opt:2bc",
+        "label": "Deny",
+        "semantic": "deny",
+        "action": "answer_need"
+      }
+    ],
+    "since": 1793519760000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t44",
+    "workspace_id": "t44",
+    "need_id": "need:t44:1",
+    "run_id": "run:1111222233334444:t44:1",
+    "kind": "approve_plan",
+    "prompt": "Review the proposed fixture steps.",
+    "text_reply": false,
+    "options": [],
+    "since": 1793519520000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t45",
+    "workspace_id": "t45",
+    "need_id": "need:t45:1",
+    "run_id": "run:1111222233334444:t45:1",
+    "kind": "review",
+    "prompt": "Review the current fixture tree.",
+    "text_reply": false,
+    "options": [],
+    "since": 1793519280000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t47",
+    "workspace_id": "t47",
+    "need_id": "need:t47:1",
+    "run_id": "run:1111222233334444:t47:1",
+    "kind": "merge_held",
+    "prompt": "Fixture check failed; inspect the retained log.",
+    "text_reply": false,
+    "options": [],
+    "since": 1793519040000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t48",
+    "workspace_id": "t48",
+    "need_id": "need:t48:1",
+    "run_id": "run:1111222233334444:t48:1",
+    "kind": "unsupported",
+    "prompt": "Fixture adapter cannot safely classify this dialog.",
+    "text_reply": false,
+    "options": [
+      {
+        "option_id": "opt:terminal:91",
+        "label": "Open terminal",
+        "semantic": "open_terminal",
+        "action": null
+      }
+    ],
+    "since": 1793518800000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t49",
+    "workspace_id": "t49",
+    "need_id": "need:t49:1",
+    "run_id": "run:1111222233334444:t49:1",
+    "kind": "reply",
+    "prompt": "Which fixture should be included?",
+    "text_reply": true,
+    "options": [],
+    "since": 1793518560000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t51",
+    "workspace_id": "t51",
+    "need_id": "need:t51:1",
+    "run_id": "run:1111222233334444:t51:1",
+    "kind": "selection",
+    "prompt": "Choose a fixture format.",
+    "text_reply": false,
+    "options": [
+      {
+        "option_id": "opt:selection:b2",
+        "label": "JSON (exact label)",
+        "semantic": "select",
+        "action": "answer_need"
+      }
+    ],
+    "since": 1793518320000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t52",
+    "workspace_id": "t52",
+    "need_id": "need:t52:no_plan",
+    "run_id": "run:1111222233334444:t52:1",
+    "kind": "no_plan",
+    "prompt": "Fixture no_plan",
+    "text_reply": false,
+    "options": [],
+    "since": 1793518080000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t52",
+    "workspace_id": "t52",
+    "need_id": "need:t52:stuck",
+    "run_id": "run:1111222233334444:t52:1",
+    "kind": "stuck",
+    "prompt": "Fixture stuck",
+    "text_reply": false,
+    "options": [],
+    "since": 1793517840000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t52",
+    "workspace_id": "t52",
+    "need_id": "need:t52:setup_failed",
+    "run_id": "run:1111222233334444:t52:1",
+    "kind": "setup_failed",
+    "prompt": "Fixture setup_failed",
+    "text_reply": false,
+    "options": [],
+    "since": 1793517600000
+  },
+  {
+    "project_id": "1111222233334444",
+    "task_id": "t52",
+    "workspace_id": "t52",
+    "need_id": "need:t52:blocked",
+    "run_id": "run:1111222233334444:t52:1",
+    "kind": "blocked",
+    "prompt": "Fixture blocked",
+    "text_reply": false,
+    "options": []
+  }
+]

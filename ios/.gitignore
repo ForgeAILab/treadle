@@ -1,0 +1,4 @@
+.build/
+**/xcuserdata/
+**/UserInterfaceState.xcuserstate
+Local.xcconfig

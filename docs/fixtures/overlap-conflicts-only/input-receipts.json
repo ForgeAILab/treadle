@@ -1,0 +1,121 @@
+{
+  "open_report": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "ax",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "ax",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "ignore": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "ax",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "ax",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "resolve": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "ax",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "ax",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "ignore_second": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "ax",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "ax",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "open_icon_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "workspace_context_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  },
+  "escape_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "process",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "process",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 69547
+  }
+}

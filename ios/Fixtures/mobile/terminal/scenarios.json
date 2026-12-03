@@ -1,0 +1,135 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "fresh_export",
+      "size": {
+        "rows": 6,
+        "cols": 20
+      },
+      "binary_file": "terminal/export.vt",
+      "expected_screen_file": "terminal/screen.json",
+      "expected_pty_writes_base64": "",
+      "fresh_parser": true,
+      "expected_export_sha256": "37c63b1f6103df0585f4a544fd046446934ee00cd351dff1da58830d4e134354"
+    },
+    {
+      "name": "parser_queries_suppressed",
+      "binary_file": "terminal/queries.vt",
+      "expected_pty_writes_base64": ""
+    },
+    {
+      "name": "utf8_across_output_frames",
+      "precondition": "fresh 20x6 parser after export; cursor at row 2 col 2",
+      "binary_frames_base64": [
+        "5w==",
+        "lYw="
+      ],
+      "expected_row_2": "$ 界",
+      "expected_cursor": {
+        "row": 2,
+        "col": 4
+      }
+    },
+    {
+      "name": "mac_typing_takes_back",
+      "precondition": "phone owns t43; Mac human input at T+3000",
+      "server_text_frame": {
+        "project_id": "1111222233334444",
+        "target": "t43",
+        "run_id": "run:1111222233334444:t43:1",
+        "control": {
+          "controller": {
+            "kind": "mac"
+          },
+          "idle_deadline": 1793520063000,
+          "size": {
+            "rows": 6,
+            "cols": 20
+          }
+        },
+        "type": "control"
+      },
+      "next_phone_frame": {
+        "type": "input",
+        "data": "x"
+      },
+      "expected_server_frame": {
+        "type": "error",
+        "error": {
+          "code": "control_required",
+          "message": "Press Type to take control."
+        }
+      },
+      "expected_phone_bytes_written": 0
+    },
+    {
+      "name": "idle_release",
+      "precondition": "acquire at T+1000; no human input; clock advanced to T+61000",
+      "expected_server_frame": {
+        "project_id": "1111222233334444",
+        "target": "t43",
+        "run_id": "run:1111222233334444:t43:1",
+        "control": {
+          "controller": null,
+          "idle_deadline": null,
+          "size": {
+            "rows": 6,
+            "cols": 20
+          }
+        },
+        "type": "control"
+      }
+    },
+    {
+      "name": "passive_fit_does_not_steal",
+      "precondition": "phone owns t43; Mac layout reports 120x36",
+      "expected_control": {
+        "controller": {
+          "kind": "device",
+          "device_id": "20000000-0000-4000-8000-000000000001",
+          "name": "Fixture iPhone"
+        },
+        "idle_deadline": 1793520061000,
+        "size": {
+          "rows": 6,
+          "cols": 20
+        }
+      },
+      "pty_resized": false
+    },
+    {
+      "name": "controller_resize_clamped",
+      "client_text_frame": {
+        "type": "resize",
+        "cols": 500,
+        "rows": 2
+      },
+      "precondition": "phone owns selected terminal",
+      "expected_size": {
+        "cols": 300,
+        "rows": 6
+      },
+      "renews_idle_deadline": false
+    },
+    {
+      "name": "revoked_connection",
+      "precondition": "device revoked locally",
+      "close_code": 4001,
+      "expected_phone_bytes_written": 0,
+      "reconnect_automatically": false
+    },
+    {
+      "name": "reconnect_replaces_parser",
+      "binary_file": "terminal/export.vt",
+      "fresh_parser": true,
+      "replayed_input": false
+    },
+    {
+      "name": "watch_saved_terminal",
+      "target": "t50",
+      "expected_wake": false,
+      "expected_resize": false
+    }
+  ]
+}

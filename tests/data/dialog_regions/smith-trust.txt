@@ -1,0 +1,5 @@
+────────────────────────────────────────────────────────────────────────────────
+Trust this workspace?
+❯ 1. Yes, I trust
+  2. No
+Enter to confirm · Esc to cancel

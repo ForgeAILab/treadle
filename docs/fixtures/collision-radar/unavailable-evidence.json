@@ -1,0 +1,57 @@
+{
+  "context": [
+    {
+      "text": "Overlaps t248 in app/views.rs",
+      "summary": "Overlaps t248 in app/views.rs \u00b7 Same file; merges cleanly",
+      "full": "Overlaps t248 in src/app/views.rs \u00b7 Same file; merges cleanly",
+      "detail": "Overlaps t248 in src/app/views.rs\nSame file; merges cleanly.\nt248: Report context\nreport_context (src/app/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nreport_context (src/daemon/views.rs): Same file; merges cleanly +1/-1; removed: let second = 1;; added: let second = 2;\nPeer snapshot: treadle/fixture-t248 at d74469c, includes uncommitted edits.\nWait: treadle workspace wait workspace --after t248",
+      "tooltip": "Overlaps t248 in src/app/views.rs\nSame file; merges cleanly.\nt248: Report context",
+      "colour": "muted",
+      "peer": "t248",
+      "wait": {
+        "cancel": false,
+        "task": "workspace",
+        "after": "t248",
+        "enabled": true,
+        "reason": null
+      }
+    },
+    {
+      "text": "Overlaps t247 in live_status_at (app/views.rs)",
+      "summary": "Overlaps t247 in live_status_at (app/views.rs) \u00b7 Overlap check unavailable",
+      "full": "Overlaps t247 in live_status_at (src/app/views.rs) \u00b7 Overlap check unavailable",
+      "detail": "Overlaps t247 in live_status_at (src/app/views.rs)\nOverlap check unavailable.\nGit overlap check failed: fatal: Needed a single revision\nt247: Live status\nlive_status_at (src/app/views.rs): Overlap check unavailable +1/-1; removed: let value = 1;; added: let value = 3;\nlive_status_at (src/daemon/views.rs): Overlap check unavailable +1/-1; removed: let value = 1;; added: let value = 3;\nPeer snapshot: treadle/fixture-t247 at c3a0b77.\nWait: treadle workspace wait workspace --after t247",
+      "tooltip": "Overlaps t247 in live_status_at (src/app/views.rs)\nOverlap check unavailable.\nt247: Live status",
+      "colour": "muted",
+      "peer": "t247",
+      "wait": {
+        "cancel": false,
+        "task": "workspace",
+        "after": "t247",
+        "enabled": true,
+        "reason": null
+      }
+    }
+  ],
+  "agents": [
+    {
+      "task": "workspace",
+      "who": "codex",
+      "now": "Idle",
+      "needs": null,
+      "colour": "muted"
+    }
+  ],
+  "gate": "work",
+  "merge": {
+    "key": "none",
+    "name": "",
+    "position": null
+  },
+  "needs": null,
+  "source_task": "workspace",
+  "key": "idle",
+  "name": "Idle",
+  "detail": "The agent is waiting for work.",
+  "colour": "muted"
+}

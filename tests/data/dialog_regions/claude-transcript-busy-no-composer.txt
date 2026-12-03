@@ -1,0 +1,7 @@
+Quoted transcript: do you trust this folder; do you trust the contents of this directory?
+allow once; yes, proceed; enter to confirm; Welcome to Grok
+update available; update now or skip
+› 1. Example option
+  2. Another example
+
+✻ Thinking… (esc to interrupt)

@@ -1,0 +1,19 @@
+{
+  "ids": {
+    "Lease expiry": "t2",
+    "Format names": "t3",
+    "Fixture workspace": "workspace"
+  },
+  "settled_seeded": [],
+  "disk_free_bytes": 31059664896,
+  "worktree_bytes": {
+    "Lease expiry": 21850007461,
+    "Format names": 17100007461,
+    "Fixture workspace": 19000007245
+  },
+  "measured_owners": 3,
+  "median_bytes": 19000007245,
+  "warning_due": true,
+  "worktree_setup": "/usr/bin/python3 -I /Volumes/Data/codes/ai/treadle/.treadle/worktrees/worktree-size/app/docs/fixtures/worktree-size/fake_build.py /private/tmp/t767-size/sizes.json",
+  "shown_merge": "merged"
+}

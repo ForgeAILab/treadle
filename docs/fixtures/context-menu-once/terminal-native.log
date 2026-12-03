@@ -1,0 +1,12 @@
+running 8 tests
+test terminal_pane::interaction_tests::a_primary_screen_wheel_notch_scrolls_three_rows_locally ... ok
+test terminal_pane::interaction_tests::context_menu_agent_terminal_has_one_panel_with_mouse_reporting_off_and_on ... ok
+test terminal_pane::interaction_tests::context_menu_shell_terminal_has_one_panel_with_mouse_reporting_off_and_on ... ok
+test terminal_pane::interaction_tests::precision_wheel_accumulates_rows_and_discards_the_old_direction ... ok
+test terminal_pane::interaction_tests::reset_menu_stays_reachable_while_the_program_tracks_the_pointer ... ok
+test terminal_pane::interaction_tests::shift_wheel_reaches_tracking_programs_without_alternate_scroll ... ok
+test terminal_pane::interaction_tests::terminals_have_no_mouse_mode_hint ... ok
+test terminal_pane::interaction_tests::wheel_without_shift_still_reaches_a_mouse_tracking_program ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 499 filtered out; finished in 0.02s
+

@@ -1,0 +1,18 @@
+# Share the local code index with new task worktrees. The index stays git-ignored.
+# Use ! patterns to exclude files from included directories. A leading / anchors
+# a pattern at the repo root, which lets setup skip the rest of the tree.
+/.codegraph/
+!.codegraph/codegraph.lock
+!.codegraph/daemon.pid
+!.codegraph/writer.pid
+
+# Seed cargo's build directories, so a new worktree's first build reuses the
+# main checkout's dependencies instead of compiling everything cold. On APFS
+# each directory is cloned copy-on-write and costs almost no disk until cargo
+# rewrites it. rust-analyzer's flycheck0/ and cargo's tmp/ stay out.
+/target/
+!/target/flycheck0/
+!/target/tmp/
+/app/target/
+!/app/target/flycheck0/
+!/app/target/tmp/

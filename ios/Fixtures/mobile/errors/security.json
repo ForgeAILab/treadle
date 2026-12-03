@@ -1,0 +1,497 @@
+{
+  "fixture_version": 1,
+  "cases": [
+    {
+      "name": "wrong_bearer",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE"
+        }
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unauthorized",
+            "message": "Device authentication required."
+          }
+        }
+      }
+    },
+    {
+      "name": "event_header_only",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/events",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 101,
+        "headers": {
+          "Upgrade": "websocket",
+          "Connection": "Upgrade"
+        },
+        "body": null
+      },
+      "effects": {
+        "stream_protocol": "remote_events_v1"
+      }
+    },
+    {
+      "name": "terminal_header_only",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t43/term",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 101,
+        "headers": {
+          "Upgrade": "websocket",
+          "Connection": "Upgrade"
+        },
+        "body": null
+      },
+      "effects": {
+        "stream_protocol": "vt_binary"
+      }
+    },
+    {
+      "name": "terminal_missing_auth",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t43/term",
+        "headers": {
+          "X-Treadle-Project": "1111222233334444"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unauthorized",
+            "message": "Device authentication required."
+          }
+        }
+      }
+    },
+    {
+      "name": "subprotocol_rejected",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t43/term",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Sec-WebSocket-Protocol": "treadle.synthetic",
+          "X-Treadle-Project": "1111222233334444"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_auth_transport",
+            "message": "Use Authorization only."
+          }
+        }
+      }
+    },
+    {
+      "name": "revoked_bearer",
+      "precondition": "device D revoked",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/session",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unauthorized",
+            "message": "Device authentication required."
+          }
+        }
+      }
+    },
+    {
+      "name": "tenant_alias_same_result",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/p/1111222233334444/api/terminals/t43/screen",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {},
+        "body": {
+          "id": "t43",
+          "kind": "agent",
+          "status": "waiting",
+          "quiet_for": null,
+          "blocked": "approval",
+          "needs": {
+            "kind": "reply",
+            "prompt": "Allow the fixture adapter to read the selected file?"
+          },
+          "lines": [
+            "Treadle",
+            "café 界",
+            "$ ",
+            "",
+            "",
+            ""
+          ],
+          "cursor": {
+            "row": 2,
+            "col": 2
+          },
+          "size": {
+            "rows": 6,
+            "cols": 20
+          },
+          "bracketed_paste": true,
+          "images": [],
+          "modes": {
+            "mouse_tracking": false,
+            "alternate_screen": false,
+            "alternate_scroll": false,
+            "focus_reporting": false,
+            "bracketed_paste": true
+          }
+        }
+      }
+    },
+    {
+      "name": "tenant_disagreement",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/p/1111222233334444/api/tasks/t42",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "aaaabbbbccccdddd"
+        }
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_request",
+            "message": "Project routing values disagree."
+          }
+        }
+      }
+    },
+    {
+      "name": "relay_unavailable",
+      "precondition": "",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/notifications",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "transport": "relay",
+          "address": "fixture-address",
+          "environment": "fixture",
+          "topic": "fixture",
+          "version": 1,
+          "enabled": true
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "events_missing_auth",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/v1/events",
+        "headers": {},
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 401,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unauthorized",
+            "message": "Device authentication required."
+          }
+        }
+      }
+    },
+    {
+      "name": "terminal_query_token_rejected",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t43/term?token=synthetic-rejected",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444"
+        },
+        "upgrade": "websocket"
+      },
+      "response": {
+        "status": 400,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "invalid_auth_transport",
+            "message": "Use Authorization only."
+          }
+        }
+      }
+    },
+    {
+      "name": "alias_cannot_reach_admin",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/p/1111222233334444/api/remote/devices",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "tenant_does_not_inherit_guest",
+      "precondition": "t43 exists only in project Alpha; Beta is open",
+      "request": {
+        "method": "GET",
+        "path": "/api/tasks/t43",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "aaaabbbbccccdddd"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "not_found",
+            "message": "Task not found."
+          }
+        }
+      }
+    },
+    {
+      "name": "direct_mutation_not_mounted",
+      "precondition": "",
+      "request": {
+        "method": "POST",
+        "path": "/api/tasks/t44/plan/approve",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "X-Treadle-Project": "1111222233334444",
+          "Content-Type": "application/json"
+        },
+        "body": {}
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Use guarded remote actions."
+          }
+        }
+      }
+    },
+    {
+      "name": "unsupported_dialog_cannot_answer",
+      "precondition": "Matched unsupported dialog context",
+      "request": {
+        "method": "POST",
+        "path": "/api/remote/v1/actions",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "request_id": "60000000-0000-4000-8000-000000000012",
+          "project_id": "1111222233334444",
+          "target": "t48",
+          "action": "answer_need",
+          "expected": {
+            "task_revision": "30000000-0000-4000-8000-000000000001:task:1111222233334444:t48:1",
+            "run_id": "run:1111222233334444:t48:1",
+            "need_id": "need:t48:1"
+          },
+          "body": {
+            "option_id": "opt:terminal:91"
+          }
+        }
+      },
+      "response": {
+        "status": 422,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "unsupported_option",
+            "message": "Open terminal is navigation only."
+          }
+        }
+      },
+      "effects": {
+        "input_or_action_performed": false
+      }
+    },
+    {
+      "name": "local_only_lease",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/lease",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "local_only_config",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/config",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "local_only_projects",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/projects",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "local_only_settings",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/settings",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    },
+    {
+      "name": "local_only_audit",
+      "precondition": "",
+      "request": {
+        "method": "GET",
+        "path": "/api/remote/audit",
+        "headers": {
+          "Authorization": "Bearer AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM"
+        }
+      },
+      "response": {
+        "status": 404,
+        "headers": {},
+        "body": {
+          "error": {
+            "code": "route_not_allowed",
+            "message": "Route is not available remotely."
+          }
+        }
+      }
+    }
+  ]
+}

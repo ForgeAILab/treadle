@@ -1,0 +1,5 @@
+────────────────────────────────────────────────────────────────────────────────
+Choose a model
+❯ First
+  Second
+Tab:next option · Enter:confirm

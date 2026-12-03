@@ -1,0 +1,28 @@
+{
+  "id": "root.1",
+  "kind": "shell",
+  "status": "running",
+  "quiet_for": 0.046,
+  "blocked": null,
+  "lines": [
+    "",
+    "READY",
+    "Press q to exit the mouse-mode fixture."
+  ],
+  "cursor": {
+    "row": 47,
+    "col": 0
+  },
+  "size": {
+    "rows": 48,
+    "cols": 99
+  },
+  "bracketed_paste": true,
+  "modes": {
+    "mouse_tracking": true,
+    "alternate_screen": true,
+    "alternate_scroll": true,
+    "focus_reporting": true,
+    "bracketed_paste": true
+  }
+}

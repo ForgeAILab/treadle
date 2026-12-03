@@ -1,0 +1,12 @@
+[package]
+name = "terminal-model-bench"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+ghostty-vt = "=0.8.0"
+vt100 = "=0.16.2"
+libc = "0.2"

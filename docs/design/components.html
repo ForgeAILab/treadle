@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport-size" content="1200,1040">
+<title>Treadle primitives</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<script src="icons.js"></script>
+<style>
+  body { background: var(--background); padding: var(--space-8); }
+  .sheet { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8) 48px; width: 1136px; }
+  .block h2 { font-size: var(--text-detail); font-weight: 600; color: var(--faint); text-transform: uppercase; letter-spacing: .04em; margin-bottom: var(--space-3); }
+  .line { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-3); }
+  .cap { font-size: var(--text-detail); color: var(--faint); width: 64px; flex: none; }
+  .panel-demo { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius-control); padding: var(--space-1) 0; width: 250px; }
+  .swatch { width: 36px; height: 24px; border-radius: var(--radius-chip); box-shadow: 0 0 0 1px var(--border); }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <section class="block">
+    <h2>Surfaces and text</h2>
+    <div class="line">
+      <span class="swatch" style="background:var(--background)"></span>
+      <span class="swatch" style="background:var(--panel)"></span>
+      <span class="swatch" style="background:var(--field)"></span>
+      <span class="swatch" style="background:var(--tab-bar)"></span>
+      <span class="swatch" style="background:var(--hover)"></span>
+      <span class="swatch" style="background:var(--selected)"></span>
+      <span class="swatch" style="background:var(--chrome)"></span>
+      <span class="swatch" style="background:var(--popover)"></span>
+    </div>
+    <div class="line">
+      <span class="swatch" style="background:var(--text)"></span>
+      <span class="swatch" style="background:var(--muted)"></span>
+      <span class="swatch" style="background:var(--faint)"></span>
+      <span class="swatch" style="background:var(--accent)"></span>
+      <span class="swatch" style="background:var(--green)"></span>
+      <span class="swatch" style="background:var(--amber)"></span>
+      <span class="swatch" style="background:var(--red)"></span>
+      <span class="swatch" style="background:var(--claude)"></span>
+    </div>
+    <div class="vstack" style="gap:6px">
+      <div class="page-title">Page title 18 / 500</div>
+      <div style="font-size:var(--text-section);font-weight:600">Section heading 13 / 600</div>
+      <div>UI text 13 / 400: Review each finished branch</div>
+      <div class="small muted">Small 12, muted: Runs before a task is marked ready.</div>
+      <div class="detail faint">Detail 11, faint: 4m · placeholder</div>
+      <div class="mono muted">treadle/fixture-workspace  <span class="diffstat"><span class="add">+128</span> <span class="del">−14</span></span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Status marks: full strength = unseen, half = seen</h2>
+    <div class="line">
+      <span class="cap">needs you</span><span class="mark mark-needs"><i data-icon="circle-half"></i></span><span class="mark mark-needs is-seen"><i data-icon="circle-half"></i></span>
+      <span class="cap">held</span><span class="mark mark-held"><i data-icon="circle-alert"></i></span>
+      <span class="cap">failed</span><span class="mark mark-failed"><i data-icon="triangle-alert"></i></span>
+    </div>
+    <div class="line">
+      <span class="cap">working</span><span class="mark mark-working"><i data-icon="loader-circle"></i></span>
+      <span class="cap">ready</span><span class="mark mark-ready"><i data-icon="circle-check"></i></span><span class="mark mark-ready is-seen"><i data-icon="circle-check"></i></span>
+      <span class="cap">idle</span><span class="mark mark-idle"><i data-icon="circle-dashed"></i></span>
+    </div>
+    <h2 style="margin-top:var(--space-6)">Chips and keys</h2>
+    <div class="line">
+      <span class="chip">Settled</span><span class="chip chip-accent">Project</span><span class="chip chip-amber">Plan ready</span>
+      <span class="chip chip-green"><i data-icon="check"></i>Passed</span><span class="chip chip-red">Checks failed</span>
+      <span class="kbd">⌘</span><span class="kbd">⇧</span><span class="kbd">U</span>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Buttons: default, hover, active, focus, disabled</h2>
+    <div class="line"><span class="cap">secondary</span>
+      <span class="btn">Restart server</span><span class="btn is-hover">Restart server</span><span class="btn is-active">Restart server</span><span class="btn is-focus">Restart server</span><span class="btn is-disabled">Restart server</span>
+    </div>
+    <div class="line"><span class="cap">primary</span>
+      <span class="btn btn-primary">Approve plan</span><span class="btn btn-primary is-hover">Approve plan</span><span class="btn btn-primary is-focus">Approve plan</span><span class="btn btn-primary is-disabled">Approve plan</span>
+    </div>
+    <div class="line"><span class="cap">small</span>
+      <span class="btn btn-sm"><i data-icon="plus"></i>Add check</span><span class="btn btn-sm btn-ghost">Show all</span><span class="btn btn-sm btn-danger">Remove</span><span class="btn-link small">Open log</span>
+    </div>
+    <div class="line"><span class="cap">icon</span>
+      <span class="icon-btn"><i data-icon="plus"></i></span><span class="icon-btn is-hover"><i data-icon="sliders-horizontal"></i></span><span class="icon-btn is-active"><i data-icon="panel-left"></i></span><span class="icon-btn is-on"><i data-icon="book-open"></i></span><span class="icon-btn"><i data-icon="ellipsis"></i></span>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Fields: default, hover, focus, error, disabled</h2>
+    <div class="line">
+      <span class="field select" style="width:120px">Off<i data-icon="chevrons-up-down"></i></span>
+      <span class="field select is-focus" style="width:120px">Show<i data-icon="chevrons-up-down"></i></span>
+      <span class="field select is-disabled" style="width:120px">Auto<i data-icon="chevrons-up-down"></i></span>
+    </div>
+    <div class="line">
+      <span class="stepper"><button>−</button><span class="value">2</span><button>+</button></span>
+      <span class="stepper"><button>−</button><span class="value">1800<span class="unit">s</span></span><button>+</button></span>
+      <span class="stepper"><button>−</button><span class="value">10<span class="unit">min</span></span><button>+</button></span>
+    </div>
+    <div class="line">
+      <span class="field" style="width:200px"><span class="placeholder">npm run dev</span></span>
+      <span class="field is-focus mono" style="width:200px">codegraph sync .</span>
+      <span class="field is-error" style="width:120px">-4</span>
+    </div>
+    <div class="line"><span class="field search" style="width:420px"><i data-icon="search"></i><span class="placeholder">Search settings…</span><span class="grow"></span><span class="kbd">⌘F</span></span></div>
+  </section>
+
+  <section class="block">
+    <h2>Switch: off, on, focus, disabled</h2>
+    <div class="line"><span class="switch"></span><span class="switch is-on"></span><span class="switch is-on is-focus"></span><span class="switch is-disabled"></span><span class="switch is-on is-disabled"></span></div>
+    <h2 style="margin-top:var(--space-6)">Segmented and tabs</h2>
+    <div class="line">
+      <span class="segmented"><span class="is-active">All projects</span><span>treadle<i data-icon="chevron-down"></i></span></span>
+      <span class="segmented small"><span class="is-active">List</span><span>Tree</span></span>
+    </div>
+    <div class="tabs" style="width:420px;border:1px solid var(--border);border-radius:var(--radius-control)">
+      <span class="tab is-active">Specs</span><span class="tab">Files</span><span class="tab">Merge<span class="badge-dot"></span></span><span class="tab">Changes <span class="count">3</span></span>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Rows: default, hover, selected, focus, dim</h2>
+    <div class="panel-demo">
+      <div class="row"><i data-icon="chevron-down" class="disclosure"></i><i data-icon="folder" class="lead"></i><span class="label">treadle</span><span class="trail"><span class="badge-dot"></span></span></div>
+      <div class="row"><span class="mark mark-needs"><i data-icon="circle-half"></i></span><span class="label">settings-zed-search</span><span class="trail"><span class="age">12m</span><span class="count">2/5</span></span></div>
+      <div class="row is-hover"><span class="mark mark-working"><i data-icon="loader-circle"></i></span><span class="label">daemon-down</span><span class="trail"><span class="count">1/5</span></span></div>
+      <div class="row is-selected"><span class="mark mark-ready"><i data-icon="circle-check"></i></span><span class="label">attention-marks</span><span class="trail"><span class="count">6/6</span></span></div>
+      <div class="row is-focus"><span class="mark mark-failed"><i data-icon="triangle-alert"></i></span><span class="label">notify-quiet</span><span class="trail"><span class="count">3/4</span></span></div>
+      <div class="row is-dim"><i data-icon="archive" class="lead"></i><span class="label">Settled</span><span class="trail"><span class="count">33</span></span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Settings rows</h2>
+    <div style="width:540px">
+      <div class="section-head">Workflow</div>
+      <div class="setting"><div class="text"><div class="name">Human review</div><div class="desc">Require your approval before a task is done.</div></div><div class="control"><span class="field select w-control">Off<i data-icon="chevrons-up-down"></i></span></div></div>
+      <div class="setting is-hover"><div class="text"><div class="name"><span class="override-dot" title="Set for this project"></span>Review each finished branch</div><div class="desc">Set for treadle. All projects: on.</div></div><div class="control"><span class="icon-btn"><i data-icon="rotate-ccw"></i></span><span class="switch"></span></div></div>
+      <div class="setting"><div class="text"><div class="name">Automatic fix rounds</div><div class="desc">Zero disables automatic fixes.</div></div><div class="control"><span class="stepper"><button>−</button><span class="value">2</span><button>+</button></span></div></div>
+    </div>
+  </section>
+
+  <section class="block" style="position:relative;min-height:200px">
+    <h2>Floating: menu and tooltip</h2>
+    <div class="menu" style="top:28px;left:0;position:relative;display:inline-block">
+      <div class="row"><i data-icon="plus" class="lead"></i><span class="label">New workspace…</span><span class="trail"><span class="kbd">⌘N</span></span></div>
+      <div class="row is-hover"><i data-icon="folder-open" class="lead"></i><span class="label">Reveal in Finder</span></div>
+      <div class="sep"></div>
+      <div class="row"><i data-icon="power" class="lead"></i><span class="label">Start server</span></div>
+    </div>
+    <div class="tooltip" style="left:240px;top:40px">fixture-request · Plan ready<br><span class="muted">Waiting 4 min · approve or send back</span></div>
+    <div class="callout" style="margin-top:56px;width:520px"><i data-icon="circle-half" class="icon" style="color:var(--amber)"></i><div><b>Plan ready.</b> <span class="muted">Approve it to start work, or send it back with notes.</span></div></div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "one_peer_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71111
+  },
+  "two_peer_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71230
+  },
+  "open_report": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71111
+  },
+  "land_first": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71111
+  },
+  "pending_menu": {
+    "attempts": [
+      {
+        "delivered": true,
+        "error": null,
+        "rung": "foreground",
+        "verification": "ax_tree",
+        "verified": true
+      }
+    ],
+    "delivered": true,
+    "ok": true,
+    "rung": "foreground",
+    "verification": "ax_tree",
+    "verified": true,
+    "window": 71111
+  }
+}
